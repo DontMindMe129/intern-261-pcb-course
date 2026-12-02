@@ -4151,18 +4151,6 @@
 		)
 	)
 	(rectangle
-		(start 434.34 279.4)
-		(end 497.84 342.9)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "16112501-f0b0-49dd-80a0-162633c6b118")
-	)
-	(rectangle
 		(start 207.01 12.7)
 		(end 384.81 177.8)
 		(stroke
@@ -4173,54 +4161,6 @@
 			(type none)
 		)
 		(uuid "2ba7e764-7668-4d74-b042-d724833081cd")
-	)
-	(rectangle
-		(start 500.38 195.58)
-		(end 563.88 246.38)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "2db01087-9236-4cbf-a245-87538ba5fcf0")
-	)
-	(rectangle
-		(start 434.34 185.42)
-		(end 497.84 248.92)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "4053d745-04be-4982-b9c2-cc0cbd397153")
-	)
-	(rectangle
-		(start 434.34 157.48)
-		(end 497.84 182.88)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "5c7b0a09-d821-46f3-8c88-c5fee6def0a1")
-	)
-	(rectangle
-		(start 434.34 101.6)
-		(end 497.84 127)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "63569e66-f615-4077-8357-084f96921aaf")
 	)
 	(rectangle
 		(start 12.7 254)
@@ -4235,18 +4175,6 @@
 		(uuid "734de130-25c5-4d13-8b0f-9bde0c677ab5")
 	)
 	(rectangle
-		(start 500.38 20.32)
-		(end 576.58 93.98)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "743ce3e2-14dd-4eac-ad84-8a9cc36dfa4c")
-	)
-	(rectangle
 		(start 81.28 104.14)
 		(end 204.47 251.46)
 		(stroke
@@ -4257,18 +4185,6 @@
 			(type none)
 		)
 		(uuid "77b40471-86ed-409e-93d2-6fadfa7a05dc")
-	)
-	(rectangle
-		(start 500.38 154.94)
-		(end 563.88 193.04)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "7cc695b0-5129-4d80-b2f4-b72954a40884")
 	)
 	(rectangle
 		(start 12.7 12.7)
@@ -4283,18 +4199,6 @@
 		(uuid "891fbfda-2a70-4e0c-8a83-a14d6e1e9033")
 	)
 	(rectangle
-		(start 434.34 345.44)
-		(end 497.84 370.84)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "89cb871e-1f18-4a46-adce-adcce752de35")
-	)
-	(rectangle
 		(start 12.7 137.16)
 		(end 78.74 251.46)
 		(stroke
@@ -4305,30 +4209,6 @@
 			(type none)
 		)
 		(uuid "97eb42fc-5c10-46a2-9106-292eb755cd6b")
-	)
-	(rectangle
-		(start 434.34 20.32)
-		(end 497.84 93.98)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "b9a713b2-6c1b-4407-85b1-378efb64538e")
-	)
-	(rectangle
-		(start 500.38 345.44)
-		(end 576.58 370.84)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "c6ebfd3c-4d49-4172-b2dd-20e82f92e2fd")
 	)
 	(rectangle
 		(start 116.84 254)
@@ -4343,30 +4223,6 @@
 		(uuid "cb1f50eb-222e-4134-a260-33ec88c6f9e9")
 	)
 	(rectangle
-		(start 434.34 129.54)
-		(end 497.84 154.94)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "cb6aba77-5e0d-421e-acfb-0fffb56dc47a")
-	)
-	(rectangle
-		(start 500.38 101.6)
-		(end 563.88 152.4)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d041ac5a-4027-4979-b95a-e41750103379")
-	)
-	(rectangle
 		(start 81.28 12.7)
 		(end 204.47 101.6)
 		(stroke
@@ -4377,78 +4233,6 @@
 			(type none)
 		)
 		(uuid "d36b8ba2-d0ee-4cb6-8ba2-534bcfe1fe04")
-	)
-	(rectangle
-		(start 431.8 12.7)
-		(end 579.12 373.38)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "e6ecb7bd-a184-41e0-bf4b-1779ea1e22a7")
-	)
-	(rectangle
-		(start 500.38 251.46)
-		(end 576.58 340.36)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "edb8c404-195a-42ca-b93e-623a3c9912b8")
-	)
-	(rectangle
-		(start 434.34 251.46)
-		(end 497.84 276.86)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "f17a7489-97ae-4640-86ad-0d56ccf0cffe")
-	)
-	(text "CARD DETECT"
-		(exclude_from_sim no)
-		(at 443.484 348.488 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "02a9b121-a80d-4ece-a12e-2f7347a7e322")
-	)
-	(text "USB HIGH-SPEED"
-		(exclude_from_sim no)
-		(at 502.666 348.234 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "0866dad9-7279-469c-83ef-8e13cddbbbf3")
-	)
-	(text "SDIO / P4 HOST LINK"
-		(exclude_from_sim no)
-		(at 436.88 187.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "096910ed-dd44-4ada-a4e6-a05441b2cd99")
 	)
 	(text "05  ESP32-P4"
 		(exclude_from_sim no)
@@ -4461,30 +4245,6 @@
 		)
 		(uuid "24402503-f6a1-439a-b5a6-408680a7b0bc")
 	)
-	(text "USB SERIAL / JTAG"
-		(exclude_from_sim no)
-		(at 436.626 132.588 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "2984cc7b-2db7-49ee-80ae-dfcee02c9698")
-	)
-	(text "AUDIO / I2S"
-		(exclude_from_sim no)
-		(at 509.016 23.368 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "329448f7-1689-4242-88b2-18856e61f1bf")
-	)
 	(text "06  EXTERNAL QUAD SPI FLASH"
 		(exclude_from_sim no)
 		(at 16.51 258.445 0)
@@ -4495,54 +4255,6 @@
 			(justify left)
 		)
 		(uuid "33774770-1f66-4b89-9bf5-4d825c239adf")
-	)
-	(text "SHEET INTERFACE"
-		(exclude_from_sim no)
-		(at 442.722 15.748 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "3a466037-95fd-46c4-9c3f-ef58aa86a922")
-	)
-	(text "SYSTEM I2C"
-		(exclude_from_sim no)
-		(at 437.388 159.766 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "3e2c0dc1-a254-40d7-a837-8ddd5e4b8a04")
-	)
-	(text "CAMERA_RESET"
-		(exclude_from_sim no)
-		(at 510.032 157.734 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "565b3014-6ca3-47e1-b122-7d50c52a1a21")
-	)
-	(text "SDMMC BUS"
-		(exclude_from_sim no)
-		(at 442.722 282.448 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "56afa706-4098-4aed-9c6e-1111230e0960")
 	)
 	(text "02  FLASH / PSRAM / PHY SUPPLIES"
 		(exclude_from_sim no)
@@ -4555,30 +4267,6 @@
 		)
 		(uuid "5e2a9fef-e55f-408f-8da0-d70aa6a3112b")
 	)
-	(text "POWER"
-		(exclude_from_sim no)
-		(at 437.388 104.394 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "600dc67f-ed6a-4b69-a1a0-1e516583ab7c")
-	)
-	(text "MIPI-DSI"
-		(exclude_from_sim no)
-		(at 507.238 198.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "7d88519c-ba1c-4a5e-bc2f-ab66fed336cb")
-	)
 	(text "03  RESET / BOOT STRAPPING"
 		(exclude_from_sim no)
 		(at 16.51 141.605 0)
@@ -4589,42 +4277,6 @@
 			(justify left)
 		)
 		(uuid "9e69ed8f-08c7-4904-8415-5175fbbc8936")
-	)
-	(text "ETHERNET / RMII"
-		(exclude_from_sim no)
-		(at 436.88 22.86 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "a50c70fc-78ca-4e3f-926e-ef70d98af499")
-	)
-	(text "GPIO"
-		(exclude_from_sim no)
-		(at 505.46 254.254 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "c853d90c-af66-4168-b879-cc86c14922df")
-	)
-	(text "MIPI-CSI"
-		(exclude_from_sim no)
-		(at 507.492 104.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "c9ce1e03-2d44-4ef5-b4c5-e0da5a454585")
 	)
 	(text "01  3V3 / LOCAL DECOUPLING"
 		(exclude_from_sim no)
@@ -4647,18 +4299,6 @@
 			(justify left)
 		)
 		(uuid "e51ea96f-c8fc-4fc8-8966-ce25868d21f1")
-	)
-	(text "C6 RESET CONTROL"
-		(exclude_from_sim no)
-		(at 437.134 254.254 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "ea2a2c5d-72a7-4aa3-b7a2-8c6cbdb33154")
 	)
 	(text "07  40 MHz CLOCK"
 		(exclude_from_sim no)
@@ -4750,7 +4390,7 @@
 		(uuid "60c7a48f-0e60-45a9-8935-17b85ab436e8")
 	)
 	(junction
-		(at 473.71 288.29)
+		(at 539.75 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "64b7100f-8c83-4020-a220-39c51bca7989")
@@ -4882,13 +4522,13 @@
 		(uuid "c3624270-c5d3-4a2d-9a9d-153c6d97f0de")
 	)
 	(junction
-		(at 473.71 194.31)
+		(at 466.09 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cd66ab36-140f-4ab2-89af-23489af840dc")
 	)
 	(junction
-		(at 520.7 171.45)
+		(at 523.24 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cea30189-0eb5-4b47-884d-ba28e225feac")
@@ -5005,7 +4645,7 @@
 	)
 	(wire
 		(pts
-			(xy 453.39 288.29) (xy 462.28 288.29)
+			(xy 519.43 176.53) (xy 528.32 176.53)
 		)
 		(stroke
 			(width 0)
@@ -5025,7 +4665,7 @@
 	)
 	(wire
 		(pts
-			(xy 513.08 274.32) (xy 525.78 274.32)
+			(xy 519.43 321.31) (xy 544.83 321.31)
 		)
 		(stroke
 			(width 0)
@@ -5165,7 +4805,7 @@
 	)
 	(wire
 		(pts
-			(xy 551.18 353.06) (xy 542.29 353.06)
+			(xy 471.17 81.28) (xy 462.28 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5225,7 +4865,7 @@
 	)
 	(wire
 		(pts
-			(xy 513.08 276.86) (xy 525.78 276.86)
+			(xy 519.43 325.12) (xy 544.83 325.12)
 		)
 		(stroke
 			(width 0)
@@ -5235,7 +4875,7 @@
 	)
 	(wire
 		(pts
-			(xy 462.28 53.34) (xy 453.39 53.34)
+			(xy 454.66 218.44) (xy 445.77 218.44)
 		)
 		(stroke
 			(width 0)
@@ -5255,7 +4895,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 133.35) (xy 535.94 133.35)
+			(xy 544.83 50.8) (xy 535.94 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5305,7 +4945,7 @@
 	)
 	(wire
 		(pts
-			(xy 519.43 204.47) (xy 528.32 204.47)
+			(xy 519.43 124.46) (xy 528.32 124.46)
 		)
 		(stroke
 			(width 0)
@@ -5315,7 +4955,7 @@
 	)
 	(wire
 		(pts
-			(xy 534.67 353.06) (xy 525.78 353.06)
+			(xy 454.66 81.28) (xy 445.77 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5445,7 +5085,7 @@
 	)
 	(wire
 		(pts
-			(xy 519.43 219.71) (xy 528.32 219.71)
+			(xy 519.43 139.7) (xy 528.32 139.7)
 		)
 		(stroke
 			(width 0)
@@ -5465,7 +5105,7 @@
 	)
 	(wire
 		(pts
-			(xy 532.13 158.75) (xy 532.13 166.37)
+			(xy 534.67 80.01) (xy 534.67 87.63)
 		)
 		(stroke
 			(width 0)
@@ -5495,7 +5135,7 @@
 	)
 	(wire
 		(pts
-			(xy 513.08 322.58) (xy 525.78 322.58)
+			(xy 519.43 359.41) (xy 544.83 359.41)
 		)
 		(stroke
 			(width 0)
@@ -5505,7 +5145,7 @@
 	)
 	(wire
 		(pts
-			(xy 478.79 237.49) (xy 469.9 237.49)
+			(xy 471.17 152.4) (xy 462.28 152.4)
 		)
 		(stroke
 			(width 0)
@@ -5525,7 +5165,7 @@
 	)
 	(wire
 		(pts
-			(xy 513.08 314.96) (xy 525.78 314.96)
+			(xy 519.43 347.98) (xy 544.83 347.98)
 		)
 		(stroke
 			(width 0)
@@ -5555,7 +5195,7 @@
 	)
 	(wire
 		(pts
-			(xy 552.45 46.99) (xy 543.56 46.99)
+			(xy 544.83 269.24) (xy 535.94 269.24)
 		)
 		(stroke
 			(width 0)
@@ -5565,7 +5205,7 @@
 	)
 	(wire
 		(pts
-			(xy 525.78 368.3) (xy 551.18 368.3)
+			(xy 445.77 96.52) (xy 471.17 96.52)
 		)
 		(stroke
 			(width 0)
@@ -5575,7 +5215,7 @@
 	)
 	(wire
 		(pts
-			(xy 478.79 222.25) (xy 469.9 222.25)
+			(xy 471.17 137.16) (xy 462.28 137.16)
 		)
 		(stroke
 			(width 0)
@@ -5585,7 +5225,7 @@
 	)
 	(wire
 		(pts
-			(xy 478.79 304.8) (xy 469.9 304.8)
+			(xy 544.83 195.58) (xy 535.94 195.58)
 		)
 		(stroke
 			(width 0)
@@ -5625,7 +5265,7 @@
 	)
 	(wire
 		(pts
-			(xy 513.08 271.78) (xy 525.78 271.78)
+			(xy 519.43 317.5) (xy 544.83 317.5)
 		)
 		(stroke
 			(width 0)
@@ -5655,7 +5295,7 @@
 	)
 	(wire
 		(pts
-			(xy 462.28 59.69) (xy 453.39 59.69)
+			(xy 454.66 226.06) (xy 445.77 226.06)
 		)
 		(stroke
 			(width 0)
@@ -5705,7 +5345,7 @@
 	)
 	(wire
 		(pts
-			(xy 528.32 140.97) (xy 519.43 140.97)
+			(xy 528.32 58.42) (xy 519.43 58.42)
 		)
 		(stroke
 			(width 0)
@@ -5715,7 +5355,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 148.59) (xy 535.94 148.59)
+			(xy 544.83 66.04) (xy 535.94 66.04)
 		)
 		(stroke
 			(width 0)
@@ -5745,7 +5385,7 @@
 	)
 	(wire
 		(pts
-			(xy 519.43 212.09) (xy 528.32 212.09)
+			(xy 519.43 132.08) (xy 528.32 132.08)
 		)
 		(stroke
 			(width 0)
@@ -5755,7 +5395,7 @@
 	)
 	(wire
 		(pts
-			(xy 462.28 320.04) (xy 453.39 320.04)
+			(xy 528.32 210.82) (xy 519.43 210.82)
 		)
 		(stroke
 			(width 0)
@@ -5765,7 +5405,7 @@
 	)
 	(wire
 		(pts
-			(xy 453.39 194.31) (xy 462.28 194.31)
+			(xy 445.77 110.49) (xy 454.66 110.49)
 		)
 		(stroke
 			(width 0)
@@ -5835,7 +5475,7 @@
 	)
 	(wire
 		(pts
-			(xy 528.32 148.59) (xy 519.43 148.59)
+			(xy 528.32 66.04) (xy 519.43 66.04)
 		)
 		(stroke
 			(width 0)
@@ -5855,7 +5495,7 @@
 	)
 	(wire
 		(pts
-			(xy 478.79 335.28) (xy 469.9 335.28)
+			(xy 544.83 226.06) (xy 535.94 226.06)
 		)
 		(stroke
 			(width 0)
@@ -5895,7 +5535,7 @@
 	)
 	(wire
 		(pts
-			(xy 453.39 27.94) (xy 478.79 27.94)
+			(xy 445.77 187.96) (xy 471.17 187.96)
 		)
 		(stroke
 			(width 0)
@@ -5925,7 +5565,7 @@
 	)
 	(wire
 		(pts
-			(xy 552.45 34.29) (xy 543.56 34.29)
+			(xy 544.83 254) (xy 535.94 254)
 		)
 		(stroke
 			(width 0)
@@ -5935,7 +5575,7 @@
 	)
 	(wire
 		(pts
-			(xy 519.43 234.95) (xy 528.32 234.95)
+			(xy 519.43 154.94) (xy 528.32 154.94)
 		)
 		(stroke
 			(width 0)
@@ -5945,7 +5585,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 125.73) (xy 535.94 125.73)
+			(xy 544.83 43.18) (xy 535.94 43.18)
 		)
 		(stroke
 			(width 0)
@@ -5955,7 +5595,7 @@
 	)
 	(wire
 		(pts
-			(xy 528.32 133.35) (xy 519.43 133.35)
+			(xy 528.32 50.8) (xy 519.43 50.8)
 		)
 		(stroke
 			(width 0)
@@ -6115,7 +5755,7 @@
 	)
 	(wire
 		(pts
-			(xy 478.79 46.99) (xy 469.9 46.99)
+			(xy 471.17 210.82) (xy 462.28 210.82)
 		)
 		(stroke
 			(width 0)
@@ -6125,7 +5765,7 @@
 	)
 	(wire
 		(pts
-			(xy 535.94 227.33) (xy 544.83 227.33)
+			(xy 535.94 147.32) (xy 544.83 147.32)
 		)
 		(stroke
 			(width 0)
@@ -6135,7 +5775,7 @@
 	)
 	(wire
 		(pts
-			(xy 453.39 40.64) (xy 478.79 40.64)
+			(xy 445.77 203.2) (xy 471.17 203.2)
 		)
 		(stroke
 			(width 0)
@@ -6195,7 +5835,7 @@
 	)
 	(wire
 		(pts
-			(xy 528.32 110.49) (xy 519.43 110.49)
+			(xy 528.32 27.94) (xy 519.43 27.94)
 		)
 		(stroke
 			(width 0)
@@ -6265,7 +5905,7 @@
 	)
 	(wire
 		(pts
-			(xy 513.08 297.18) (xy 525.78 297.18)
+			(xy 519.43 336.55) (xy 544.83 336.55)
 		)
 		(stroke
 			(width 0)
@@ -6285,7 +5925,7 @@
 	)
 	(wire
 		(pts
-			(xy 552.45 40.64) (xy 543.56 40.64)
+			(xy 544.83 261.62) (xy 535.94 261.62)
 		)
 		(stroke
 			(width 0)
@@ -6295,7 +5935,7 @@
 	)
 	(wire
 		(pts
-			(xy 520.7 185.42) (xy 520.7 182.88)
+			(xy 523.24 106.68) (xy 523.24 104.14)
 		)
 		(stroke
 			(width 0)
@@ -6305,7 +5945,7 @@
 	)
 	(wire
 		(pts
-			(xy 478.79 245.11) (xy 469.9 245.11)
+			(xy 471.17 160.02) (xy 462.28 160.02)
 		)
 		(stroke
 			(width 0)
@@ -6315,7 +5955,7 @@
 	)
 	(wire
 		(pts
-			(xy 552.45 53.34) (xy 543.56 53.34)
+			(xy 544.83 276.86) (xy 535.94 276.86)
 		)
 		(stroke
 			(width 0)
@@ -6325,7 +5965,7 @@
 	)
 	(wire
 		(pts
-			(xy 528.32 118.11) (xy 519.43 118.11)
+			(xy 528.32 35.56) (xy 519.43 35.56)
 		)
 		(stroke
 			(width 0)
@@ -6345,7 +5985,7 @@
 	)
 	(wire
 		(pts
-			(xy 535.94 219.71) (xy 544.83 219.71)
+			(xy 535.94 139.7) (xy 544.83 139.7)
 		)
 		(stroke
 			(width 0)
@@ -6355,7 +5995,7 @@
 	)
 	(wire
 		(pts
-			(xy 478.79 320.04) (xy 469.9 320.04)
+			(xy 544.83 210.82) (xy 535.94 210.82)
 		)
 		(stroke
 			(width 0)
@@ -6415,7 +6055,7 @@
 	)
 	(wire
 		(pts
-			(xy 473.71 194.31) (xy 478.79 194.31)
+			(xy 466.09 110.49) (xy 471.17 110.49)
 		)
 		(stroke
 			(width 0)
@@ -6425,7 +6065,7 @@
 	)
 	(wire
 		(pts
-			(xy 535.94 59.69) (xy 527.05 59.69)
+			(xy 528.32 284.48) (xy 519.43 284.48)
 		)
 		(stroke
 			(width 0)
@@ -6435,7 +6075,7 @@
 	)
 	(wire
 		(pts
-			(xy 478.79 312.42) (xy 469.9 312.42)
+			(xy 544.83 203.2) (xy 535.94 203.2)
 		)
 		(stroke
 			(width 0)
@@ -6445,7 +6085,7 @@
 	)
 	(wire
 		(pts
-			(xy 534.67 361.95) (xy 525.78 361.95)
+			(xy 454.66 88.9) (xy 445.77 88.9)
 		)
 		(stroke
 			(width 0)
@@ -6485,7 +6125,7 @@
 	)
 	(wire
 		(pts
-			(xy 552.45 59.69) (xy 543.56 59.69)
+			(xy 544.83 284.48) (xy 535.94 284.48)
 		)
 		(stroke
 			(width 0)
@@ -6505,7 +6145,7 @@
 	)
 	(wire
 		(pts
-			(xy 528.32 125.73) (xy 519.43 125.73)
+			(xy 528.32 43.18) (xy 519.43 43.18)
 		)
 		(stroke
 			(width 0)
@@ -6515,7 +6155,7 @@
 	)
 	(wire
 		(pts
-			(xy 478.79 327.66) (xy 469.9 327.66)
+			(xy 544.83 218.44) (xy 535.94 218.44)
 		)
 		(stroke
 			(width 0)
@@ -6545,7 +6185,7 @@
 	)
 	(wire
 		(pts
-			(xy 453.39 78.74) (xy 478.79 78.74)
+			(xy 445.77 256.54) (xy 471.17 256.54)
 		)
 		(stroke
 			(width 0)
@@ -6655,7 +6295,7 @@
 	)
 	(wire
 		(pts
-			(xy 525.78 269.24) (xy 513.08 269.24)
+			(xy 544.83 313.69) (xy 519.43 313.69)
 		)
 		(stroke
 			(width 0)
@@ -6715,7 +6355,7 @@
 	)
 	(wire
 		(pts
-			(xy 478.79 53.34) (xy 469.9 53.34)
+			(xy 471.17 218.44) (xy 462.28 218.44)
 		)
 		(stroke
 			(width 0)
@@ -6815,7 +6455,7 @@
 	)
 	(wire
 		(pts
-			(xy 462.28 327.66) (xy 453.39 327.66)
+			(xy 528.32 218.44) (xy 519.43 218.44)
 		)
 		(stroke
 			(width 0)
@@ -6885,7 +6525,7 @@
 	)
 	(wire
 		(pts
-			(xy 513.08 335.28) (xy 525.78 335.28)
+			(xy 519.43 363.22) (xy 544.83 363.22)
 		)
 		(stroke
 			(width 0)
@@ -6895,7 +6535,7 @@
 	)
 	(wire
 		(pts
-			(xy 520.7 171.45) (xy 524.51 171.45)
+			(xy 523.24 92.71) (xy 527.05 92.71)
 		)
 		(stroke
 			(width 0)
@@ -6935,7 +6575,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 118.11) (xy 535.94 118.11)
+			(xy 544.83 35.56) (xy 535.94 35.56)
 		)
 		(stroke
 			(width 0)
@@ -7005,7 +6645,7 @@
 	)
 	(wire
 		(pts
-			(xy 513.08 317.5) (xy 525.78 317.5)
+			(xy 519.43 351.79) (xy 544.83 351.79)
 		)
 		(stroke
 			(width 0)
@@ -7045,7 +6685,7 @@
 	)
 	(wire
 		(pts
-			(xy 478.79 214.63) (xy 469.9 214.63)
+			(xy 471.17 129.54) (xy 462.28 129.54)
 		)
 		(stroke
 			(width 0)
@@ -7105,7 +6745,7 @@
 	)
 	(wire
 		(pts
-			(xy 535.94 53.34) (xy 527.05 53.34)
+			(xy 528.32 276.86) (xy 519.43 276.86)
 		)
 		(stroke
 			(width 0)
@@ -7115,7 +6755,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 140.97) (xy 535.94 140.97)
+			(xy 544.83 58.42) (xy 535.94 58.42)
 		)
 		(stroke
 			(width 0)
@@ -7125,7 +6765,7 @@
 	)
 	(wire
 		(pts
-			(xy 535.94 242.57) (xy 544.83 242.57)
+			(xy 535.94 162.56) (xy 544.83 162.56)
 		)
 		(stroke
 			(width 0)
@@ -7135,7 +6775,7 @@
 	)
 	(wire
 		(pts
-			(xy 462.28 140.97) (xy 453.39 140.97)
+			(xy 454.66 59.69) (xy 445.77 59.69)
 		)
 		(stroke
 			(width 0)
@@ -7145,7 +6785,7 @@
 	)
 	(wire
 		(pts
-			(xy 469.9 288.29) (xy 473.71 288.29)
+			(xy 535.94 176.53) (xy 539.75 176.53)
 		)
 		(stroke
 			(width 0)
@@ -7165,7 +6805,7 @@
 	)
 	(wire
 		(pts
-			(xy 462.28 237.49) (xy 453.39 237.49)
+			(xy 454.66 152.4) (xy 445.77 152.4)
 		)
 		(stroke
 			(width 0)
@@ -7175,7 +6815,7 @@
 	)
 	(wire
 		(pts
-			(xy 478.79 59.69) (xy 469.9 59.69)
+			(xy 471.17 226.06) (xy 462.28 226.06)
 		)
 		(stroke
 			(width 0)
@@ -7195,7 +6835,7 @@
 	)
 	(wire
 		(pts
-			(xy 453.39 358.14) (xy 466.09 358.14)
+			(xy 519.43 240.03) (xy 544.83 240.03)
 		)
 		(stroke
 			(width 0)
@@ -7215,7 +6855,7 @@
 	)
 	(wire
 		(pts
-			(xy 535.94 34.29) (xy 527.05 34.29)
+			(xy 528.32 254) (xy 519.43 254)
 		)
 		(stroke
 			(width 0)
@@ -7295,7 +6935,7 @@
 	)
 	(wire
 		(pts
-			(xy 535.94 212.09) (xy 544.83 212.09)
+			(xy 535.94 132.08) (xy 544.83 132.08)
 		)
 		(stroke
 			(width 0)
@@ -7325,7 +6965,7 @@
 	)
 	(wire
 		(pts
-			(xy 519.43 227.33) (xy 528.32 227.33)
+			(xy 519.43 147.32) (xy 528.32 147.32)
 		)
 		(stroke
 			(width 0)
@@ -7335,7 +6975,7 @@
 	)
 	(wire
 		(pts
-			(xy 535.94 204.47) (xy 544.83 204.47)
+			(xy 535.94 124.46) (xy 544.83 124.46)
 		)
 		(stroke
 			(width 0)
@@ -7345,7 +6985,7 @@
 	)
 	(wire
 		(pts
-			(xy 535.94 46.99) (xy 527.05 46.99)
+			(xy 528.32 269.24) (xy 519.43 269.24)
 		)
 		(stroke
 			(width 0)
@@ -7355,7 +6995,7 @@
 	)
 	(wire
 		(pts
-			(xy 462.28 46.99) (xy 453.39 46.99)
+			(xy 454.66 210.82) (xy 445.77 210.82)
 		)
 		(stroke
 			(width 0)
@@ -7375,7 +7015,7 @@
 	)
 	(wire
 		(pts
-			(xy 513.08 266.7) (xy 525.78 266.7)
+			(xy 519.43 309.88) (xy 544.83 309.88)
 		)
 		(stroke
 			(width 0)
@@ -7405,7 +7045,7 @@
 	)
 	(wire
 		(pts
-			(xy 478.79 140.97) (xy 469.9 140.97)
+			(xy 471.17 59.69) (xy 462.28 59.69)
 		)
 		(stroke
 			(width 0)
@@ -7425,7 +7065,7 @@
 	)
 	(wire
 		(pts
-			(xy 453.39 72.39) (xy 478.79 72.39)
+			(xy 445.77 248.92) (xy 471.17 248.92)
 		)
 		(stroke
 			(width 0)
@@ -7445,7 +7085,7 @@
 	)
 	(wire
 		(pts
-			(xy 469.9 194.31) (xy 473.71 194.31)
+			(xy 462.28 110.49) (xy 466.09 110.49)
 		)
 		(stroke
 			(width 0)
@@ -7495,7 +7135,7 @@
 	)
 	(wire
 		(pts
-			(xy 535.94 234.95) (xy 544.83 234.95)
+			(xy 535.94 154.94) (xy 544.83 154.94)
 		)
 		(stroke
 			(width 0)
@@ -7505,7 +7145,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 110.49) (xy 535.94 110.49)
+			(xy 544.83 27.94) (xy 535.94 27.94)
 		)
 		(stroke
 			(width 0)
@@ -7525,7 +7165,7 @@
 	)
 	(wire
 		(pts
-			(xy 478.79 229.87) (xy 469.9 229.87)
+			(xy 471.17 144.78) (xy 462.28 144.78)
 		)
 		(stroke
 			(width 0)
@@ -7675,7 +7315,7 @@
 	)
 	(wire
 		(pts
-			(xy 520.7 175.26) (xy 520.7 171.45)
+			(xy 523.24 96.52) (xy 523.24 92.71)
 		)
 		(stroke
 			(width 0)
@@ -7695,7 +7335,7 @@
 	)
 	(wire
 		(pts
-			(xy 478.79 149.86) (xy 469.9 149.86)
+			(xy 471.17 67.31) (xy 462.28 67.31)
 		)
 		(stroke
 			(width 0)
@@ -7765,7 +7405,7 @@
 	)
 	(wire
 		(pts
-			(xy 462.28 149.86) (xy 453.39 149.86)
+			(xy 454.66 67.31) (xy 445.77 67.31)
 		)
 		(stroke
 			(width 0)
@@ -7785,7 +7425,7 @@
 	)
 	(wire
 		(pts
-			(xy 453.39 34.29) (xy 478.79 34.29)
+			(xy 445.77 195.58) (xy 471.17 195.58)
 		)
 		(stroke
 			(width 0)
@@ -7815,7 +7455,7 @@
 	)
 	(wire
 		(pts
-			(xy 478.79 85.09) (xy 453.39 85.09)
+			(xy 471.17 233.68) (xy 445.77 233.68)
 		)
 		(stroke
 			(width 0)
@@ -7845,7 +7485,7 @@
 	)
 	(wire
 		(pts
-			(xy 462.28 214.63) (xy 453.39 214.63)
+			(xy 454.66 129.54) (xy 445.77 129.54)
 		)
 		(stroke
 			(width 0)
@@ -7875,7 +7515,7 @@
 	)
 	(wire
 		(pts
-			(xy 533.4 67.31) (xy 546.1 67.31)
+			(xy 519.43 292.1) (xy 544.83 292.1)
 		)
 		(stroke
 			(width 0)
@@ -7895,7 +7535,7 @@
 	)
 	(wire
 		(pts
-			(xy 535.94 40.64) (xy 527.05 40.64)
+			(xy 528.32 261.62) (xy 519.43 261.62)
 		)
 		(stroke
 			(width 0)
@@ -7915,7 +7555,7 @@
 	)
 	(wire
 		(pts
-			(xy 551.18 289.56) (xy 563.88 289.56)
+			(xy 519.43 340.36) (xy 544.83 340.36)
 		)
 		(stroke
 			(width 0)
@@ -7955,7 +7595,7 @@
 	)
 	(wire
 		(pts
-			(xy 453.39 175.26) (xy 466.09 175.26)
+			(xy 445.77 45.72) (xy 471.17 45.72)
 		)
 		(stroke
 			(width 0)
@@ -7965,7 +7605,7 @@
 	)
 	(wire
 		(pts
-			(xy 532.13 158.75) (xy 544.83 158.75)
+			(xy 534.67 80.01) (xy 547.37 80.01)
 		)
 		(stroke
 			(width 0)
@@ -8045,7 +7685,7 @@
 	)
 	(wire
 		(pts
-			(xy 462.28 222.25) (xy 453.39 222.25)
+			(xy 454.66 137.16) (xy 445.77 137.16)
 		)
 		(stroke
 			(width 0)
@@ -8055,7 +7695,7 @@
 	)
 	(wire
 		(pts
-			(xy 513.08 320.04) (xy 525.78 320.04)
+			(xy 519.43 355.6) (xy 544.83 355.6)
 		)
 		(stroke
 			(width 0)
@@ -8075,7 +7715,7 @@
 	)
 	(wire
 		(pts
-			(xy 551.18 361.95) (xy 542.29 361.95)
+			(xy 471.17 88.9) (xy 462.28 88.9)
 		)
 		(stroke
 			(width 0)
@@ -8085,7 +7725,7 @@
 	)
 	(wire
 		(pts
-			(xy 473.71 288.29) (xy 478.79 288.29)
+			(xy 539.75 176.53) (xy 544.83 176.53)
 		)
 		(stroke
 			(width 0)
@@ -8115,7 +7755,7 @@
 	)
 	(wire
 		(pts
-			(xy 462.28 229.87) (xy 453.39 229.87)
+			(xy 454.66 144.78) (xy 445.77 144.78)
 		)
 		(stroke
 			(width 0)
@@ -8145,7 +7785,7 @@
 	)
 	(wire
 		(pts
-			(xy 466.09 114.3) (xy 453.39 114.3)
+			(xy 471.17 27.94) (xy 445.77 27.94)
 		)
 		(stroke
 			(width 0)
@@ -8165,7 +7805,7 @@
 	)
 	(wire
 		(pts
-			(xy 513.08 264.16) (xy 525.78 264.16)
+			(xy 519.43 306.07) (xy 544.83 306.07)
 		)
 		(stroke
 			(width 0)
@@ -8205,7 +7845,7 @@
 	)
 	(wire
 		(pts
-			(xy 513.08 279.4) (xy 525.78 279.4)
+			(xy 519.43 328.93) (xy 544.83 328.93)
 		)
 		(stroke
 			(width 0)
@@ -8225,7 +7865,7 @@
 	)
 	(wire
 		(pts
-			(xy 516.89 171.45) (xy 520.7 171.45)
+			(xy 519.43 92.71) (xy 523.24 92.71)
 		)
 		(stroke
 			(width 0)
@@ -8235,7 +7875,7 @@
 	)
 	(wire
 		(pts
-			(xy 519.43 242.57) (xy 528.32 242.57)
+			(xy 519.43 162.56) (xy 528.32 162.56)
 		)
 		(stroke
 			(width 0)
@@ -8295,7 +7935,7 @@
 	)
 	(wire
 		(pts
-			(xy 551.18 302.26) (xy 563.88 302.26)
+			(xy 519.43 344.17) (xy 544.83 344.17)
 		)
 		(stroke
 			(width 0)
@@ -8355,7 +7995,7 @@
 	)
 	(wire
 		(pts
-			(xy 513.08 294.64) (xy 525.78 294.64)
+			(xy 519.43 332.74) (xy 544.83 332.74)
 		)
 		(stroke
 			(width 0)
@@ -8365,7 +8005,7 @@
 	)
 	(wire
 		(pts
-			(xy 453.39 266.7) (xy 462.28 266.7)
+			(xy 445.77 173.99) (xy 454.66 173.99)
 		)
 		(stroke
 			(width 0)
@@ -8385,7 +8025,7 @@
 	)
 	(wire
 		(pts
-			(xy 462.28 245.11) (xy 453.39 245.11)
+			(xy 454.66 160.02) (xy 445.77 160.02)
 		)
 		(stroke
 			(width 0)
@@ -8435,7 +8075,7 @@
 	)
 	(wire
 		(pts
-			(xy 469.9 266.7) (xy 478.79 266.7)
+			(xy 462.28 173.99) (xy 471.17 173.99)
 		)
 		(stroke
 			(width 0)
@@ -8495,7 +8135,7 @@
 	)
 	(wire
 		(pts
-			(xy 453.39 166.37) (xy 466.09 166.37)
+			(xy 445.77 41.91) (xy 471.17 41.91)
 		)
 		(stroke
 			(width 0)
@@ -8515,7 +8155,7 @@
 	)
 	(wire
 		(pts
-			(xy 453.39 66.04) (xy 478.79 66.04)
+			(xy 445.77 241.3) (xy 471.17 241.3)
 		)
 		(stroke
 			(width 0)
@@ -8595,7 +8235,7 @@
 	)
 	(wire
 		(pts
-			(xy 462.28 312.42) (xy 453.39 312.42)
+			(xy 528.32 203.2) (xy 519.43 203.2)
 		)
 		(stroke
 			(width 0)
@@ -8625,7 +8265,7 @@
 	)
 	(wire
 		(pts
-			(xy 532.13 176.53) (xy 532.13 184.15)
+			(xy 534.67 97.79) (xy 534.67 105.41)
 		)
 		(stroke
 			(width 0)
@@ -8665,7 +8305,7 @@
 	)
 	(wire
 		(pts
-			(xy 462.28 335.28) (xy 453.39 335.28)
+			(xy 528.32 226.06) (xy 519.43 226.06)
 		)
 		(stroke
 			(width 0)
@@ -8695,7 +8335,7 @@
 	)
 	(wire
 		(pts
-			(xy 462.28 304.8) (xy 453.39 304.8)
+			(xy 528.32 195.58) (xy 519.43 195.58)
 		)
 		(stroke
 			(width 0)
@@ -8704,7 +8344,7 @@
 		(uuid "fec2e60a-a695-46c1-9304-9bb8a6a101a8")
 	)
 	(label "C6_SDIO_D2_P4"
-		(at 453.39 237.49 180)
+		(at 445.77 152.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8714,7 +8354,7 @@
 		(uuid "00c7c219-f28a-4596-ae6e-93ca4e8f9ade")
 	)
 	(label "GPIO47"
-		(at 513.08 320.04 180)
+		(at 519.43 355.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8734,7 +8374,7 @@
 		(uuid "01e4f78d-42d3-493f-9122-f7132e92b73b")
 	)
 	(label "ETH_RXD0_P4"
-		(at 478.79 46.99 0)
+		(at 471.17 210.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8775,7 +8415,7 @@
 		(uuid "08016c4e-efbd-4af6-9d9e-9ef8e818ae5c")
 	)
 	(label "C6_EN_DRV"
-		(at 453.39 266.7 180)
+		(at 445.77 173.99 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8785,7 +8425,7 @@
 		(uuid "08b8f99d-5452-4639-a7d8-b9571d69f5ca")
 	)
 	(label "GPIO53"
-		(at 513.08 335.28 180)
+		(at 519.43 363.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8795,7 +8435,7 @@
 		(uuid "0a87cbb5-8792-41aa-b306-e86564970499")
 	)
 	(label "CSI_DATA0_P4_N"
-		(at 544.83 110.49 0)
+		(at 544.83 27.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8805,7 +8445,7 @@
 		(uuid "0a89a86f-c2dc-4e86-ad61-5f1baee3b61e")
 	)
 	(label "CSI_DATA1_P4_P"
-		(at 544.83 133.35 0)
+		(at 544.83 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8815,7 +8455,7 @@
 		(uuid "0aa6d385-d9fd-4d0b-8518-6e52f4a96655")
 	)
 	(label "C6_SDIO_D1_P4"
-		(at 453.39 229.87 180)
+		(at 445.77 144.78 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8835,7 +8475,7 @@
 		(uuid "0c584c86-9bbf-436d-a2aa-0ae3a72e3cd9")
 	)
 	(label "GPIO6"
-		(at 513.08 279.4 180)
+		(at 519.43 328.93 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8855,7 +8495,7 @@
 		(uuid "0d4a52a3-2e08-49bf-98d3-d2215f442ad1")
 	)
 	(label "USB_HS_VBUS_SENSE"
-		(at 551.18 368.3 0)
+		(at 471.17 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8906,7 +8546,7 @@
 		(uuid "16a9f6cc-c72a-49aa-a68f-a4b95dfce6f6")
 	)
 	(label "CAM_RESET_DRV"
-		(at 516.89 171.45 180)
+		(at 519.43 92.71 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8946,7 +8586,7 @@
 		(uuid "1dca1df5-6758-464a-bd21-d8c3fbb82bd1")
 	)
 	(label "C6_SDIO_D3_P4"
-		(at 453.39 245.11 180)
+		(at 445.77 160.02 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8986,7 +8626,7 @@
 		(uuid "240b719b-0094-4f5d-ae12-e7bf981faf56")
 	)
 	(label "CSI_CLK_P4_N"
-		(at 544.83 140.97 0)
+		(at 544.83 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9088,7 +8728,7 @@
 		(uuid "2f7175a7-106f-4808-ad54-95e7ffde6db4")
 	)
 	(label "SD_D2_P4"
-		(at 453.39 327.66 180)
+		(at 519.43 218.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9120,7 +8760,7 @@
 		(uuid "383b085f-54a3-4b81-a1e5-1dd5756c604f")
 	)
 	(label "USB_HS_N"
-		(at 525.78 353.06 180)
+		(at 445.77 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9130,7 +8770,7 @@
 		(uuid "39008809-fe12-45de-a751-ae209001309f")
 	)
 	(label "DSI_CLK_P4_P"
-		(at 519.43 242.57 180)
+		(at 519.43 162.56 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9160,7 +8800,7 @@
 		(uuid "3d3d02ca-d77c-4a9a-b747-97c34b85e0b6")
 	)
 	(label "CODEC_LRCK_P4"
-		(at 527.05 46.99 180)
+		(at 519.43 269.24 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9170,7 +8810,7 @@
 		(uuid "3f9183b7-374a-400c-a873-3fbd8f77b620")
 	)
 	(label "DSI_DATA1_P4_P"
-		(at 519.43 227.33 180)
+		(at 519.43 147.32 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9180,7 +8820,7 @@
 		(uuid "4099139c-aafe-43c5-bc72-013a588b3628")
 	)
 	(label "GPIO2"
-		(at 525.78 269.24 0)
+		(at 544.83 313.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9231,7 +8871,7 @@
 		(uuid "459b64c3-b969-45f6-9789-c666a2084113")
 	)
 	(label "GPIO35"
-		(at 453.39 34.29 180)
+		(at 445.77 195.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9261,7 +8901,7 @@
 		(uuid "48aa802d-9cfc-4e5c-bae9-872fc8db9c05")
 	)
 	(label "CSI_CLK_P4_P"
-		(at 544.83 148.59 0)
+		(at 544.83 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9291,7 +8931,7 @@
 		(uuid "49c9af2c-883e-44a9-ae71-3c97a52cf385")
 	)
 	(label "GPIO4"
-		(at 513.08 274.32 180)
+		(at 519.43 321.31 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9321,7 +8961,7 @@
 		(uuid "4e48546d-c222-43cb-adcd-699531039dc6")
 	)
 	(label "I2C_SDA"
-		(at 453.39 166.37 180)
+		(at 445.77 41.91 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9331,7 +8971,7 @@
 		(uuid "4f7fc174-268c-4329-9450-e0800ae382da")
 	)
 	(label "GPIO45"
-		(at 513.08 314.96 180)
+		(at 519.43 347.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9472,7 +9112,7 @@
 		(uuid "5c103675-4837-43f5-b80b-4aa24377509d")
 	)
 	(label "GPIO32"
-		(at 551.18 302.26 180)
+		(at 519.43 344.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9492,7 +9132,7 @@
 		(uuid "616c8aab-45c1-41ee-980e-8d2a83366b09")
 	)
 	(label "C6_SDIO_CLK_P4"
-		(at 453.39 194.31 180)
+		(at 445.77 110.49 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9522,7 +9162,7 @@
 		(uuid "654bba20-5f9f-4672-bd41-b5e3b13bc138")
 	)
 	(label "GPIO22"
-		(at 513.08 294.64 180)
+		(at 519.43 332.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9622,7 +9262,7 @@
 		(uuid "69c0187e-3c0c-4ede-a62e-366f0b17782a")
 	)
 	(label "SD_D0_P4"
-		(at 453.39 312.42 180)
+		(at 519.43 203.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9633,7 +9273,7 @@
 		(uuid "6a69e9e1-9837-486f-a8e7-e7f75eb3e76b")
 	)
 	(label "CSI_DATA0_P4_P"
-		(at 544.83 118.11 0)
+		(at 544.83 35.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9643,7 +9283,7 @@
 		(uuid "6ab73479-feca-4c8e-a0aa-9c496041e515")
 	)
 	(label "ETH_CRS_DV_P4"
-		(at 478.79 59.69 0)
+		(at 471.17 226.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9653,7 +9293,7 @@
 		(uuid "6b2907b0-929f-4cf5-b3ce-58b9f480cbd5")
 	)
 	(label "USB_JTAG_P"
-		(at 453.39 149.86 180)
+		(at 445.77 67.31 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9663,7 +9303,7 @@
 		(uuid "6d47e371-d10e-44b0-85e8-eabefae9af2b")
 	)
 	(label "DSI_DATA1_P4_N"
-		(at 519.43 219.71 180)
+		(at 519.43 139.7 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9673,7 +9313,7 @@
 		(uuid "6e767c91-dbdd-46de-af4e-21ca31610887")
 	)
 	(label "GPIO27"
-		(at 551.18 289.56 180)
+		(at 519.43 340.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9745,7 +9385,7 @@
 		(uuid "8339489d-1f17-4c6e-a7bc-05a056335786")
 	)
 	(label "ETH_TXEN"
-		(at 453.39 40.64 180)
+		(at 445.77 203.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9755,7 +9395,7 @@
 		(uuid "83851b71-7ea1-4c7f-9a89-24b6cfbc305b")
 	)
 	(label "ETH_MDC"
-		(at 453.39 66.04 180)
+		(at 445.77 241.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9776,7 +9416,7 @@
 		(uuid "85337a43-8417-42d3-8810-d93074ee2a74")
 	)
 	(label "CODEC_MCLK_P4"
-		(at 527.05 34.29 180)
+		(at 519.43 254 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9786,7 +9426,7 @@
 		(uuid "859b124c-0cd0-4925-8a3b-77d84b866292")
 	)
 	(label "GPIO1"
-		(at 513.08 266.7 180)
+		(at 519.43 309.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9796,7 +9436,7 @@
 		(uuid "85d81df0-adf7-4059-afb7-d1d8730531a6")
 	)
 	(label "CODEC_BCLK_P4"
-		(at 527.05 40.64 180)
+		(at 519.43 261.62 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9817,7 +9457,7 @@
 		(uuid "8a24cede-a378-4f09-b863-5720faa18ecb")
 	)
 	(label "DSI_CLK_P4_N"
-		(at 519.43 234.95 180)
+		(at 519.43 154.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9857,7 +9497,7 @@
 		(uuid "8c91f202-dd92-43b4-ad1c-fe4fe3f41a03")
 	)
 	(label "GPIO46"
-		(at 513.08 317.5 180)
+		(at 519.43 351.79 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9877,7 +9517,7 @@
 		(uuid "8e9b59f7-50ee-40ac-a23f-23d950b2af6e")
 	)
 	(label "DSI_DATA0_P4_P"
-		(at 519.43 212.09 180)
+		(at 519.43 132.08 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9907,7 +9547,7 @@
 		(uuid "91ec5805-e5ec-45ea-b8c9-031349c9e0ae")
 	)
 	(label "GPIO5"
-		(at 513.08 276.86 180)
+		(at 519.43 325.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9927,7 +9567,7 @@
 		(uuid "978ea10d-e4e6-4557-8d41-810695d61295")
 	)
 	(label "USB_JTAG_N"
-		(at 453.39 140.97 180)
+		(at 445.77 59.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9948,7 +9588,7 @@
 		(uuid "9d52f32a-a64d-4069-a305-9066ce236647")
 	)
 	(label "GPIO48"
-		(at 513.08 322.58 180)
+		(at 519.43 359.41 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9989,7 +9629,7 @@
 		(uuid "aa7a4b3b-f89b-4894-8661-c9f5004d81ba")
 	)
 	(label "CODEC_ADC_DATA_P4"
-		(at 552.45 59.69 0)
+		(at 544.83 284.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9999,7 +9639,7 @@
 		(uuid "ab19e7bd-aa04-4441-ba58-7a0b4d80e7ab")
 	)
 	(label "USB_HS_P"
-		(at 525.78 361.95 180)
+		(at 445.77 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10110,7 +9750,7 @@
 		(uuid "b4396c46-9593-417b-85f0-9d3db9c07a71")
 	)
 	(label "ETH_RST_N"
-		(at 453.39 78.74 180)
+		(at 445.77 256.54 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10131,7 +9771,7 @@
 		(uuid "b6bb6161-6a62-4404-9761-61455f538c31")
 	)
 	(label "GPIO0"
-		(at 513.08 264.16 180)
+		(at 519.43 306.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10141,7 +9781,7 @@
 		(uuid "b7448f00-f591-4cac-9eef-e8c28f78442b")
 	)
 	(label "3V3"
-		(at 466.09 114.3 0)
+		(at 471.17 27.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10182,7 +9822,7 @@
 		(uuid "ba50f1fc-f294-44e2-a03e-747ccd7c4db6")
 	)
 	(label "ETH_REF_CLK"
-		(at 478.79 85.09 0)
+		(at 471.17 233.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10212,7 +9852,7 @@
 		(uuid "bea43df3-95d8-4412-8b31-a82efa5d5478")
 	)
 	(label "CSI_DATA1_P4_N"
-		(at 544.83 125.73 0)
+		(at 544.83 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10252,7 +9892,7 @@
 		(uuid "c16c3c48-0c27-471e-8e49-d420980faebe")
 	)
 	(label "CODEC_DAC_DATA_P4"
-		(at 527.05 53.34 180)
+		(at 519.43 276.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10343,7 +9983,7 @@
 		(uuid "cc3b6d88-7438-4139-bf4c-a5446b4e4563")
 	)
 	(label "C6_SDIO_CMD_P4"
-		(at 453.39 214.63 180)
+		(at 445.77 129.54 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10456,7 +10096,7 @@
 		(uuid "d457fc8d-8c8b-436e-9e4c-e1769ef452c0")
 	)
 	(label "ETH_RXD1_P4"
-		(at 478.79 53.34 0)
+		(at 471.17 218.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10476,7 +10116,7 @@
 		(uuid "d5b69493-2b09-4ec1-b3e8-5f743403b2d6")
 	)
 	(label "SD_D3_P4"
-		(at 453.39 335.28 180)
+		(at 519.43 226.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10507,7 +10147,7 @@
 		(uuid "d7ab8202-0bea-4a4e-b791-3a78ddee3b8a")
 	)
 	(label "ETH_TXD0"
-		(at 453.39 27.94 180)
+		(at 445.77 187.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10537,7 +10177,7 @@
 		(uuid "d982d49e-8cd8-4141-a864-cea303244ab2")
 	)
 	(label "SD_CLK_P4"
-		(at 453.39 288.29 180)
+		(at 519.43 176.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10557,7 +10197,7 @@
 		(uuid "dd2f5fa0-eb1f-4271-9810-8c7bba192de2")
 	)
 	(label "C6_SDIO_D0_P4"
-		(at 453.39 222.25 180)
+		(at 445.77 137.16 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10588,7 +10228,7 @@
 		(uuid "e001ec20-b682-46e1-bddb-d3b4fabec854")
 	)
 	(label "GPIO23"
-		(at 513.08 297.18 180)
+		(at 519.43 336.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10598,7 +10238,7 @@
 		(uuid "e0c9e280-76df-4ac2-8d15-877c4d6630c5")
 	)
 	(label "I2C_SCL"
-		(at 453.39 175.26 180)
+		(at 445.77 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10618,7 +10258,7 @@
 		(uuid "e1a7858f-b031-4151-ba75-0225ace85c44")
 	)
 	(label "SD_D1_P4"
-		(at 453.39 320.04 180)
+		(at 519.43 210.82 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10660,7 +10300,7 @@
 		(uuid "e8bec725-bfa5-4e79-9cb3-dd83e243e460")
 	)
 	(label "ETH_MDIO"
-		(at 453.39 72.39 180)
+		(at 445.77 248.92 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10701,7 +10341,7 @@
 		(uuid "edc3af87-d7cd-4d92-892e-81685efbbbce")
 	)
 	(label "DSI_DATA0_P4_N"
-		(at 519.43 204.47 180)
+		(at 519.43 124.46 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10773,7 +10413,7 @@
 		(uuid "f92b204b-91f7-418d-8ef9-52dd127d6e82")
 	)
 	(label "SD_DET"
-		(at 466.09 358.14 0)
+		(at 544.83 240.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10793,7 +10433,7 @@
 		(uuid "f99da3c2-e871-471f-bc11-94989378f92e")
 	)
 	(label "SD_CMD_P4"
-		(at 453.39 304.8 180)
+		(at 519.43 195.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10866,7 +10506,7 @@
 		(uuid "fc70b8c5-fccc-4e34-8b1b-f4e4eebed069")
 	)
 	(label "PA_EN"
-		(at 533.4 67.31 180)
+		(at 519.43 292.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10876,7 +10516,7 @@
 		(uuid "fd0a9a88-f44c-4ecf-a308-2c1bae39026a")
 	)
 	(label "GPIO3"
-		(at 525.78 271.78 0)
+		(at 544.83 317.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10897,7 +10537,7 @@
 	)
 	(hierarchical_label "ETH_CRS_DV"
 		(shape input)
-		(at 453.39 59.69 180)
+		(at 445.77 226.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10909,7 +10549,7 @@
 	)
 	(hierarchical_label "GPIO3"
 		(shape input)
-		(at 513.08 271.78 180)
+		(at 519.43 317.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10920,7 +10560,7 @@
 	)
 	(hierarchical_label "GPIO6"
 		(shape bidirectional)
-		(at 525.78 279.4 0)
+		(at 544.83 328.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10931,7 +10571,7 @@
 	)
 	(hierarchical_label "SD_D1"
 		(shape bidirectional)
-		(at 478.79 320.04 0)
+		(at 544.83 210.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10944,7 +10584,7 @@
 	)
 	(hierarchical_label "DSI_DATA0_P"
 		(shape output)
-		(at 544.83 212.09 0)
+		(at 544.83 132.08 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10955,7 +10595,7 @@
 	)
 	(hierarchical_label "CSI_CLK_N"
 		(shape input)
-		(at 519.43 140.97 180)
+		(at 519.43 58.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10966,7 +10606,7 @@
 	)
 	(hierarchical_label "C6_SDIO_CMD"
 		(shape bidirectional)
-		(at 478.79 214.63 0)
+		(at 471.17 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10979,7 +10619,7 @@
 	)
 	(hierarchical_label "CODEC_ADC_DATA"
 		(shape input)
-		(at 527.05 59.69 180)
+		(at 519.43 284.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10990,7 +10630,7 @@
 	)
 	(hierarchical_label "CSI_DATA1_N"
 		(shape input)
-		(at 519.43 125.73 180)
+		(at 519.43 43.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11001,7 +10641,7 @@
 	)
 	(hierarchical_label "ETH_REF_CLK"
 		(shape input)
-		(at 453.39 85.09 180)
+		(at 445.77 233.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11013,7 +10653,7 @@
 	)
 	(hierarchical_label "USB_JTAG_CONN_N"
 		(shape bidirectional)
-		(at 478.79 140.97 0)
+		(at 471.17 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11024,7 +10664,7 @@
 	)
 	(hierarchical_label "GPIO47"
 		(shape bidirectional)
-		(at 525.78 320.04 0)
+		(at 544.83 355.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11035,7 +10675,7 @@
 	)
 	(hierarchical_label "GPIO22"
 		(shape bidirectional)
-		(at 525.78 294.64 0)
+		(at 544.83 332.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11046,7 +10686,7 @@
 	)
 	(hierarchical_label "GPIO0"
 		(shape bidirectional)
-		(at 525.78 264.16 0)
+		(at 544.83 306.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11057,7 +10697,7 @@
 	)
 	(hierarchical_label "CODEC_LRCK"
 		(shape output)
-		(at 552.45 46.99 0)
+		(at 544.83 269.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11068,7 +10708,7 @@
 	)
 	(hierarchical_label "DSI_DATA0_N"
 		(shape output)
-		(at 544.83 204.47 0)
+		(at 544.83 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11079,7 +10719,7 @@
 	)
 	(hierarchical_label "C6_SDIO_D2"
 		(shape bidirectional)
-		(at 478.79 237.49 0)
+		(at 471.17 152.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11092,7 +10732,7 @@
 	)
 	(hierarchical_label "3V3"
 		(shape input)
-		(at 453.39 114.3 180)
+		(at 445.77 27.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11103,7 +10743,7 @@
 	)
 	(hierarchical_label "CAM_RESET"
 		(shape output)
-		(at 544.83 158.75 0)
+		(at 547.37 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11114,7 +10754,7 @@
 	)
 	(hierarchical_label "C6_SDIO_CLK"
 		(shape output)
-		(at 478.79 194.31 0)
+		(at 471.17 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11127,7 +10767,7 @@
 	)
 	(hierarchical_label "DSI_CLK_P"
 		(shape output)
-		(at 544.83 242.57 0)
+		(at 544.83 162.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11138,7 +10778,7 @@
 	)
 	(hierarchical_label "C6_EN"
 		(shape output)
-		(at 478.79 266.7 0)
+		(at 471.17 173.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11149,7 +10789,7 @@
 	)
 	(hierarchical_label "USB_HS_VBUS_SENSE"
 		(shape input)
-		(at 525.78 368.3 180)
+		(at 445.77 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11160,7 +10800,7 @@
 	)
 	(hierarchical_label "DSI_DATA1_P"
 		(shape output)
-		(at 544.83 227.33 0)
+		(at 544.83 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11171,7 +10811,7 @@
 	)
 	(hierarchical_label "SD_CLK"
 		(shape output)
-		(at 478.79 288.29 0)
+		(at 544.83 176.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11182,7 +10822,7 @@
 	)
 	(hierarchical_label "CSI_DATA0_N"
 		(shape input)
-		(at 519.43 110.49 180)
+		(at 519.43 27.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11193,7 +10833,7 @@
 	)
 	(hierarchical_label "GPIO2"
 		(shape input)
-		(at 513.08 269.24 180)
+		(at 519.43 313.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11204,7 +10844,7 @@
 	)
 	(hierarchical_label "CODEC_BCLK"
 		(shape output)
-		(at 552.45 40.64 0)
+		(at 544.83 261.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11215,7 +10855,7 @@
 	)
 	(hierarchical_label "SD_D0"
 		(shape bidirectional)
-		(at 478.79 312.42 0)
+		(at 544.83 203.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11228,7 +10868,7 @@
 	)
 	(hierarchical_label "ETH_TXD1"
 		(shape output)
-		(at 478.79 34.29 0)
+		(at 471.17 195.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11240,7 +10880,7 @@
 	)
 	(hierarchical_label "DSI_CLK_N"
 		(shape output)
-		(at 544.83 234.95 0)
+		(at 544.83 154.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11251,7 +10891,7 @@
 	)
 	(hierarchical_label "SD_D2"
 		(shape bidirectional)
-		(at 478.79 327.66 0)
+		(at 544.83 218.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11264,7 +10904,7 @@
 	)
 	(hierarchical_label "GPIO45"
 		(shape bidirectional)
-		(at 525.78 314.96 0)
+		(at 544.83 347.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11275,7 +10915,7 @@
 	)
 	(hierarchical_label "CSI_DATA0_P"
 		(shape input)
-		(at 519.43 118.11 180)
+		(at 519.43 35.56 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11286,7 +10926,7 @@
 	)
 	(hierarchical_label "ETH_RXD0"
 		(shape input)
-		(at 453.39 46.99 180)
+		(at 445.77 210.82 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11298,7 +10938,7 @@
 	)
 	(hierarchical_label "GPIO46"
 		(shape bidirectional)
-		(at 525.78 317.5 0)
+		(at 544.83 351.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11309,7 +10949,7 @@
 	)
 	(hierarchical_label "SD_DET"
 		(shape input)
-		(at 453.39 358.14 180)
+		(at 519.43 240.03 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11320,7 +10960,7 @@
 	)
 	(hierarchical_label "C6_SDIO_D1"
 		(shape bidirectional)
-		(at 478.79 229.87 0)
+		(at 471.17 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11333,7 +10973,7 @@
 	)
 	(hierarchical_label "SD_CMD"
 		(shape bidirectional)
-		(at 478.79 304.8 0)
+		(at 544.83 195.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11346,7 +10986,7 @@
 	)
 	(hierarchical_label "DSI_DATA1_N"
 		(shape output)
-		(at 544.83 219.71 0)
+		(at 544.83 139.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11357,7 +10997,7 @@
 	)
 	(hierarchical_label "ETH_TXD0"
 		(shape output)
-		(at 478.79 27.94 0)
+		(at 471.17 187.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11369,7 +11009,7 @@
 	)
 	(hierarchical_label "ETH_TXEN"
 		(shape output)
-		(at 478.79 40.64 0)
+		(at 471.17 203.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11381,7 +11021,7 @@
 	)
 	(hierarchical_label "USB_HS_CONN_N"
 		(shape bidirectional)
-		(at 551.18 353.06 0)
+		(at 471.17 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11392,7 +11032,7 @@
 	)
 	(hierarchical_label "GPIO53"
 		(shape bidirectional)
-		(at 525.78 335.28 0)
+		(at 544.83 363.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11403,7 +11043,7 @@
 	)
 	(hierarchical_label "CSI_CLK_P"
 		(shape input)
-		(at 519.43 148.59 180)
+		(at 519.43 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11414,7 +11054,7 @@
 	)
 	(hierarchical_label "USB_JTAG_CONN_P"
 		(shape bidirectional)
-		(at 478.79 149.86 0)
+		(at 471.17 67.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11425,7 +11065,7 @@
 	)
 	(hierarchical_label "ETH_MDIO"
 		(shape bidirectional)
-		(at 478.79 72.39 0)
+		(at 471.17 248.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11437,7 +11077,7 @@
 	)
 	(hierarchical_label "GPIO48"
 		(shape bidirectional)
-		(at 525.78 322.58 0)
+		(at 544.83 359.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11448,7 +11088,7 @@
 	)
 	(hierarchical_label "C6_SDIO_D3"
 		(shape bidirectional)
-		(at 478.79 245.11 0)
+		(at 471.17 160.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11461,7 +11101,7 @@
 	)
 	(hierarchical_label "I2C_SCL"
 		(shape bidirectional)
-		(at 466.09 175.26 0)
+		(at 471.17 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11472,7 +11112,7 @@
 	)
 	(hierarchical_label "GPIO27"
 		(shape bidirectional)
-		(at 563.88 289.56 0)
+		(at 544.83 340.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11483,7 +11123,7 @@
 	)
 	(hierarchical_label "GPIO5"
 		(shape bidirectional)
-		(at 525.78 276.86 0)
+		(at 544.83 325.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11494,7 +11134,7 @@
 	)
 	(hierarchical_label "C6_SDIO_D0"
 		(shape bidirectional)
-		(at 478.79 222.25 0)
+		(at 471.17 137.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11507,7 +11147,7 @@
 	)
 	(hierarchical_label "GPIO23"
 		(shape bidirectional)
-		(at 525.78 297.18 0)
+		(at 544.83 336.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11518,7 +11158,7 @@
 	)
 	(hierarchical_label "ETH_MDC"
 		(shape output)
-		(at 478.79 66.04 0)
+		(at 471.17 241.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11530,7 +11170,7 @@
 	)
 	(hierarchical_label "GPIO32"
 		(shape bidirectional)
-		(at 563.88 302.26 0)
+		(at 544.83 344.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11541,7 +11181,7 @@
 	)
 	(hierarchical_label "ETH_RXD1"
 		(shape input)
-		(at 453.39 53.34 180)
+		(at 445.77 218.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11553,7 +11193,7 @@
 	)
 	(hierarchical_label "CODEC_DAC_DATA"
 		(shape output)
-		(at 552.45 53.34 0)
+		(at 544.83 276.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11564,7 +11204,7 @@
 	)
 	(hierarchical_label "CODEC_MCLK"
 		(shape output)
-		(at 552.45 34.29 0)
+		(at 544.83 254 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11575,7 +11215,7 @@
 	)
 	(hierarchical_label "I2C_SDA"
 		(shape bidirectional)
-		(at 466.09 166.37 0)
+		(at 471.17 41.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11586,7 +11226,7 @@
 	)
 	(hierarchical_label "CSI_DATA1_P"
 		(shape input)
-		(at 519.43 133.35 180)
+		(at 519.43 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11597,7 +11237,7 @@
 	)
 	(hierarchical_label "USB_HS_CONN_P"
 		(shape bidirectional)
-		(at 551.18 361.95 0)
+		(at 471.17 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11608,7 +11248,7 @@
 	)
 	(hierarchical_label "ETH_RST_N"
 		(shape output)
-		(at 478.79 78.74 0)
+		(at 471.17 256.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11620,7 +11260,7 @@
 	)
 	(hierarchical_label "GPIO1"
 		(shape bidirectional)
-		(at 525.78 266.7 0)
+		(at 544.83 309.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11631,7 +11271,7 @@
 	)
 	(hierarchical_label "GPIO4"
 		(shape bidirectional)
-		(at 525.78 274.32 0)
+		(at 544.83 321.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11642,7 +11282,7 @@
 	)
 	(hierarchical_label "SD_D3"
 		(shape bidirectional)
-		(at 478.79 335.28 0)
+		(at 544.83 226.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11655,7 +11295,7 @@
 	)
 	(hierarchical_label "PA_EN"
 		(shape output)
-		(at 546.1 67.31 0)
+		(at 544.83 292.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12037,7 +11677,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:2N7002")
-		(at 529.59 171.45 0)
+		(at 532.13 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12047,7 +11687,7 @@
 		(dnp no)
 		(uuid "075b1e5f-2643-4c63-878c-82190a218d64")
 		(property "Reference" "Q1"
-			(at 535.94 172.7201 0)
+			(at 538.48 93.9801 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12058,7 +11698,7 @@
 			)
 		)
 		(property "Value" "2N7002"
-			(at 535.94 170.1801 0)
+			(at 538.48 91.4401 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12069,7 +11709,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 534.67 173.355 0)
+			(at 537.21 94.615 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12082,7 +11722,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/2N7002.pdf"
-			(at 534.67 175.26 0)
+			(at 537.21 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12094,7 +11734,7 @@
 			)
 		)
 		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
-			(at 529.59 171.45 0)
+			(at 532.13 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12105,7 +11745,7 @@
 			)
 		)
 		(property "MPN" "2N7002,215"
-			(at 529.59 171.45 0)
+			(at 532.13 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12116,7 +11756,7 @@
 			)
 		)
 		(property "Manufacturer" "Nexperia"
-			(at 529.59 171.45 0)
+			(at 532.13 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12127,7 +11767,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 529.59 171.45 0)
+			(at 532.13 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12138,7 +11778,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 529.59 171.45 0)
+			(at 532.13 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12168,7 +11808,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 532.13 204.47 90)
+		(at 532.13 124.46 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12178,7 +11818,7 @@
 		(dnp no)
 		(uuid "07b38f39-a134-4ef1-aac1-a59e88bb6a93")
 		(property "Reference" "R64"
-			(at 532.13 199.898 90)
+			(at 532.13 119.888 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12188,7 +11828,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 532.13 202.438 90)
+			(at 532.13 122.428 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12198,7 +11838,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 532.13 206.248 90)
+			(at 532.13 126.238 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12209,7 +11849,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 532.13 204.47 0)
+			(at 532.13 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12220,7 +11860,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 532.13 204.47 0)
+			(at 532.13 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12231,7 +11871,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 532.13 204.47 90)
+			(at 532.13 124.46 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12242,7 +11882,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 532.13 204.47 90)
+			(at 532.13 124.46 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12253,7 +11893,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 532.13 204.47 90)
+			(at 532.13 124.46 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12264,7 +11904,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 532.13 204.47 90)
+			(at 532.13 124.46 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12880,7 +12520,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 473.71 198.12 0)
+		(at 466.09 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12891,7 +12531,7 @@
 		(fields_autoplaced yes)
 		(uuid "12de9fcf-2373-4112-8003-0b31e2d0b246")
 		(property "Reference" "C54"
-			(at 477.52 196.8499 0)
+			(at 469.9 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12902,7 +12542,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 477.52 199.3899 0)
+			(at 469.9 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12913,7 +12553,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 474.6752 201.93 0)
+			(at 467.0552 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12924,7 +12564,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 473.71 198.12 0)
+			(at 466.09 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12935,7 +12575,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 473.71 198.12 0)
+			(at 466.09 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12946,7 +12586,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 473.71 198.12 0)
+			(at 466.09 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12957,7 +12597,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 473.71 198.12 0)
+			(at 466.09 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13121,7 +12761,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 532.13 234.95 90)
+		(at 532.13 154.94 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13131,7 +12771,7 @@
 		(dnp no)
 		(uuid "14a65198-b2af-494d-a1bd-3aec6fdab552")
 		(property "Reference" "R68"
-			(at 532.13 230.378 90)
+			(at 532.13 150.368 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13141,7 +12781,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 532.13 232.918 90)
+			(at 532.13 152.908 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13151,7 +12791,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 532.13 236.728 90)
+			(at 532.13 156.718 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13162,7 +12802,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 532.13 234.95 0)
+			(at 532.13 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13173,7 +12813,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 532.13 234.95 0)
+			(at 532.13 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13184,7 +12824,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 532.13 234.95 90)
+			(at 532.13 154.94 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13195,7 +12835,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 532.13 234.95 90)
+			(at 532.13 154.94 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13206,7 +12846,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 532.13 234.95 90)
+			(at 532.13 154.94 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13217,7 +12857,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 532.13 234.95 90)
+			(at 532.13 154.94 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13322,7 +12962,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 466.09 312.42 270)
+		(at 532.13 203.2 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -13333,7 +12973,7 @@
 		(dnp no)
 		(uuid "178810a6-5d65-4b51-8dee-ca8744ad0207")
 		(property "Reference" "R52"
-			(at 466.09 307.848 90)
+			(at 532.13 198.628 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13343,7 +12983,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 466.09 310.388 90)
+			(at 532.13 201.168 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13353,7 +12993,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 466.09 314.198 90)
+			(at 532.13 204.978 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13364,7 +13004,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 466.09 312.42 0)
+			(at 532.13 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13375,7 +13015,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 466.09 312.42 0)
+			(at 532.13 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13386,7 +13026,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 466.09 312.42 90)
+			(at 532.13 203.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13397,7 +13037,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 466.09 312.42 90)
+			(at 532.13 203.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13408,7 +13048,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 466.09 312.42 90)
+			(at 532.13 203.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13419,7 +13059,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 466.09 312.42 90)
+			(at 532.13 203.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14693,7 +14333,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 466.09 266.7 90)
+		(at 458.47 173.99 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14704,7 +14344,7 @@
 		(fields_autoplaced yes)
 		(uuid "35efcdfe-ee7f-4f2b-9c65-5cd133cd4a8c")
 		(property "Reference" "R37"
-			(at 466.09 260.35 90)
+			(at 458.47 167.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14714,7 +14354,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 466.09 262.89 90)
+			(at 458.47 170.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14724,7 +14364,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 466.09 268.478 90)
+			(at 458.47 175.768 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14735,7 +14375,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF1001V"
-			(at 466.09 266.7 0)
+			(at 458.47 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14746,7 +14386,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 466.09 266.7 0)
+			(at 458.47 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14757,7 +14397,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3EKF1001V"
-			(at 466.09 266.7 90)
+			(at 458.47 173.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14768,7 +14408,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 466.09 266.7 90)
+			(at 458.47 173.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14779,7 +14419,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 466.09 266.7 90)
+			(at 458.47 173.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14790,7 +14430,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 466.09 266.7 90)
+			(at 458.47 173.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14895,7 +14535,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 466.09 245.11 270)
+		(at 458.47 160.02 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -14906,7 +14546,7 @@
 		(dnp no)
 		(uuid "3a43053d-d969-48b5-a0ca-421a25efb77c")
 		(property "Reference" "R48"
-			(at 466.09 240.538 90)
+			(at 458.47 155.448 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14916,7 +14556,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 466.09 243.078 90)
+			(at 458.47 157.988 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14926,7 +14566,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 466.09 246.888 90)
+			(at 458.47 161.798 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14937,7 +14577,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 466.09 245.11 0)
+			(at 458.47 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14948,7 +14588,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 466.09 245.11 0)
+			(at 458.47 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14959,7 +14599,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 466.09 245.11 90)
+			(at 458.47 160.02 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14970,7 +14610,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 466.09 245.11 90)
+			(at 458.47 160.02 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14981,7 +14621,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 466.09 245.11 90)
+			(at 458.47 160.02 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14992,7 +14632,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 466.09 245.11 90)
+			(at 458.47 160.02 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15019,7 +14659,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 538.48 353.06 270)
+		(at 458.47 81.28 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -15030,7 +14670,7 @@
 		(dnp no)
 		(uuid "3b5d6eb3-a984-4bdb-9748-0d387ec9edd8")
 		(property "Reference" "R111"
-			(at 538.48 348.488 90)
+			(at 458.47 76.708 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15040,7 +14680,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 538.48 351.028 90)
+			(at 458.47 79.248 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15050,7 +14690,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 538.48 354.838 90)
+			(at 458.47 83.058 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15061,7 +14701,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 538.48 353.06 0)
+			(at 458.47 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15072,7 +14712,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 538.48 353.06 0)
+			(at 458.47 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15083,7 +14723,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 538.48 353.06 90)
+			(at 458.47 81.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15094,7 +14734,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 538.48 353.06 90)
+			(at 458.47 81.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15105,7 +14745,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 538.48 353.06 90)
+			(at 458.47 81.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15116,7 +14756,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 538.48 353.06 90)
+			(at 458.47 81.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16011,7 +15651,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 466.09 320.04 270)
+		(at 532.13 210.82 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -16022,7 +15662,7 @@
 		(dnp no)
 		(uuid "44ec63f0-d4c5-4256-b3fa-671538fcf7e9")
 		(property "Reference" "R53"
-			(at 466.09 315.468 90)
+			(at 532.13 206.248 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16032,7 +15672,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 466.09 318.008 90)
+			(at 532.13 208.788 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16042,7 +15682,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 466.09 321.818 90)
+			(at 532.13 212.598 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16053,7 +15693,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 466.09 320.04 0)
+			(at 532.13 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16064,7 +15704,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 466.09 320.04 0)
+			(at 532.13 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16075,7 +15715,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 466.09 320.04 90)
+			(at 532.13 210.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16086,7 +15726,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 466.09 320.04 90)
+			(at 532.13 210.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16097,7 +15737,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 466.09 320.04 90)
+			(at 532.13 210.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16108,7 +15748,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 466.09 320.04 90)
+			(at 532.13 210.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17087,7 +16727,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 532.13 140.97 270)
+		(at 532.13 58.42 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -17098,7 +16738,7 @@
 		(dnp no)
 		(uuid "4eecf46a-edf8-4599-9c70-b2b7dc577988")
 		(property "Reference" "R60"
-			(at 532.13 136.398 90)
+			(at 532.13 53.848 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17108,7 +16748,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 532.13 138.938 90)
+			(at 532.13 56.388 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17118,7 +16758,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 532.13 142.748 90)
+			(at 532.13 60.198 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17129,7 +16769,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 532.13 140.97 0)
+			(at 532.13 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17140,7 +16780,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 532.13 140.97 0)
+			(at 532.13 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17151,7 +16791,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 532.13 140.97 90)
+			(at 532.13 58.42 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17162,7 +16802,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 532.13 140.97 90)
+			(at 532.13 58.42 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17173,7 +16813,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 532.13 140.97 90)
+			(at 532.13 58.42 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17184,7 +16824,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 532.13 140.97 90)
+			(at 532.13 58.42 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17645,7 +17285,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 466.09 194.31 270)
+		(at 458.47 110.49 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -17656,7 +17296,7 @@
 		(dnp no)
 		(uuid "5e4c4104-ddfb-4392-ae95-26a90d776aa3")
 		(property "Reference" "R49"
-			(at 466.09 189.738 90)
+			(at 458.47 105.918 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17666,7 +17306,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 466.09 192.278 90)
+			(at 458.47 108.458 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17676,7 +17316,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 466.09 196.088 90)
+			(at 458.47 112.268 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17687,7 +17327,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 466.09 194.31 0)
+			(at 458.47 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17698,7 +17338,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 466.09 194.31 0)
+			(at 458.47 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17709,7 +17349,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 466.09 194.31 90)
+			(at 458.47 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17720,7 +17360,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 466.09 194.31 90)
+			(at 458.47 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17731,7 +17371,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 466.09 194.31 90)
+			(at 458.47 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17742,7 +17382,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 466.09 194.31 90)
+			(at 458.47 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18220,7 +17860,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 466.09 288.29 270)
+		(at 532.13 176.53 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -18231,7 +17871,7 @@
 		(dnp no)
 		(uuid "650d5e3e-f74c-4604-929e-efd4ca1e0fa9")
 		(property "Reference" "R50"
-			(at 466.09 283.718 90)
+			(at 532.13 171.958 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18241,7 +17881,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 466.09 286.258 90)
+			(at 532.13 174.498 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18251,7 +17891,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 466.09 290.068 90)
+			(at 532.13 178.308 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18262,7 +17902,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 466.09 288.29 0)
+			(at 532.13 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18273,7 +17913,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 466.09 288.29 0)
+			(at 532.13 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18284,7 +17924,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 466.09 288.29 90)
+			(at 532.13 176.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18295,7 +17935,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 466.09 288.29 90)
+			(at 532.13 176.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18306,7 +17946,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 466.09 288.29 90)
+			(at 532.13 176.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18317,7 +17957,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 466.09 288.29 90)
+			(at 532.13 176.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18344,7 +17984,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 520.7 185.42 0)
+		(at 523.24 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18355,7 +17995,7 @@
 		(fields_autoplaced yes)
 		(uuid "65bf7287-58c3-4c38-9852-dea3dcffbad3")
 		(property "Reference" "#PWR094"
-			(at 520.7 191.77 0)
+			(at 523.24 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18366,7 +18006,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 520.7 190.5 0)
+			(at 523.24 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18376,7 +18016,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 520.7 185.42 0)
+			(at 523.24 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18387,7 +18027,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 520.7 185.42 0)
+			(at 523.24 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18398,7 +18038,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 520.7 185.42 0)
+			(at 523.24 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18749,7 +18389,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 539.75 46.99 270)
+		(at 532.13 269.24 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -18760,7 +18400,7 @@
 		(dnp no)
 		(uuid "69c1fc65-5fed-4b2a-b71b-4400ade9efef")
 		(property "Reference" "R98"
-			(at 539.75 43.18 90)
+			(at 532.13 265.43 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18770,7 +18410,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 539.75 44.958 90)
+			(at 532.13 267.208 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18780,7 +18420,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 539.75 48.768 90)
+			(at 532.13 271.018 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18791,7 +18431,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 539.75 46.99 0)
+			(at 532.13 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18802,7 +18442,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 539.75 46.99 0)
+			(at 532.13 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18813,7 +18453,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 539.75 46.99 90)
+			(at 532.13 269.24 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18824,7 +18464,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 539.75 46.99 90)
+			(at 532.13 269.24 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18835,7 +18475,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 539.75 46.99 90)
+			(at 532.13 269.24 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18846,7 +18486,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 539.75 46.99 90)
+			(at 532.13 269.24 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19653,7 +19293,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 466.09 46.99 270)
+		(at 458.47 210.82 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -19664,7 +19304,7 @@
 		(dnp no)
 		(uuid "76cc8c94-9c6c-4383-a4dc-8cbb3e1f2aba")
 		(property "Reference" "R91"
-			(at 466.09 43.18 90)
+			(at 458.47 207.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19674,7 +19314,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 466.09 44.958 90)
+			(at 458.47 208.788 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19684,7 +19324,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 466.09 48.768 90)
+			(at 458.47 212.598 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19695,7 +19335,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 466.09 46.99 0)
+			(at 458.47 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19706,7 +19346,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 466.09 46.99 0)
+			(at 458.47 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19717,7 +19357,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 466.09 46.99 90)
+			(at 458.47 210.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19728,7 +19368,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 466.09 46.99 90)
+			(at 458.47 210.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19739,7 +19379,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 466.09 46.99 90)
+			(at 458.47 210.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19750,7 +19390,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 466.09 46.99 90)
+			(at 458.47 210.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19777,7 +19417,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 466.09 327.66 270)
+		(at 532.13 218.44 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -19788,7 +19428,7 @@
 		(dnp no)
 		(uuid "77f4c191-6418-46bd-8a2c-ea4c08eefa1f")
 		(property "Reference" "R54"
-			(at 466.09 323.088 90)
+			(at 532.13 213.868 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19798,7 +19438,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 466.09 325.628 90)
+			(at 532.13 216.408 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19808,7 +19448,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 466.09 329.438 90)
+			(at 532.13 220.218 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19819,7 +19459,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 466.09 327.66 0)
+			(at 532.13 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19830,7 +19470,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 466.09 327.66 0)
+			(at 532.13 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19841,7 +19481,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 466.09 327.66 90)
+			(at 532.13 218.44 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19852,7 +19492,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 466.09 327.66 90)
+			(at 532.13 218.44 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19863,7 +19503,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 466.09 327.66 90)
+			(at 532.13 218.44 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19874,7 +19514,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 466.09 327.66 90)
+			(at 532.13 218.44 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20058,7 +19698,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 473.71 201.93 0)
+		(at 466.09 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20068,7 +19708,7 @@
 		(dnp no)
 		(uuid "7a7bb278-6837-448d-9a26-2791e7126691")
 		(property "Reference" "#PWR087"
-			(at 473.71 208.28 0)
+			(at 466.09 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20079,7 +19719,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 473.71 205.74 0)
+			(at 466.09 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20089,7 +19729,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 473.71 201.93 0)
+			(at 466.09 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20100,7 +19740,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 473.71 201.93 0)
+			(at 466.09 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20111,7 +19751,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 473.71 201.93 0)
+			(at 466.09 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20260,7 +19900,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 466.09 229.87 270)
+		(at 458.47 144.78 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -20271,7 +19911,7 @@
 		(dnp no)
 		(uuid "7b2359c6-bddb-40f1-aac6-c46d73ab31a8")
 		(property "Reference" "R46"
-			(at 466.09 225.298 90)
+			(at 458.47 140.208 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20281,7 +19921,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 466.09 227.838 90)
+			(at 458.47 142.748 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20291,7 +19931,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 466.09 231.648 90)
+			(at 458.47 146.558 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20302,7 +19942,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 466.09 229.87 0)
+			(at 458.47 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20313,7 +19953,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 466.09 229.87 0)
+			(at 458.47 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20324,7 +19964,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 466.09 229.87 90)
+			(at 458.47 144.78 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20335,7 +19975,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 466.09 229.87 90)
+			(at 458.47 144.78 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20346,7 +19986,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 466.09 229.87 90)
+			(at 458.47 144.78 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20357,7 +19997,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 466.09 229.87 90)
+			(at 458.47 144.78 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20384,7 +20024,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 532.13 110.49 270)
+		(at 532.13 27.94 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -20395,7 +20035,7 @@
 		(dnp no)
 		(uuid "7c2a5d4e-36a8-4077-8573-99b2257bcf82")
 		(property "Reference" "R56"
-			(at 532.13 105.918 90)
+			(at 532.13 23.368 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20405,7 +20045,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 532.13 108.458 90)
+			(at 532.13 25.908 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20415,7 +20055,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 532.13 112.268 90)
+			(at 532.13 29.718 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20426,7 +20066,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 532.13 110.49 0)
+			(at 532.13 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20437,7 +20077,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 532.13 110.49 0)
+			(at 532.13 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20448,7 +20088,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 532.13 110.49 90)
+			(at 532.13 27.94 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20459,7 +20099,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 532.13 110.49 90)
+			(at 532.13 27.94 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20470,7 +20110,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 532.13 110.49 90)
+			(at 532.13 27.94 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20481,7 +20121,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 532.13 110.49 90)
+			(at 532.13 27.94 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20508,7 +20148,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 539.75 40.64 270)
+		(at 532.13 261.62 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -20519,7 +20159,7 @@
 		(dnp no)
 		(uuid "7e473f8a-7af8-48eb-af1c-30dc6763e298")
 		(property "Reference" "R97"
-			(at 539.75 36.83 90)
+			(at 532.13 257.81 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20529,7 +20169,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 539.75 38.608 90)
+			(at 532.13 259.588 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20539,7 +20179,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 539.75 42.418 90)
+			(at 532.13 263.398 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20550,7 +20190,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 539.75 40.64 0)
+			(at 532.13 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20561,7 +20201,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 539.75 40.64 0)
+			(at 532.13 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20572,7 +20212,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 539.75 40.64 90)
+			(at 532.13 261.62 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20583,7 +20223,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 539.75 40.64 90)
+			(at 532.13 261.62 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20594,7 +20234,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 539.75 40.64 90)
+			(at 532.13 261.62 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20605,7 +20245,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 539.75 40.64 90)
+			(at 532.13 261.62 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20710,7 +20350,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 532.13 148.59 270)
+		(at 532.13 66.04 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -20721,7 +20361,7 @@
 		(dnp no)
 		(uuid "800f89bb-5bf2-452f-9da9-ec0424902910")
 		(property "Reference" "R61"
-			(at 532.13 144.018 90)
+			(at 532.13 61.468 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20731,7 +20371,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 532.13 146.558 90)
+			(at 532.13 64.008 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20741,7 +20381,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 532.13 150.368 90)
+			(at 532.13 67.818 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20752,7 +20392,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 532.13 148.59 0)
+			(at 532.13 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20763,7 +20403,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 532.13 148.59 0)
+			(at 532.13 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20774,7 +20414,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 532.13 148.59 90)
+			(at 532.13 66.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20785,7 +20425,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 532.13 148.59 90)
+			(at 532.13 66.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20796,7 +20436,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 532.13 148.59 90)
+			(at 532.13 66.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20807,7 +20447,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 532.13 148.59 90)
+			(at 532.13 66.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20971,7 +20611,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 538.48 361.95 270)
+		(at 458.47 88.9 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -20982,7 +20622,7 @@
 		(dnp no)
 		(uuid "83c06976-4dc0-4f7f-8e20-9d8400a04911")
 		(property "Reference" "R112"
-			(at 538.48 357.378 90)
+			(at 458.47 84.328 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20992,7 +20632,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 538.48 359.918 90)
+			(at 458.47 86.868 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21002,7 +20642,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 538.48 363.728 90)
+			(at 458.47 90.678 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21013,7 +20653,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 538.48 361.95 0)
+			(at 458.47 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21024,7 +20664,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 538.48 361.95 0)
+			(at 458.47 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21035,7 +20675,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 538.48 361.95 90)
+			(at 458.47 88.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21046,7 +20686,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 538.48 361.95 90)
+			(at 458.47 88.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21057,7 +20697,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 538.48 361.95 90)
+			(at 458.47 88.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21068,7 +20708,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 538.48 361.95 90)
+			(at 458.47 88.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21685,7 +21325,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 466.09 214.63 270)
+		(at 458.47 129.54 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -21696,7 +21336,7 @@
 		(dnp no)
 		(uuid "8d60d2fa-2177-4c96-be03-cf24923ef51e")
 		(property "Reference" "R44"
-			(at 466.09 210.058 90)
+			(at 458.47 124.968 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21706,7 +21346,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 466.09 212.598 90)
+			(at 458.47 127.508 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21716,7 +21356,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 466.09 216.408 90)
+			(at 458.47 131.318 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21727,7 +21367,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 466.09 214.63 0)
+			(at 458.47 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21738,7 +21378,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 466.09 214.63 0)
+			(at 458.47 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21749,7 +21389,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 466.09 214.63 90)
+			(at 458.47 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21760,7 +21400,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 466.09 214.63 90)
+			(at 458.47 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21771,7 +21411,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 466.09 214.63 90)
+			(at 458.47 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21782,7 +21422,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 466.09 214.63 90)
+			(at 458.47 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21809,7 +21449,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 466.09 149.86 270)
+		(at 458.47 67.31 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -21820,7 +21460,7 @@
 		(dnp no)
 		(uuid "907e97bd-839b-4bd9-a54c-43335941a5da")
 		(property "Reference" "R11"
-			(at 466.09 145.288 90)
+			(at 458.47 62.738 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21830,7 +21470,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 466.09 147.828 90)
+			(at 458.47 65.278 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21840,7 +21480,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 466.09 151.638 90)
+			(at 458.47 69.088 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21851,7 +21491,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 466.09 149.86 0)
+			(at 458.47 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21862,7 +21502,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 466.09 149.86 0)
+			(at 458.47 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21873,7 +21513,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 466.09 149.86 90)
+			(at 458.47 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21884,7 +21524,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 466.09 149.86 90)
+			(at 458.47 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21895,7 +21535,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 466.09 149.86 90)
+			(at 458.47 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21906,7 +21546,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 466.09 149.86 90)
+			(at 458.47 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21933,7 +21573,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 473.71 295.91 0)
+		(at 539.75 184.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21943,7 +21583,7 @@
 		(dnp no)
 		(uuid "916685a1-4526-4ee3-935f-be8139df923a")
 		(property "Reference" "#PWR088"
-			(at 473.71 302.26 0)
+			(at 539.75 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21954,7 +21594,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 473.71 299.72 0)
+			(at 539.75 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21964,7 +21604,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 473.71 295.91 0)
+			(at 539.75 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21975,7 +21615,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 473.71 295.91 0)
+			(at 539.75 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21986,7 +21626,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 473.71 295.91 0)
+			(at 539.75 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22010,7 +21650,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 466.09 335.28 270)
+		(at 532.13 226.06 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -22021,7 +21661,7 @@
 		(dnp no)
 		(uuid "960fa18c-d6f0-47d9-ac7f-5c6386d14125")
 		(property "Reference" "R55"
-			(at 466.09 330.708 90)
+			(at 532.13 221.488 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22031,7 +21671,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 466.09 333.248 90)
+			(at 532.13 224.028 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22041,7 +21681,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 466.09 337.058 90)
+			(at 532.13 227.838 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22052,7 +21692,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 466.09 335.28 0)
+			(at 532.13 226.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22063,7 +21703,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 466.09 335.28 0)
+			(at 532.13 226.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22074,7 +21714,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 466.09 335.28 90)
+			(at 532.13 226.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22085,7 +21725,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 466.09 335.28 90)
+			(at 532.13 226.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22096,7 +21736,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 466.09 335.28 90)
+			(at 532.13 226.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22107,7 +21747,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 466.09 335.28 90)
+			(at 532.13 226.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22290,7 +21930,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 532.13 242.57 90)
+		(at 532.13 162.56 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22300,7 +21940,7 @@
 		(dnp no)
 		(uuid "9958949d-2bb1-47bd-a7f4-656c304a5adf")
 		(property "Reference" "R69"
-			(at 532.13 237.998 90)
+			(at 532.13 157.988 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22310,7 +21950,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 532.13 240.538 90)
+			(at 532.13 160.528 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22320,7 +21960,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 532.13 244.348 90)
+			(at 532.13 164.338 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22331,7 +21971,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 532.13 242.57 0)
+			(at 532.13 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22342,7 +21982,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 532.13 242.57 0)
+			(at 532.13 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22353,7 +21993,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 532.13 242.57 90)
+			(at 532.13 162.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22364,7 +22004,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 532.13 242.57 90)
+			(at 532.13 162.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22375,7 +22015,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 532.13 242.57 90)
+			(at 532.13 162.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22386,7 +22026,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 532.13 242.57 90)
+			(at 532.13 162.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22413,7 +22053,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 539.75 59.69 270)
+		(at 532.13 284.48 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -22424,7 +22064,7 @@
 		(dnp no)
 		(uuid "9a24dc3d-e6d4-415b-ae1c-2a15433eebe6")
 		(property "Reference" "R100"
-			(at 539.75 55.88 90)
+			(at 532.13 280.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22434,7 +22074,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 539.75 57.658 90)
+			(at 532.13 282.448 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22444,7 +22084,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 539.75 61.468 90)
+			(at 532.13 286.258 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22455,7 +22095,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 539.75 59.69 0)
+			(at 532.13 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22466,7 +22106,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 539.75 59.69 0)
+			(at 532.13 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22477,7 +22117,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 539.75 59.69 90)
+			(at 532.13 284.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22488,7 +22128,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 539.75 59.69 90)
+			(at 532.13 284.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22499,7 +22139,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 539.75 59.69 90)
+			(at 532.13 284.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22510,7 +22150,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 539.75 59.69 90)
+			(at 532.13 284.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22674,7 +22314,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 466.09 53.34 270)
+		(at 458.47 218.44 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -22685,7 +22325,7 @@
 		(dnp no)
 		(uuid "9c042797-0bf2-4cf2-ac33-70516ccb0597")
 		(property "Reference" "R92"
-			(at 466.09 49.53 90)
+			(at 458.47 214.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22695,7 +22335,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 466.09 51.308 90)
+			(at 458.47 216.408 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22705,7 +22345,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 466.09 55.118 90)
+			(at 458.47 220.218 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22716,7 +22356,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 466.09 53.34 0)
+			(at 458.47 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22727,7 +22367,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 466.09 53.34 0)
+			(at 458.47 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22738,7 +22378,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 466.09 53.34 90)
+			(at 458.47 218.44 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22749,7 +22389,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 466.09 53.34 90)
+			(at 458.47 218.44 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22760,7 +22400,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 466.09 53.34 90)
+			(at 458.47 218.44 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22771,7 +22411,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 466.09 53.34 90)
+			(at 458.47 218.44 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23047,7 +22687,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 532.13 184.15 0)
+		(at 534.67 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23058,7 +22698,7 @@
 		(fields_autoplaced yes)
 		(uuid "a3b6d6b4-e4b5-4bb0-b91f-8d2b0ee4c923")
 		(property "Reference" "#PWR093"
-			(at 532.13 190.5 0)
+			(at 534.67 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23069,7 +22709,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 532.13 189.23 0)
+			(at 534.67 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23079,7 +22719,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 532.13 184.15 0)
+			(at 534.67 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23090,7 +22730,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 532.13 184.15 0)
+			(at 534.67 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23101,7 +22741,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 532.13 184.15 0)
+			(at 534.67 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23125,7 +22765,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 532.13 125.73 270)
+		(at 532.13 43.18 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -23136,7 +22776,7 @@
 		(dnp no)
 		(uuid "a4012593-012b-47e9-b97c-d78fb85d9b7f")
 		(property "Reference" "R58"
-			(at 532.13 121.158 90)
+			(at 532.13 38.608 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23146,7 +22786,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 532.13 123.698 90)
+			(at 532.13 41.148 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23156,7 +22796,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 532.13 127.508 90)
+			(at 532.13 44.958 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23167,7 +22807,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 532.13 125.73 0)
+			(at 532.13 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23178,7 +22818,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 532.13 125.73 0)
+			(at 532.13 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23189,7 +22829,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 532.13 125.73 90)
+			(at 532.13 43.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23200,7 +22840,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 532.13 125.73 90)
+			(at 532.13 43.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23211,7 +22851,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 532.13 125.73 90)
+			(at 532.13 43.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23222,7 +22862,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 532.13 125.73 90)
+			(at 532.13 43.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24277,7 +23917,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 466.09 237.49 270)
+		(at 458.47 152.4 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -24288,7 +23928,7 @@
 		(dnp no)
 		(uuid "b84d1e08-d01b-482e-aee9-cc3b6ddf4b45")
 		(property "Reference" "R47"
-			(at 466.09 232.918 90)
+			(at 458.47 147.828 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24298,7 +23938,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 466.09 235.458 90)
+			(at 458.47 150.368 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24308,7 +23948,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 466.09 239.268 90)
+			(at 458.47 154.178 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24319,7 +23959,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 466.09 237.49 0)
+			(at 458.47 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24330,7 +23970,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 466.09 237.49 0)
+			(at 458.47 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24341,7 +23981,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 466.09 237.49 90)
+			(at 458.47 152.4 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24352,7 +23992,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 466.09 237.49 90)
+			(at 458.47 152.4 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24363,7 +24003,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 466.09 237.49 90)
+			(at 458.47 152.4 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24374,7 +24014,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 466.09 237.49 90)
+			(at 458.47 152.4 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24914,7 +24554,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 539.75 34.29 270)
+		(at 532.13 254 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -24925,7 +24565,7 @@
 		(dnp no)
 		(uuid "c38f2a88-00f2-4adb-8f17-f2ba098a6b21")
 		(property "Reference" "R96"
-			(at 539.75 30.48 90)
+			(at 532.13 250.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24935,7 +24575,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 539.75 32.258 90)
+			(at 532.13 251.968 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24945,7 +24585,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 539.75 36.068 90)
+			(at 532.13 255.778 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24956,7 +24596,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 539.75 34.29 0)
+			(at 532.13 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24967,7 +24607,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 539.75 34.29 0)
+			(at 532.13 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24978,7 +24618,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 539.75 34.29 90)
+			(at 532.13 254 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24989,7 +24629,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 539.75 34.29 90)
+			(at 532.13 254 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25000,7 +24640,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 539.75 34.29 90)
+			(at 532.13 254 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25011,7 +24651,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 539.75 34.29 90)
+			(at 532.13 254 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25331,7 +24971,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 532.13 118.11 270)
+		(at 532.13 35.56 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -25342,7 +24982,7 @@
 		(dnp no)
 		(uuid "c884bb87-0c88-4be5-a6ad-b4d7cb1314e5")
 		(property "Reference" "R57"
-			(at 532.13 113.538 90)
+			(at 532.13 30.988 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25352,7 +24992,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 532.13 116.078 90)
+			(at 532.13 33.528 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25362,7 +25002,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 532.13 119.888 90)
+			(at 532.13 37.338 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25373,7 +25013,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 532.13 118.11 0)
+			(at 532.13 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25384,7 +25024,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 532.13 118.11 0)
+			(at 532.13 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25395,7 +25035,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 532.13 118.11 90)
+			(at 532.13 35.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25406,7 +25046,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 532.13 118.11 90)
+			(at 532.13 35.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25417,7 +25057,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 532.13 118.11 90)
+			(at 532.13 35.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25428,7 +25068,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 532.13 118.11 90)
+			(at 532.13 35.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25455,7 +25095,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 539.75 53.34 270)
+		(at 532.13 276.86 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -25466,7 +25106,7 @@
 		(dnp no)
 		(uuid "ca8c0cfb-db3e-4f04-bda0-e620a1b45288")
 		(property "Reference" "R99"
-			(at 539.75 49.53 90)
+			(at 532.13 273.05 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25476,7 +25116,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 539.75 51.308 90)
+			(at 532.13 274.828 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25486,7 +25126,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 539.75 55.118 90)
+			(at 532.13 278.638 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25497,7 +25137,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 539.75 53.34 0)
+			(at 532.13 276.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25508,7 +25148,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 539.75 53.34 0)
+			(at 532.13 276.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25519,7 +25159,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 539.75 53.34 90)
+			(at 532.13 276.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25530,7 +25170,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 539.75 53.34 90)
+			(at 532.13 276.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25541,7 +25181,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 539.75 53.34 90)
+			(at 532.13 276.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25552,7 +25192,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 539.75 53.34 90)
+			(at 532.13 276.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25579,7 +25219,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 466.09 222.25 270)
+		(at 458.47 137.16 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -25590,7 +25230,7 @@
 		(dnp no)
 		(uuid "caef9429-9973-4796-b912-bc4c390f3915")
 		(property "Reference" "R45"
-			(at 466.09 217.678 90)
+			(at 458.47 132.588 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25600,7 +25240,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 466.09 220.218 90)
+			(at 458.47 135.128 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25610,7 +25250,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 466.09 224.028 90)
+			(at 458.47 138.938 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25621,7 +25261,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 466.09 222.25 0)
+			(at 458.47 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25632,7 +25272,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 466.09 222.25 0)
+			(at 458.47 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25643,7 +25283,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 466.09 222.25 90)
+			(at 458.47 137.16 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25654,7 +25294,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 466.09 222.25 90)
+			(at 458.47 137.16 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25665,7 +25305,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 466.09 222.25 90)
+			(at 458.47 137.16 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25676,7 +25316,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 466.09 222.25 90)
+			(at 458.47 137.16 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25829,7 +25469,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 466.09 304.8 270)
+		(at 532.13 195.58 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -25840,7 +25480,7 @@
 		(dnp no)
 		(uuid "cc2937fa-1378-4d47-8822-00d81310ac06")
 		(property "Reference" "R51"
-			(at 466.09 300.228 90)
+			(at 532.13 191.008 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25850,7 +25490,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 466.09 302.768 90)
+			(at 532.13 193.548 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25860,7 +25500,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 466.09 306.578 90)
+			(at 532.13 197.358 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25871,7 +25511,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 466.09 304.8 0)
+			(at 532.13 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25882,7 +25522,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 466.09 304.8 0)
+			(at 532.13 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25893,7 +25533,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 466.09 304.8 90)
+			(at 532.13 195.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25904,7 +25544,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 466.09 304.8 90)
+			(at 532.13 195.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25915,7 +25555,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 466.09 304.8 90)
+			(at 532.13 195.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25926,7 +25566,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 466.09 304.8 90)
+			(at 532.13 195.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25953,7 +25593,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 473.71 292.1 0)
+		(at 539.75 180.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25964,7 +25604,7 @@
 		(fields_autoplaced yes)
 		(uuid "cd2d02f9-b78e-42e2-86ab-de94498e8188")
 		(property "Reference" "C55"
-			(at 477.52 290.8299 0)
+			(at 543.56 179.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25975,7 +25615,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 477.52 293.3699 0)
+			(at 543.56 181.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25986,7 +25626,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 474.6752 295.91 0)
+			(at 540.7152 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25997,7 +25637,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 473.71 292.1 0)
+			(at 539.75 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26008,7 +25648,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 473.71 292.1 0)
+			(at 539.75 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26019,7 +25659,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 473.71 292.1 0)
+			(at 539.75 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26030,7 +25670,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 473.71 292.1 0)
+			(at 539.75 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26629,7 +26269,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 466.09 59.69 270)
+		(at 458.47 226.06 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -26640,7 +26280,7 @@
 		(dnp no)
 		(uuid "d3ca9fa1-571a-4091-9f01-490957558cbe")
 		(property "Reference" "R93"
-			(at 466.09 55.88 90)
+			(at 458.47 222.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26650,7 +26290,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 466.09 57.658 90)
+			(at 458.47 224.028 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26660,7 +26300,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 466.09 61.468 90)
+			(at 458.47 227.838 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26671,7 +26311,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 466.09 59.69 0)
+			(at 458.47 226.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26682,7 +26322,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 466.09 59.69 0)
+			(at 458.47 226.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26693,7 +26333,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 466.09 59.69 90)
+			(at 458.47 226.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26704,7 +26344,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 466.09 59.69 90)
+			(at 458.47 226.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26715,7 +26355,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 466.09 59.69 90)
+			(at 458.47 226.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26726,7 +26366,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 466.09 59.69 90)
+			(at 458.47 226.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26956,7 +26596,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 532.13 212.09 90)
+		(at 532.13 132.08 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26966,7 +26606,7 @@
 		(dnp no)
 		(uuid "db7f6b66-7bb1-4820-ab04-b5801d20cac0")
 		(property "Reference" "R65"
-			(at 532.13 207.518 90)
+			(at 532.13 127.508 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26976,7 +26616,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 532.13 210.058 90)
+			(at 532.13 130.048 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26986,7 +26626,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 532.13 213.868 90)
+			(at 532.13 133.858 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26997,7 +26637,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 532.13 212.09 0)
+			(at 532.13 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27008,7 +26648,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 532.13 212.09 0)
+			(at 532.13 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27019,7 +26659,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 532.13 212.09 90)
+			(at 532.13 132.08 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27030,7 +26670,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 532.13 212.09 90)
+			(at 532.13 132.08 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27041,7 +26681,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 532.13 212.09 90)
+			(at 532.13 132.08 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27052,7 +26692,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 532.13 212.09 90)
+			(at 532.13 132.08 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27603,7 +27243,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 532.13 227.33 90)
+		(at 532.13 147.32 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27613,7 +27253,7 @@
 		(dnp no)
 		(uuid "e2bd2aaa-2b57-4c46-a8c8-e7e061388a57")
 		(property "Reference" "R67"
-			(at 532.13 222.758 90)
+			(at 532.13 142.748 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27623,7 +27263,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 532.13 225.298 90)
+			(at 532.13 145.288 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27633,7 +27273,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 532.13 229.108 90)
+			(at 532.13 149.098 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27644,7 +27284,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 532.13 227.33 0)
+			(at 532.13 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27655,7 +27295,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 532.13 227.33 0)
+			(at 532.13 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27666,7 +27306,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 532.13 227.33 90)
+			(at 532.13 147.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27677,7 +27317,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 532.13 227.33 90)
+			(at 532.13 147.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27688,7 +27328,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 532.13 227.33 90)
+			(at 532.13 147.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27699,7 +27339,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 532.13 227.33 90)
+			(at 532.13 147.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27726,7 +27366,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 532.13 133.35 270)
+		(at 532.13 50.8 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -27737,7 +27377,7 @@
 		(dnp no)
 		(uuid "e4ecbd07-33de-45ee-b83c-74a1943f4d18")
 		(property "Reference" "R59"
-			(at 532.13 128.778 90)
+			(at 532.13 46.228 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27747,7 +27387,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 532.13 131.318 90)
+			(at 532.13 48.768 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27757,7 +27397,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 532.13 135.128 90)
+			(at 532.13 52.578 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27768,7 +27408,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 532.13 133.35 0)
+			(at 532.13 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27779,7 +27419,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 532.13 133.35 0)
+			(at 532.13 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27790,7 +27430,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 532.13 133.35 90)
+			(at 532.13 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27801,7 +27441,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 532.13 133.35 90)
+			(at 532.13 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27812,7 +27452,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 532.13 133.35 90)
+			(at 532.13 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27823,7 +27463,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 532.13 133.35 90)
+			(at 532.13 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28235,7 +27875,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 532.13 219.71 90)
+		(at 532.13 139.7 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28245,7 +27885,7 @@
 		(dnp no)
 		(uuid "ec6d45fb-d440-418a-adcd-b5235bdca1ca")
 		(property "Reference" "R66"
-			(at 532.13 215.138 90)
+			(at 532.13 135.128 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28255,7 +27895,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 532.13 217.678 90)
+			(at 532.13 137.668 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28265,7 +27905,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 532.13 221.488 90)
+			(at 532.13 141.478 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28276,7 +27916,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 532.13 219.71 0)
+			(at 532.13 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28287,7 +27927,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 532.13 219.71 0)
+			(at 532.13 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28298,7 +27938,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 532.13 219.71 90)
+			(at 532.13 139.7 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28309,7 +27949,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 532.13 219.71 90)
+			(at 532.13 139.7 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28320,7 +27960,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 532.13 219.71 90)
+			(at 532.13 139.7 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28331,7 +27971,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 532.13 219.71 90)
+			(at 532.13 139.7 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28483,7 +28123,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 520.7 179.07 0)
+		(at 523.24 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28494,7 +28134,7 @@
 		(fields_autoplaced yes)
 		(uuid "eebb5244-26ba-4076-9dc0-ccb842716ef2")
 		(property "Reference" "R63"
-			(at 523.24 177.7999 0)
+			(at 525.78 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28505,7 +28145,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 523.24 180.3399 0)
+			(at 525.78 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28516,7 +28156,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 518.922 179.07 90)
+			(at 521.462 100.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28527,7 +28167,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 520.7 179.07 0)
+			(at 523.24 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28538,7 +28178,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 520.7 179.07 0)
+			(at 523.24 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28549,7 +28189,7 @@
 			)
 		)
 		(property "MPN" "CRCW0603100KFKEA"
-			(at 520.7 179.07 0)
+			(at 523.24 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28560,7 +28200,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay"
-			(at 520.7 179.07 0)
+			(at 523.24 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28571,7 +28211,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 520.7 179.07 0)
+			(at 523.24 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28582,7 +28222,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 520.7 179.07 0)
+			(at 523.24 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29219,7 +28859,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 466.09 140.97 270)
+		(at 458.47 59.69 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -29230,7 +28870,7 @@
 		(dnp no)
 		(uuid "f925c877-35bc-4f4e-b60c-1338bfacbdae")
 		(property "Reference" "R10"
-			(at 466.09 136.398 90)
+			(at 458.47 55.118 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29240,7 +28880,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 466.09 138.938 90)
+			(at 458.47 57.658 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29250,7 +28890,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 466.09 142.748 90)
+			(at 458.47 61.468 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29261,7 +28901,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEY0R00V"
-			(at 466.09 140.97 0)
+			(at 458.47 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29272,7 +28912,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 466.09 140.97 0)
+			(at 458.47 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29283,7 +28923,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3GEY0R00V"
-			(at 466.09 140.97 90)
+			(at 458.47 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29294,7 +28934,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 466.09 140.97 90)
+			(at 458.47 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29305,7 +28945,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 466.09 140.97 90)
+			(at 458.47 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29316,7 +28956,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 466.09 140.97 90)
+			(at 458.47 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29360,5 +29000,380 @@
 			(justify left bottom)
 		)
 		(uuid "b98bd80f-4ce9-41fd-bdc2-dfa26aacc5f9")
+	)
+	(rectangle
+		(start 421.64 20.32)
+		(end 494.03 31.75)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "fbd32d30-ef0d-4159-859f-fb4c31df3ff2")
+	)
+	(rectangle
+		(start 421.64 34.29)
+		(end 494.03 49.53)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "650ffd49-8327-40b5-bca3-c4603dafea7d")
+	)
+	(rectangle
+		(start 421.64 52.07)
+		(end 494.03 71.12)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f59d5756-ffaf-40a6-a491-af06543b1616")
+	)
+	(rectangle
+		(start 421.64 73.66)
+		(end 494.03 100.33)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7b87e968-fcc2-4032-ba1f-e613f4517ae0")
+	)
+	(rectangle
+		(start 421.64 102.87)
+		(end 494.03 163.83)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d6888cce-54bc-4619-8101-84f728b9c359")
+	)
+	(rectangle
+		(start 421.64 166.37)
+		(end 494.03 177.8)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7d8a093a-9ddc-4e75-90c5-f0e746cc5abe")
+	)
+	(rectangle
+		(start 421.64 180.34)
+		(end 494.03 260.35)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "be922a0b-19f4-4ec4-8f69-3427210a526f")
+	)
+	(rectangle
+		(start 496.57 20.32)
+		(end 570.23 69.85)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "567f1e36-394b-4d98-b72f-dfa4b626bd5c")
+	)
+	(rectangle
+		(start 496.57 72.39)
+		(end 570.23 114.3)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5227bcfc-d229-4d4e-9bf7-8f0a462b4384")
+	)
+	(rectangle
+		(start 496.57 116.84)
+		(end 570.23 166.37)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "64440ac3-130e-41b3-aa24-15ff7ccb005e")
+	)
+	(rectangle
+		(start 496.57 168.91)
+		(end 570.23 229.87)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b8e4c868-b803-4506-95b6-804f8cb515ad")
+	)
+	(rectangle
+		(start 496.57 232.41)
+		(end 570.23 243.84)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a361f3fb-11e8-40b3-b7fc-7a24dcd622a6")
+	)
+	(rectangle
+		(start 496.57 246.38)
+		(end 570.23 295.91)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bfebf6ac-6492-402c-ba8d-ee9ad4cccb8a")
+	)
+	(rectangle
+		(start 496.57 298.45)
+		(end 570.23 367.03)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b0e675e6-8ebe-49cb-9aed-d01c33143a35")
+	)
+	(rectangle
+		(start 419.1 12.7)
+		(end 572.77 369.57)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "016eea34-4890-4d63-9723-c625c1215d58")
+	)
+	(text "POWER INPUT"
+		(exclude_from_sim no)
+		(at 424.18 23.495 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5f539631-5dde-4397-9dc6-1e3467116f91")
+	)
+	(text "SYSTEM I2C"
+		(exclude_from_sim no)
+		(at 424.18 37.465 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "8896e881-b8ff-4247-a391-a379218f79ff")
+	)
+	(text "USB SERIAL / JTAG"
+		(exclude_from_sim no)
+		(at 424.18 55.245 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "3e617bc1-4ccb-4b45-ab1d-047f4a3497d8")
+	)
+	(text "USB HIGH-SPEED"
+		(exclude_from_sim no)
+		(at 424.18 76.835 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "cc337eb6-8d97-47c6-a9eb-69d653a31c5e")
+	)
+	(text "SDIO / P4 HOST LINK"
+		(exclude_from_sim no)
+		(at 424.18 106.045 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "3f8f3111-ee3c-40d0-83cc-fa81870cb756")
+	)
+	(text "C6 RESET CONTROL"
+		(exclude_from_sim no)
+		(at 424.18 169.545 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "53ff290d-ec0e-46a6-8f79-cac99c87f037")
+	)
+	(text "ETHERNET / RMII"
+		(exclude_from_sim no)
+		(at 424.18 183.515 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "beebd501-7ca4-44be-908c-8520a907202d")
+	)
+	(text "MIPI-CSI"
+		(exclude_from_sim no)
+		(at 499.11 23.495 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "c281a935-233a-4f4d-9d00-1400dc85a114")
+	)
+	(text "CAMERA RESET"
+		(exclude_from_sim no)
+		(at 499.11 75.565 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5ac2a32f-96d9-4e40-bead-27e808d5dd1b")
+	)
+	(text "MIPI-DSI"
+		(exclude_from_sim no)
+		(at 499.11 120.015 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5f4866b0-2f8f-4ae4-a7bc-dcf5d319cb49")
+	)
+	(text "SDMMC BUS"
+		(exclude_from_sim no)
+		(at 499.11 172.085 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "e6e4c982-99c8-4768-b88a-19f3cace2727")
+	)
+	(text "CARD DETECT"
+		(exclude_from_sim no)
+		(at 499.11 235.585 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "98849761-8caf-4507-a855-4b536ffbaa0e")
+	)
+	(text "AUDIO / I2S"
+		(exclude_from_sim no)
+		(at 499.11 249.555 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "110af781-9ac9-4d49-8411-ca7e107b4ccd")
+	)
+	(text "GPIO"
+		(exclude_from_sim no)
+		(at 499.11 301.625 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "917973f5-1571-4f4a-a5df-e8309c571671")
+	)
+	(text "SHEET INTERFACE"
+		(exclude_from_sim no)
+		(at 421.64 16.51 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "09de0eaa-6c51-4401-848c-214e9708a103")
 	)
 )

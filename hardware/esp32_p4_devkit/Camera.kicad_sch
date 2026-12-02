@@ -2395,270 +2395,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(rectangle
-		(start 525.78 276.86)
-		(end 576.58 314.96)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "03670759-1d77-4f1a-bbb0-1efeae7bb8f4")
-	)
-	(rectangle
-		(start 464.82 271.78)
-		(end 520.7 373.38)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "071a4404-3075-4015-ba1a-7527940baea1")
-	)
-	(rectangle
-		(start 525.78 345.44)
-		(end 576.58 370.84)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "35805a58-0843-4256-874b-2a3d6ab6a467")
-	)
-	(rectangle
-		(start 467.36 304.8)
-		(end 518.16 342.9)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "406e5b34-92e8-4836-b616-080d39c49302")
-	)
-	(rectangle
-		(start 523.24 139.7)
-		(end 579.12 241.3)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "5dfd0794-6be1-41e2-aad6-3b521892feb2")
-	)
-	(rectangle
-		(start 525.78 172.72)
-		(end 576.58 210.82)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "69d03425-8977-425e-a07a-60390cf205f6")
-	)
-	(rectangle
-		(start 525.78 317.5)
-		(end 576.58 342.9)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "96307dcd-17cb-41ef-ab83-9f8ada897883")
-	)
-	(rectangle
-		(start 525.78 213.36)
-		(end 576.58 238.76)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "9b8404b2-8d37-428b-bdcd-58ca5919ee2d")
-	)
-	(rectangle
-		(start 525.78 248.92)
-		(end 576.58 274.32)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d3230c6f-ca11-4dc7-98e2-92c7379bed8a")
-	)
-	(rectangle
-		(start 411.48 304.8)
-		(end 462.28 342.9)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "e0465f6f-e2ff-4bad-92e9-451d75cead2d")
-	)
-	(rectangle
-		(start 523.24 243.84)
-		(end 579.12 373.38)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "fd1c5cb3-3dff-4df5-a7f7-296e6d7ebbb3")
-	)
-	(text "CARD DETECT"
-		(exclude_from_sim no)
-		(at 534.924 216.408 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "1ab553c2-b817-4606-ab7b-dd3f7cc572cb")
-	)
-	(text "SHEET INTERFACE"
-		(exclude_from_sim no)
-		(at 475.742 274.574 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "2ec435f1-21d2-48fb-84a5-3dbff945dcb8")
-	)
-	(text "POWER"
-		(exclude_from_sim no)
-		(at 531.876 251.714 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "3bff895a-52cb-4e9f-96a4-50005fa5cc9d")
-	)
-	(text "SHEET INTERFACE"
-		(exclude_from_sim no)
-		(at 534.162 142.494 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "4b3e4622-124d-483b-8fb5-6353899925fc")
-	)
-	(text "AUDIO / I2S"
-		(exclude_from_sim no)
-		(at 420.116 307.848 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "7ee25515-df10-426a-b7c9-70bc7a3093fe")
-	)
-	(text "SDMMC BUS"
-		(exclude_from_sim no)
-		(at 534.162 175.768 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "8b0c59e1-a9ab-4187-b314-5a3e978d1e1b")
-	)
-	(text "MIPI-CSI"
-		(exclude_from_sim no)
-		(at 532.638 279.908 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "8e232a4e-f28e-4dc2-912e-bb3aec1bddaf")
-	)
-	(text "CAMERA RESET"
-		(exclude_from_sim no)
-		(at 535.432 348.234 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "b03d578f-0a82-461b-adfc-e8e70bff14ce")
-	)
-	(text "SHEET INTERFACE"
-		(exclude_from_sim no)
-		(at 534.162 246.634 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "b96df868-4916-4f38-a76e-ff08968cfa2d")
-	)
-	(text "I2C CONTROL"
-		(exclude_from_sim no)
-		(at 534.67 320.294 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "c51255f8-5cb5-43db-b9d0-fef60092f9cd")
-	)
-	(text "MIPI-DSI"
-		(exclude_from_sim no)
-		(at 474.218 307.848 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "d7bd535e-f140-454f-b078-cfd007a1da79")
-	)
 	(junction
 		(at 306.07 72.39)
 		(diameter 0)
@@ -3037,7 +2773,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 288.29) (xy 557.53 288.29)
+			(xy 424.18 90.17) (xy 436.88 90.17)
 		)
 		(stroke
 			(width 0)
@@ -3357,7 +3093,7 @@
 	)
 	(wire
 		(pts
-			(xy 499.11 335.28) (xy 486.41 335.28)
+			(xy 491.49 44.45) (xy 478.79 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3467,7 +3203,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 358.14) (xy 557.53 358.14)
+			(xy 424.18 76.2) (xy 436.88 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3657,7 +3393,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 292.1) (xy 557.53 292.1)
+			(xy 424.18 93.98) (xy 436.88 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3787,7 +3523,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 266.7) (xy 557.53 266.7)
+			(xy 424.18 44.45) (xy 436.88 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3837,7 +3573,7 @@
 	)
 	(wire
 		(pts
-			(xy 499.11 327.66) (xy 486.41 327.66)
+			(xy 491.49 59.69) (xy 478.79 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3847,7 +3583,7 @@
 	)
 	(wire
 		(pts
-			(xy 537.21 185.42) (xy 549.91 185.42)
+			(xy 424.18 123.19) (xy 436.88 123.19)
 		)
 		(stroke
 			(width 0)
@@ -3857,7 +3593,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 261.62) (xy 557.53 261.62)
+			(xy 424.18 40.64) (xy 436.88 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3877,7 +3613,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 328.93) (xy 557.53 328.93)
+			(xy 424.18 62.23) (xy 436.88 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3907,7 +3643,7 @@
 	)
 	(wire
 		(pts
-			(xy 443.23 313.69) (xy 430.53 313.69)
+			(xy 491.49 73.66) (xy 478.79 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3957,7 +3693,7 @@
 	)
 	(wire
 		(pts
-			(xy 499.11 320.04) (xy 486.41 320.04)
+			(xy 491.49 52.07) (xy 478.79 52.07)
 		)
 		(stroke
 			(width 0)
@@ -3977,7 +3713,7 @@
 	)
 	(wire
 		(pts
-			(xy 499.11 316.23) (xy 486.41 316.23)
+			(xy 491.49 48.26) (xy 478.79 48.26)
 		)
 		(stroke
 			(width 0)
@@ -4097,7 +3833,7 @@
 	)
 	(wire
 		(pts
-			(xy 499.11 323.85) (xy 486.41 323.85)
+			(xy 491.49 55.88) (xy 478.79 55.88)
 		)
 		(stroke
 			(width 0)
@@ -4127,7 +3863,7 @@
 	)
 	(wire
 		(pts
-			(xy 537.21 200.66) (xy 549.91 200.66)
+			(xy 424.18 138.43) (xy 436.88 138.43)
 		)
 		(stroke
 			(width 0)
@@ -4157,7 +3893,7 @@
 	)
 	(wire
 		(pts
-			(xy 441.96 292.1) (xy 429.26 292.1)
+			(xy 491.49 92.71) (xy 478.79 92.71)
 		)
 		(stroke
 			(width 0)
@@ -4257,7 +3993,7 @@
 	)
 	(wire
 		(pts
-			(xy 443.23 321.31) (xy 430.53 321.31)
+			(xy 491.49 81.28) (xy 478.79 81.28)
 		)
 		(stroke
 			(width 0)
@@ -4277,7 +4013,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 307.34) (xy 557.53 307.34)
+			(xy 424.18 109.22) (xy 436.88 109.22)
 		)
 		(stroke
 			(width 0)
@@ -4377,7 +4113,7 @@
 	)
 	(wire
 		(pts
-			(xy 499.11 331.47) (xy 486.41 331.47)
+			(xy 491.49 40.64) (xy 478.79 40.64)
 		)
 		(stroke
 			(width 0)
@@ -4397,7 +4133,7 @@
 	)
 	(wire
 		(pts
-			(xy 430.53 325.12) (xy 443.23 325.12)
+			(xy 478.79 85.09) (xy 491.49 85.09)
 		)
 		(stroke
 			(width 0)
@@ -4407,7 +4143,7 @@
 	)
 	(wire
 		(pts
-			(xy 537.21 189.23) (xy 549.91 189.23)
+			(xy 424.18 127) (xy 436.88 127)
 		)
 		(stroke
 			(width 0)
@@ -4447,7 +4183,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 303.53) (xy 557.53 303.53)
+			(xy 424.18 105.41) (xy 436.88 105.41)
 		)
 		(stroke
 			(width 0)
@@ -4637,7 +4373,7 @@
 	)
 	(wire
 		(pts
-			(xy 551.18 226.06) (xy 538.48 226.06)
+			(xy 436.88 156.21) (xy 424.18 156.21)
 		)
 		(stroke
 			(width 0)
@@ -4707,7 +4443,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 299.72) (xy 557.53 299.72)
+			(xy 424.18 101.6) (xy 436.88 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4717,7 +4453,7 @@
 	)
 	(wire
 		(pts
-			(xy 537.21 193.04) (xy 549.91 193.04)
+			(xy 424.18 130.81) (xy 436.88 130.81)
 		)
 		(stroke
 			(width 0)
@@ -4737,7 +4473,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 295.91) (xy 557.53 295.91)
+			(xy 424.18 97.79) (xy 436.88 97.79)
 		)
 		(stroke
 			(width 0)
@@ -4747,7 +4483,7 @@
 	)
 	(wire
 		(pts
-			(xy 537.21 196.85) (xy 549.91 196.85)
+			(xy 424.18 134.62) (xy 436.88 134.62)
 		)
 		(stroke
 			(width 0)
@@ -4817,7 +4553,7 @@
 	)
 	(wire
 		(pts
-			(xy 443.23 328.93) (xy 430.53 328.93)
+			(xy 491.49 88.9) (xy 478.79 88.9)
 		)
 		(stroke
 			(width 0)
@@ -4857,7 +4593,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 332.74) (xy 557.53 332.74)
+			(xy 424.18 58.42) (xy 436.88 58.42)
 		)
 		(stroke
 			(width 0)
@@ -4907,7 +4643,7 @@
 	)
 	(wire
 		(pts
-			(xy 443.23 317.5) (xy 430.53 317.5)
+			(xy 491.49 77.47) (xy 478.79 77.47)
 		)
 		(stroke
 			(width 0)
@@ -4957,7 +4693,7 @@
 	)
 	(wire
 		(pts
-			(xy 537.21 204.47) (xy 549.91 204.47)
+			(xy 424.18 142.24) (xy 436.88 142.24)
 		)
 		(stroke
 			(width 0)
@@ -5066,7 +4802,7 @@
 		(uuid "02f9a7f6-a6e8-4e76-8712-2abb0f0b0bb0")
 	)
 	(label "SD_CMD"
-		(at 537.21 189.23 180)
+		(at 424.18 127 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5076,7 +4812,7 @@
 		(uuid "050181e7-d2ec-481c-88d5-c470c218f7b1")
 	)
 	(label "DSI_CLK_P"
-		(at 499.11 327.66 0)
+		(at 491.49 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5096,7 +4832,7 @@
 		(uuid "0595bdfe-3013-4c8e-89c3-782ddc518279")
 	)
 	(label "SD_CLK"
-		(at 549.91 185.42 0)
+		(at 436.88 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5106,7 +4842,7 @@
 		(uuid "08397a71-5254-4e0d-b7ce-e04800ecfe3b")
 	)
 	(label "CSI_CLK_N"
-		(at 544.83 303.53 180)
+		(at 424.18 105.41 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5126,7 +4862,7 @@
 		(uuid "113ed282-dc7c-4bcc-8882-2ccf6566e9a9")
 	)
 	(label "DSI_DATA0_N"
-		(at 499.11 331.47 0)
+		(at 491.49 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5146,7 +4882,7 @@
 		(uuid "13a3f16f-794e-4f52-b157-20b92cb4a7a7")
 	)
 	(label "CSI_DATA0_P"
-		(at 544.83 292.1 180)
+		(at 424.18 93.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5206,7 +4942,7 @@
 		(uuid "200bd381-9f71-425d-bd1d-4337284b2d7a")
 	)
 	(label "SD_DET"
-		(at 538.48 226.06 180)
+		(at 424.18 156.21 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5236,7 +4972,7 @@
 		(uuid "2655ce2e-ee50-4d21-b0cf-c73e984eea17")
 	)
 	(label "CAM_RESET"
-		(at 557.53 358.14 0)
+		(at 436.88 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5246,7 +4982,7 @@
 		(uuid "2c5ca4b7-5399-4611-b7bc-0095cb50e2fa")
 	)
 	(label "DSI_DATA0_P"
-		(at 499.11 335.28 0)
+		(at 491.49 44.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5266,7 +5002,7 @@
 		(uuid "37f4f4a2-999c-4616-bd50-9a28a18be591")
 	)
 	(label "CSI_CLK_P"
-		(at 544.83 307.34 180)
+		(at 424.18 109.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5286,7 +5022,7 @@
 		(uuid "405b3a21-a1a0-4acb-8abd-ab027073c184")
 	)
 	(label "CODEC_DAC_DATA"
-		(at 443.23 325.12 0)
+		(at 491.49 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5296,7 +5032,7 @@
 		(uuid "43149a99-6ec6-4433-8c38-ca54e081ac0f")
 	)
 	(label "SD_D1"
-		(at 537.21 196.85 180)
+		(at 424.18 134.62 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5307,7 +5043,7 @@
 		(uuid "480674db-c3a7-4e7f-ae63-149e5e2431da")
 	)
 	(label "DSI_DATA1_N"
-		(at 499.11 316.23 0)
+		(at 491.49 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5357,7 +5093,7 @@
 		(uuid "58c39337-7cee-49d1-9ea6-897748b22ef5")
 	)
 	(label "SD_D3"
-		(at 537.21 204.47 180)
+		(at 424.18 142.24 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5388,7 +5124,7 @@
 		(uuid "6112134f-8ede-43f3-a45f-bcee47665937")
 	)
 	(label "CSI_DATA1_P"
-		(at 544.83 299.72 180)
+		(at 424.18 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5458,7 +5194,7 @@
 		(uuid "71741772-3006-4593-9708-44031c0dc6c8")
 	)
 	(label "CSI_DATA0_N"
-		(at 544.83 288.29 180)
+		(at 424.18 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5478,7 +5214,7 @@
 		(uuid "7600d9d8-2b30-4a60-88fc-7a0c4459585b")
 	)
 	(label "CODEC_MCLK"
-		(at 443.23 313.69 0)
+		(at 491.49 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5518,7 +5254,7 @@
 		(uuid "7dfba53f-0d93-48a0-8818-51a7684e8f0d")
 	)
 	(label "3V3"
-		(at 557.53 261.62 0)
+		(at 436.88 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5528,7 +5264,7 @@
 		(uuid "86df2c88-f6d7-46fb-9e12-dd52ca34b2a1")
 	)
 	(label "I2C_SCL"
-		(at 544.83 328.93 180)
+		(at 424.18 62.23 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5568,7 +5304,7 @@
 		(uuid "91f131c2-8356-4971-a23f-d256ace53571")
 	)
 	(label "I2C_SDA"
-		(at 544.83 332.74 180)
+		(at 424.18 58.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5588,7 +5324,7 @@
 		(uuid "99db8e67-8d2c-457d-8c03-4b22b6af20df")
 	)
 	(label "DSI_CLK_N"
-		(at 499.11 323.85 0)
+		(at 491.49 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5598,7 +5334,7 @@
 		(uuid "a56703e3-ab11-4069-8022-877cb7c74ec7")
 	)
 	(label "DSI_DATA1_P"
-		(at 499.11 320.04 0)
+		(at 491.49 52.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5608,7 +5344,7 @@
 		(uuid "a882ffa6-1cbb-4e37-9c62-2d45a97185d0")
 	)
 	(label "PA_EN"
-		(at 441.96 292.1 0)
+		(at 491.49 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5618,7 +5354,7 @@
 		(uuid "ab3fcfca-10f9-46b4-80f9-5d7057dd23ba")
 	)
 	(label "SD_D0"
-		(at 537.21 193.04 180)
+		(at 424.18 130.81 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5639,7 +5375,7 @@
 		(uuid "b52d3889-aa06-4e1f-b576-2b5f4b32fe8a")
 	)
 	(label "5V_SYS"
-		(at 557.53 266.7 0)
+		(at 436.88 44.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5689,7 +5425,7 @@
 		(uuid "d12b4428-b7e6-4694-b387-c57a74b61035")
 	)
 	(label "CODEC_LRCK"
-		(at 443.23 321.31 0)
+		(at 491.49 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5730,7 +5466,7 @@
 		(uuid "d8f0512b-532d-472a-a47d-3021394180eb")
 	)
 	(label "SD_D2"
-		(at 537.21 200.66 180)
+		(at 424.18 138.43 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5741,7 +5477,7 @@
 		(uuid "daba59bc-2856-4d30-b751-bede0a73cdfc")
 	)
 	(label "CODEC_ADC_DATA"
-		(at 430.53 328.93 180)
+		(at 478.79 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5751,7 +5487,7 @@
 		(uuid "dc9c807d-978b-498a-8c95-f8022084bbf8")
 	)
 	(label "CSI_DATA1_N"
-		(at 544.83 295.91 180)
+		(at 424.18 97.79 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5882,7 +5618,7 @@
 		(uuid "f63caf5c-b748-4593-a9c9-8fb985ef0f32")
 	)
 	(label "CODEC_BCLK"
-		(at 443.23 317.5 0)
+		(at 491.49 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5891,9 +5627,234 @@
 		)
 		(uuid "f83101f5-fc5f-4cc7-946d-dc760abf0b4b")
 	)
+	(rectangle
+		(start 408.94 33.02)
+		(end 454.66 48.26)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "15bcca42-a229-4289-8c65-5e26aa161671")
+	)
+	(rectangle
+		(start 408.94 50.8)
+		(end 454.66 66.04)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "df025024-9e12-4d3a-b14c-0bbd73f0241e")
+	)
+	(rectangle
+		(start 408.94 68.58)
+		(end 454.66 80.01)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "863b7bc0-999d-4a78-b383-f8d898846eb0")
+	)
+	(rectangle
+		(start 408.94 82.55)
+		(end 454.66 113.03)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "db8e9eb0-017a-403c-be49-9db248b8614b")
+	)
+	(rectangle
+		(start 408.94 115.57)
+		(end 454.66 146.05)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "63753f2c-e148-4a2c-8012-f9201be02213")
+	)
+	(rectangle
+		(start 408.94 148.59)
+		(end 454.66 160.02)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "08781710-fc0b-4bcd-ba2a-983ec3f72c25")
+	)
+	(rectangle
+		(start 457.2 33.02)
+		(end 513.08 63.5)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8c195961-cb89-4d85-a128-48d78e53deaa")
+	)
+	(rectangle
+		(start 457.2 66.04)
+		(end 513.08 96.52)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1bcca26f-f89a-4230-a608-d86cce889861")
+	)
+	(rectangle
+		(start 406.4 25.4)
+		(end 515.62 162.56)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b96604de-9482-4354-a862-60b91b15d1e7")
+	)
+	(text "POWER INPUT"
+		(exclude_from_sim no)
+		(at 411.48 36.195 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "207a310b-c979-4006-aa10-327c9b562480")
+	)
+	(text "SYSTEM I2C"
+		(exclude_from_sim no)
+		(at 411.48 53.975 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "9d7f89a8-1aa3-4f4c-9da5-fa3254fb12e6")
+	)
+	(text "CAMERA RESET"
+		(exclude_from_sim no)
+		(at 411.48 71.755 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "3737fad8-53f4-46dc-a6bd-e22bc733bb16")
+	)
+	(text "MIPI-CSI"
+		(exclude_from_sim no)
+		(at 411.48 85.725 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "8a674d81-afe5-49c0-b023-8a32f224b1c2")
+	)
+	(text "SDMMC BUS"
+		(exclude_from_sim no)
+		(at 411.48 118.745 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "34e3e2d0-32f7-40c0-abfc-3a0ecc60b6ce")
+	)
+	(text "CARD DETECT"
+		(exclude_from_sim no)
+		(at 411.48 151.765 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "44c444a6-5693-473b-9306-4c8a8a9465e9")
+	)
+	(text "MIPI-DSI"
+		(exclude_from_sim no)
+		(at 459.74 36.195 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "6ba37b01-f3ad-46b0-94b2-beb4ed537f9f")
+	)
+	(text "AUDIO / I2S"
+		(exclude_from_sim no)
+		(at 459.74 69.215 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "48cd2797-1f86-4763-a8d3-0ad02595464a")
+	)
+	(text "SHEET INTERFACE"
+		(exclude_from_sim no)
+		(at 408.94 29.21 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "c980abe3-f4f2-4a0d-8ebe-e4b177344c30")
+	)
 	(hierarchical_label "CSI_DATA1_P"
 		(shape output)
-		(at 557.53 299.72 0)
+		(at 436.88 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5904,7 +5865,7 @@
 	)
 	(hierarchical_label "CSI_DATA0_N"
 		(shape output)
-		(at 557.53 288.29 0)
+		(at 436.88 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5915,7 +5876,7 @@
 	)
 	(hierarchical_label "CSI_CLK_N"
 		(shape output)
-		(at 557.53 303.53 0)
+		(at 436.88 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5926,7 +5887,7 @@
 	)
 	(hierarchical_label "SD_D3"
 		(shape bidirectional)
-		(at 549.91 204.47 0)
+		(at 436.88 142.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5939,7 +5900,7 @@
 	)
 	(hierarchical_label "SD_CMD"
 		(shape bidirectional)
-		(at 549.91 189.23 0)
+		(at 436.88 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5952,7 +5913,7 @@
 	)
 	(hierarchical_label "I2C_SDA"
 		(shape bidirectional)
-		(at 557.53 332.74 0)
+		(at 436.88 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5963,7 +5924,7 @@
 	)
 	(hierarchical_label "PA_EN"
 		(shape input)
-		(at 429.26 292.1 180)
+		(at 478.79 92.71 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5974,7 +5935,7 @@
 	)
 	(hierarchical_label "CODEC_ADC_DATA"
 		(shape output)
-		(at 443.23 328.93 0)
+		(at 491.49 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5985,7 +5946,7 @@
 	)
 	(hierarchical_label "DSI_DATA1_P"
 		(shape input)
-		(at 486.41 320.04 180)
+		(at 478.79 52.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5996,7 +5957,7 @@
 	)
 	(hierarchical_label "I2C_SCL"
 		(shape bidirectional)
-		(at 557.53 328.93 0)
+		(at 436.88 62.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6007,7 +5968,7 @@
 	)
 	(hierarchical_label "CODEC_MCLK"
 		(shape input)
-		(at 430.53 313.69 180)
+		(at 478.79 73.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6018,7 +5979,7 @@
 	)
 	(hierarchical_label "SD_D2"
 		(shape bidirectional)
-		(at 549.91 200.66 0)
+		(at 436.88 138.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6031,7 +5992,7 @@
 	)
 	(hierarchical_label "5V_SYS"
 		(shape input)
-		(at 544.83 266.7 180)
+		(at 424.18 44.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6042,7 +6003,7 @@
 	)
 	(hierarchical_label "DSI_CLK_N"
 		(shape input)
-		(at 486.41 323.85 180)
+		(at 478.79 55.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6053,7 +6014,7 @@
 	)
 	(hierarchical_label "CODEC_BCLK"
 		(shape input)
-		(at 430.53 317.5 180)
+		(at 478.79 77.47 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6064,7 +6025,7 @@
 	)
 	(hierarchical_label "DSI_DATA1_N"
 		(shape input)
-		(at 486.41 316.23 180)
+		(at 478.79 48.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6075,7 +6036,7 @@
 	)
 	(hierarchical_label "CODEC_DAC_DATA"
 		(shape input)
-		(at 430.53 325.12 180)
+		(at 478.79 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6086,7 +6047,7 @@
 	)
 	(hierarchical_label "CODEC_LRCK"
 		(shape input)
-		(at 430.53 321.31 180)
+		(at 478.79 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6097,7 +6058,7 @@
 	)
 	(hierarchical_label "DSI_DATA0_N"
 		(shape input)
-		(at 486.41 331.47 180)
+		(at 478.79 40.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6108,7 +6069,7 @@
 	)
 	(hierarchical_label "DSI_DATA0_P"
 		(shape input)
-		(at 486.41 335.28 180)
+		(at 478.79 44.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6119,7 +6080,7 @@
 	)
 	(hierarchical_label "SD_DET"
 		(shape output)
-		(at 551.18 226.06 0)
+		(at 436.88 156.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6130,7 +6091,7 @@
 	)
 	(hierarchical_label "CSI_CLK_P"
 		(shape output)
-		(at 557.53 307.34 0)
+		(at 436.88 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6141,7 +6102,7 @@
 	)
 	(hierarchical_label "SD_D0"
 		(shape bidirectional)
-		(at 549.91 193.04 0)
+		(at 436.88 130.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6154,7 +6115,7 @@
 	)
 	(hierarchical_label "SD_CLK"
 		(shape input)
-		(at 537.21 185.42 180)
+		(at 424.18 123.19 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6165,7 +6126,7 @@
 	)
 	(hierarchical_label "CSI_DATA0_P"
 		(shape output)
-		(at 557.53 292.1 0)
+		(at 436.88 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6176,7 +6137,7 @@
 	)
 	(hierarchical_label "SD_D1"
 		(shape bidirectional)
-		(at 549.91 196.85 0)
+		(at 436.88 134.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6189,7 +6150,7 @@
 	)
 	(hierarchical_label "CSI_DATA1_N"
 		(shape output)
-		(at 557.53 295.91 0)
+		(at 436.88 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6200,7 +6161,7 @@
 	)
 	(hierarchical_label "DSI_CLK_P"
 		(shape input)
-		(at 486.41 327.66 180)
+		(at 478.79 59.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6211,7 +6172,7 @@
 	)
 	(hierarchical_label "CAM_RESET"
 		(shape input)
-		(at 544.83 358.14 180)
+		(at 424.18 76.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6222,7 +6183,7 @@
 	)
 	(hierarchical_label "3V3"
 		(shape input)
-		(at 544.83 261.62 180)
+		(at 424.18 40.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)

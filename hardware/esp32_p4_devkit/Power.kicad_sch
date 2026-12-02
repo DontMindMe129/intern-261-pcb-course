@@ -3097,126 +3097,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(rectangle
-		(start 351.79 194.31)
-		(end 402.59 219.71)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "47924e2a-2a1e-4a37-b1e1-ceee9dc007b2")
-	)
-	(rectangle
-		(start 283.21 194.31)
-		(end 346.71 219.71)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "9e5ff00e-4f11-4356-972f-ceb7bc004651")
-	)
-	(rectangle
-		(start 351.79 166.37)
-		(end 402.59 191.77)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "ab9a693b-888a-4ff3-a09f-3be7572d3298")
-	)
-	(rectangle
-		(start 349.25 161.29)
-		(end 405.13 250.19)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "b137f7ab-d968-49ee-843b-945304a281df")
-	)
-	(rectangle
-		(start 351.79 222.25)
-		(end 402.59 247.65)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "f7c138a8-47a1-40d6-85ee-737be5b1d7da")
-	)
-	(text "SHEET INTERFACE"
-		(exclude_from_sim no)
-		(at 351.536 163.83 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "24652503-62d8-473f-a905-2636f07d165b")
-	)
-	(text "USB HIGH-SPEED\n"
-		(exclude_from_sim no)
-		(at 285.496 196.85 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "29d710f4-aa5e-495f-bbc1-5d5ee467009c")
-	)
-	(text "SYSTEM I2C / POWER MONITOR"
-		(exclude_from_sim no)
-		(at 353.822 224.282 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "751c1b11-0ed4-4aad-8fb6-d88e8d06b752")
-	)
-	(text "USB PROGRAMMING / DEBUG"
-		(exclude_from_sim no)
-		(at 354.838 196.596 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "78b678a4-90ca-4b6b-afd3-d6fc837b02ba")
-	)
-	(text "POWER OUTPUT"
-		(exclude_from_sim no)
-		(at 354.838 169.418 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "80437769-77ff-44a8-a038-a4df9722e4da")
-	)
 	(junction
 		(at 269.24 115.57)
 		(diameter 0)
@@ -3551,7 +3431,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 184.15) (xy 378.46 184.15)
+			(xy 368.3 180.34) (xy 381 180.34)
 		)
 		(stroke
 			(width 0)
@@ -3561,7 +3441,7 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 209.55) (xy 308.61 209.55)
+			(xy 381 233.68) (xy 368.3 233.68)
 		)
 		(stroke
 			(width 0)
@@ -3631,7 +3511,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 238.76) (xy 378.46 238.76)
+			(xy 368.3 198.12) (xy 381 198.12)
 		)
 		(stroke
 			(width 0)
@@ -3701,7 +3581,7 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 201.93) (xy 308.61 201.93)
+			(xy 381 229.87) (xy 368.3 229.87)
 		)
 		(stroke
 			(width 0)
@@ -4071,7 +3951,7 @@
 	)
 	(wire
 		(pts
-			(xy 383.54 209.55) (xy 370.84 209.55)
+			(xy 381 215.9) (xy 368.3 215.9)
 		)
 		(stroke
 			(width 0)
@@ -4321,7 +4201,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 231.14) (xy 378.46 231.14)
+			(xy 368.3 194.31) (xy 381 194.31)
 		)
 		(stroke
 			(width 0)
@@ -4361,7 +4241,7 @@
 	)
 	(wire
 		(pts
-			(xy 308.61 214.63) (xy 321.31 214.63)
+			(xy 368.3 237.49) (xy 381 237.49)
 		)
 		(stroke
 			(width 0)
@@ -4371,7 +4251,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 177.8) (xy 378.46 177.8)
+			(xy 368.3 176.53) (xy 381 176.53)
 		)
 		(stroke
 			(width 0)
@@ -4841,7 +4721,7 @@
 	)
 	(wire
 		(pts
-			(xy 383.54 201.93) (xy 370.84 201.93)
+			(xy 381 212.09) (xy 368.3 212.09)
 		)
 		(stroke
 			(width 0)
@@ -4930,7 +4810,7 @@
 		(uuid "206b5a4a-3ae5-46dc-a7bc-83d1479cf01f")
 	)
 	(label "3V3"
-		(at 365.76 177.8 180)
+		(at 368.3 176.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5000,7 +4880,7 @@
 		(uuid "6d25e089-a100-49ed-8623-dbd7fe79697f")
 	)
 	(label "USB_HS_CONN_N"
-		(at 308.61 201.93 180)
+		(at 368.3 229.87 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5020,7 +4900,7 @@
 		(uuid "794c7e72-9210-4161-8f2f-93bb939fb912")
 	)
 	(label "I2C_SCL"
-		(at 365.76 238.76 180)
+		(at 368.3 198.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5050,7 +4930,7 @@
 		(uuid "996a0f87-63a3-4c5f-8054-748508d6bc45")
 	)
 	(label "USB_HS_CONN_P"
-		(at 308.61 209.55 180)
+		(at 368.3 233.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5070,7 +4950,7 @@
 		(uuid "b4535768-ec78-4387-9ee1-998209d6cfc1")
 	)
 	(label "5V_SYS"
-		(at 365.76 184.15 180)
+		(at 368.3 180.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5080,7 +4960,7 @@
 		(uuid "bac36785-db5c-4e29-b22b-7fc98056025e")
 	)
 	(label "USB_JTAG_CONN_N"
-		(at 370.84 201.93 180)
+		(at 368.3 212.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5100,7 +4980,7 @@
 		(uuid "c0205401-dc7c-47ce-96e2-fec3da6ccf34")
 	)
 	(label "USB_HS_VBUS_SENSE"
-		(at 308.61 214.63 180)
+		(at 368.3 237.49 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5150,7 +5030,7 @@
 		(uuid "dcc9da09-925a-48c8-9d5b-693d80cdbb1a")
 	)
 	(label "I2C_SDA"
-		(at 365.76 231.14 180)
+		(at 368.3 194.31 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5160,7 +5040,7 @@
 		(uuid "dece3bbf-02ed-4572-a379-836067b3d160")
 	)
 	(label "USB_JTAG_CONN_P"
-		(at 370.84 209.55 180)
+		(at 368.3 215.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5199,9 +5079,134 @@
 		)
 		(uuid "ffa4c8bc-8932-4e91-8a87-ef9348fdfdf2")
 	)
+	(rectangle
+		(start 345.44 168.91)
+		(end 405.13 184.15)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "88441aec-c92a-4fb0-9314-ab55d66f8025")
+	)
+	(rectangle
+		(start 345.44 186.69)
+		(end 405.13 201.93)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "53823665-9f57-4835-b58d-18ab224033d8")
+	)
+	(rectangle
+		(start 345.44 204.47)
+		(end 405.13 219.71)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8eea9448-c91a-43e6-8826-64cdc2ea1520")
+	)
+	(rectangle
+		(start 345.44 222.25)
+		(end 405.13 241.3)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d6d1d2cf-f17b-4082-9b1b-544f224aec30")
+	)
+	(rectangle
+		(start 342.9 161.29)
+		(end 407.67 243.84)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ca469767-dfec-45d5-a581-f24fc2a714e3")
+	)
+	(text "POWER OUTPUT"
+		(exclude_from_sim no)
+		(at 347.98 172.085 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a5e5b238-7311-40ab-93a0-8e1b9590149c")
+	)
+	(text "SYSTEM I2C / POWER MONITOR"
+		(exclude_from_sim no)
+		(at 347.98 189.865 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "c71d21d7-1d45-48b9-b54c-109d84943a63")
+	)
+	(text "USB SERIAL / JTAG"
+		(exclude_from_sim no)
+		(at 347.98 207.645 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "0fe326ba-e794-46df-ab82-9896e1bb928e")
+	)
+	(text "USB HIGH-SPEED"
+		(exclude_from_sim no)
+		(at 347.98 225.425 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f054a6c9-f953-458f-8425-5b152f100d3b")
+	)
+	(text "SHEET INTERFACE"
+		(exclude_from_sim no)
+		(at 345.44 165.1 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "35ef0f87-9e88-41cc-9e67-54430caa86bb")
+	)
 	(hierarchical_label "I2C_SCL"
 		(shape bidirectional)
-		(at 378.46 238.76 0)
+		(at 381 198.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5212,7 +5217,7 @@
 	)
 	(hierarchical_label "USB_JTAG_CONN_N"
 		(shape bidirectional)
-		(at 383.54 201.93 0)
+		(at 381 212.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5223,7 +5228,7 @@
 	)
 	(hierarchical_label "USB_JTAG_CONN_P"
 		(shape bidirectional)
-		(at 383.54 209.55 0)
+		(at 381 215.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5234,7 +5239,7 @@
 	)
 	(hierarchical_label "3V3"
 		(shape output)
-		(at 378.46 177.8 0)
+		(at 381 176.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5245,7 +5250,7 @@
 	)
 	(hierarchical_label "USB_HS_VBUS_SENSE"
 		(shape output)
-		(at 321.31 214.63 0)
+		(at 381 237.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5256,7 +5261,7 @@
 	)
 	(hierarchical_label "I2C_SDA"
 		(shape bidirectional)
-		(at 378.46 231.14 0)
+		(at 381 194.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5267,7 +5272,7 @@
 	)
 	(hierarchical_label "USB_HS_CONN_N"
 		(shape bidirectional)
-		(at 321.31 201.93 0)
+		(at 381 229.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5278,7 +5283,7 @@
 	)
 	(hierarchical_label "USB_HS_CONN_P"
 		(shape bidirectional)
-		(at 321.31 209.55 0)
+		(at 381 233.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5289,7 +5294,7 @@
 	)
 	(hierarchical_label "5V_SYS"
 		(shape output)
-		(at 378.46 184.15 0)
+		(at 381 180.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)

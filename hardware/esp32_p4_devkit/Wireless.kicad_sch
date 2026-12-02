@@ -3363,126 +3363,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(rectangle
-		(start 472.44 264.16)
-		(end 523.24 289.56)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "3e34a65d-55f4-4261-993e-84e3cc7433da")
-	)
-	(rectangle
-		(start 469.9 259.08)
-		(end 579.12 373.38)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "658d5297-fc22-4f6a-8f8a-4c49194dd40d")
-	)
-	(rectangle
-		(start 472.44 320.04)
-		(end 523.24 370.84)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "cf10c68b-6e70-41a9-82d2-c35884ae1316")
-	)
-	(rectangle
-		(start 525.78 264.16)
-		(end 576.58 340.36)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d42a68dc-4201-4b2c-835e-274c7dacd8fa")
-	)
-	(rectangle
-		(start 472.44 292.1)
-		(end 523.24 317.5)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d837eba7-7728-4cd4-b184-05203e3cb792")
-	)
-	(text "SHEET INTERFACE"
-		(exclude_from_sim no)
-		(at 472.694 262.128 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "014c92e4-1c63-4551-bed4-a5b69f9682f9")
-	)
-	(text "C6 RESET CONTROL"
-		(exclude_from_sim no)
-		(at 474.98 295.148 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "480d5e42-0900-4640-928a-bb7cc5fbcec5")
-	)
-	(text "SDIO / P4 HOST LINK"
-		(exclude_from_sim no)
-		(at 474.98 322.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "9e5699c5-d533-40a2-8431-d085fc387540")
-	)
-	(text "ETHERNET"
-		(exclude_from_sim no)
-		(at 533.146 266.954 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "f6349acd-3e69-4742-a610-acb4d2d6d19b")
-	)
-	(text "POWER INPUT"
-		(exclude_from_sim no)
-		(at 475.234 267.208 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "fc67508a-ca83-4c2e-b94e-ca4a9e26888b")
-	)
 	(junction
 		(at 101.6 33.02)
 		(diameter 0)
@@ -3703,7 +3583,7 @@
 	)
 	(wire
 		(pts
-			(xy 557.53 313.69) (xy 544.83 313.69)
+			(xy 551.18 300.99) (xy 538.48 300.99)
 		)
 		(stroke
 			(width 0)
@@ -3773,7 +3653,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 300.99) (xy 557.53 300.99)
+			(xy 538.48 289.56) (xy 551.18 289.56)
 		)
 		(stroke
 			(width 0)
@@ -3883,7 +3763,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 344.17) (xy 504.19 344.17)
+			(xy 490.22 309.88) (xy 502.92 309.88)
 		)
 		(stroke
 			(width 0)
@@ -3893,7 +3773,7 @@
 	)
 	(wire
 		(pts
-			(xy 557.53 326.39) (xy 544.83 326.39)
+			(xy 551.18 308.61) (xy 538.48 308.61)
 		)
 		(stroke
 			(width 0)
@@ -3983,7 +3863,7 @@
 	)
 	(wire
 		(pts
-			(xy 557.53 288.29) (xy 544.83 288.29)
+			(xy 551.18 281.94) (xy 538.48 281.94)
 		)
 		(stroke
 			(width 0)
@@ -4223,7 +4103,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 307.34) (xy 557.53 307.34)
+			(xy 538.48 293.37) (xy 551.18 293.37)
 		)
 		(stroke
 			(width 0)
@@ -4273,7 +4153,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 337.82) (xy 504.19 337.82)
+			(xy 490.22 306.07) (xy 502.92 306.07)
 		)
 		(stroke
 			(width 0)
@@ -4283,7 +4163,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 350.52) (xy 504.19 350.52)
+			(xy 490.22 313.69) (xy 502.92 313.69)
 		)
 		(stroke
 			(width 0)
@@ -4483,7 +4363,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 356.87) (xy 504.19 356.87)
+			(xy 490.22 317.5) (xy 502.92 317.5)
 		)
 		(stroke
 			(width 0)
@@ -4503,7 +4383,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 294.64) (xy 557.53 294.64)
+			(xy 538.48 285.75) (xy 551.18 285.75)
 		)
 		(stroke
 			(width 0)
@@ -4523,7 +4403,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 320.04) (xy 557.53 320.04)
+			(xy 538.48 304.8) (xy 551.18 304.8)
 		)
 		(stroke
 			(width 0)
@@ -4553,7 +4433,7 @@
 	)
 	(wire
 		(pts
-			(xy 504.19 304.8) (xy 491.49 304.8)
+			(xy 502.92 288.29) (xy 490.22 288.29)
 		)
 		(stroke
 			(width 0)
@@ -4773,7 +4653,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 276.86) (xy 504.19 276.86)
+			(xy 490.22 274.32) (xy 502.92 274.32)
 		)
 		(stroke
 			(width 0)
@@ -4943,7 +4823,7 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 332.74) (xy 557.53 332.74)
+			(xy 538.48 297.18) (xy 551.18 297.18)
 		)
 		(stroke
 			(width 0)
@@ -5053,7 +4933,7 @@
 	)
 	(wire
 		(pts
-			(xy 557.53 281.94) (xy 544.83 281.94)
+			(xy 551.18 278.13) (xy 538.48 278.13)
 		)
 		(stroke
 			(width 0)
@@ -5133,7 +5013,7 @@
 	)
 	(wire
 		(pts
-			(xy 504.19 331.47) (xy 491.49 331.47)
+			(xy 502.92 302.26) (xy 490.22 302.26)
 		)
 		(stroke
 			(width 0)
@@ -5293,7 +5173,7 @@
 	)
 	(wire
 		(pts
-			(xy 557.53 275.59) (xy 544.83 275.59)
+			(xy 551.18 274.32) (xy 538.48 274.32)
 		)
 		(stroke
 			(width 0)
@@ -5343,7 +5223,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 363.22) (xy 504.19 363.22)
+			(xy 490.22 321.31) (xy 502.92 321.31)
 		)
 		(stroke
 			(width 0)
@@ -5362,7 +5242,7 @@
 		(uuid "04d39209-2af3-411c-a7c3-69df74f740e8")
 	)
 	(label "C6_EN"
-		(at 504.19 304.8 0)
+		(at 502.92 288.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5393,7 +5273,7 @@
 		(uuid "173cbf81-889d-43e4-bd55-8b59ea8d17c5")
 	)
 	(label "ETH_TXD0"
-		(at 557.53 275.59 0)
+		(at 551.18 274.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5433,7 +5313,7 @@
 		(uuid "38cc15c8-fede-411b-a36e-1a82edd9af4d")
 	)
 	(label "C6_SDIO_D0"
-		(at 491.49 344.17 180)
+		(at 490.22 309.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5503,7 +5383,7 @@
 		(uuid "5442e5b1-158a-462c-adfb-fce3f762788d")
 	)
 	(label "3V3"
-		(at 504.19 276.86 0)
+		(at 502.92 274.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5513,7 +5393,7 @@
 		(uuid "54a394cb-bbcd-487d-8a91-cf9d731c188a")
 	)
 	(label "C6_SDIO_CMD"
-		(at 491.49 337.82 180)
+		(at 490.22 306.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5523,7 +5403,7 @@
 		(uuid "552680d9-0516-495e-8ebd-c388abd0f296")
 	)
 	(label "ETH_RXD1"
-		(at 544.83 300.99 180)
+		(at 538.48 289.56 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5533,7 +5413,7 @@
 		(uuid "585c2fea-64e7-47a5-8394-83fb19d6e058")
 	)
 	(label "ETH_TXD1"
-		(at 557.53 281.94 0)
+		(at 551.18 278.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5553,7 +5433,7 @@
 		(uuid "59dd228f-1253-428d-b94e-1156dbb5ad01")
 	)
 	(label "ETH_RXD0"
-		(at 544.83 294.64 180)
+		(at 538.48 285.75 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5573,7 +5453,7 @@
 		(uuid "66cbf5b0-0f23-44c9-8bf3-d4af5f2e834b")
 	)
 	(label "ETH_MDC"
-		(at 557.53 313.69 0)
+		(at 551.18 300.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5704,7 +5584,7 @@
 		(uuid "842ec78d-7e19-4062-9fe0-07d0a503d31a")
 	)
 	(label "ETH_TXEN"
-		(at 557.53 288.29 0)
+		(at 551.18 281.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5724,7 +5604,7 @@
 		(uuid "86953427-5db8-41d1-a199-5f3599b09fc8")
 	)
 	(label "ETH_REF_CLK"
-		(at 544.83 332.74 180)
+		(at 538.48 297.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5744,7 +5624,7 @@
 		(uuid "8c6084f9-1011-4994-b412-51c11f405ce1")
 	)
 	(label "ETH_CRS_DV"
-		(at 544.83 307.34 180)
+		(at 538.48 293.37 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5774,7 +5654,7 @@
 		(uuid "ab428c12-576b-4b31-9abc-2bcd4a8f82f8")
 	)
 	(label "C6_SDIO_D3"
-		(at 491.49 363.22 180)
+		(at 490.22 321.31 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5795,7 +5675,7 @@
 		(uuid "b5907628-32f3-44e0-a1cb-c874aa3ec04b")
 	)
 	(label "C6_SDIO_D1"
-		(at 491.49 350.52 180)
+		(at 490.22 313.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5875,7 +5755,7 @@
 		(uuid "db46776e-de8c-4f65-bb7e-f8d8082fb6db")
 	)
 	(label "C6_SDIO_D2"
-		(at 491.49 356.87 180)
+		(at 490.22 317.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5885,7 +5765,7 @@
 		(uuid "dbbc713e-80d5-4e6e-bded-a49bbebab87b")
 	)
 	(label "ETH_MDIO"
-		(at 544.83 320.04 180)
+		(at 538.48 304.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5905,7 +5785,7 @@
 		(uuid "e367e452-acaf-4b5e-8db1-eb886f38ebdd")
 	)
 	(label "ETH_RST_N"
-		(at 557.53 326.39 0)
+		(at 551.18 308.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5935,7 +5815,7 @@
 		(uuid "f76df17b-85e6-45ba-a6ed-2ae3d931f3cb")
 	)
 	(label "C6_SDIO_CLK"
-		(at 504.19 331.47 0)
+		(at 502.92 302.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5944,9 +5824,134 @@
 		)
 		(uuid "fc2136b5-a42f-4902-8989-dd2a20971cb4")
 	)
+	(rectangle
+		(start 472.44 266.7)
+		(end 520.7 278.13)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "58b3a906-fd45-4437-9483-84661b02994e")
+	)
+	(rectangle
+		(start 472.44 280.67)
+		(end 520.7 292.1)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "aa77dfa7-2472-45cb-836f-074c65f1533f")
+	)
+	(rectangle
+		(start 472.44 294.64)
+		(end 520.7 325.12)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2c2cd884-4a41-4c33-83d0-eba345de2e27")
+	)
+	(rectangle
+		(start 523.24 266.7)
+		(end 568.96 312.42)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a6c61c5a-8a22-47d7-aa57-cca8c2448730")
+	)
+	(rectangle
+		(start 469.9 259.08)
+		(end 571.5 327.66)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "51fa88fe-716a-4905-8f0a-e13a12648fca")
+	)
+	(text "POWER INPUT"
+		(exclude_from_sim no)
+		(at 474.98 269.875 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "d6f1a67f-83fe-410e-bad8-de7f12e9fc2b")
+	)
+	(text "C6 RESET CONTROL"
+		(exclude_from_sim no)
+		(at 474.98 283.845 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a7006c94-05ba-4f98-80dd-19f141ce0eb7")
+	)
+	(text "SDIO / P4 HOST LINK"
+		(exclude_from_sim no)
+		(at 474.98 297.815 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "761844c2-4882-4dff-bde5-7f69f514bd0e")
+	)
+	(text "ETHERNET / RMII"
+		(exclude_from_sim no)
+		(at 525.78 269.875 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "3876f531-c0c0-4c57-857c-eddd9d78fe31")
+	)
+	(text "SHEET INTERFACE"
+		(exclude_from_sim no)
+		(at 472.44 262.89 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5de39945-e9e8-4cd4-a12b-f0c5d4543ba0")
+	)
 	(hierarchical_label "C6_SDIO_D3"
 		(shape output)
-		(at 504.19 363.22 0)
+		(at 502.92 321.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5959,7 +5964,7 @@
 	)
 	(hierarchical_label "C6_SDIO_CMD"
 		(shape input)
-		(at 504.19 337.82 0)
+		(at 502.92 306.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5972,7 +5977,7 @@
 	)
 	(hierarchical_label "ETH_REF_CLK"
 		(shape output)
-		(at 557.53 332.74 0)
+		(at 551.18 297.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5985,7 +5990,7 @@
 	)
 	(hierarchical_label "C6_SDIO_D2"
 		(shape output)
-		(at 504.19 356.87 0)
+		(at 502.92 317.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5998,7 +6003,7 @@
 	)
 	(hierarchical_label "C6_SDIO_CLK"
 		(shape input)
-		(at 491.49 331.47 180)
+		(at 490.22 302.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6011,7 +6016,7 @@
 	)
 	(hierarchical_label "ETH_TXD0"
 		(shape input)
-		(at 544.83 275.59 180)
+		(at 538.48 274.32 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6024,7 +6029,7 @@
 	)
 	(hierarchical_label "ETH_TXD1"
 		(shape input)
-		(at 544.83 281.94 180)
+		(at 538.48 278.13 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6037,7 +6042,7 @@
 	)
 	(hierarchical_label "C6_EN"
 		(shape input)
-		(at 491.49 304.8 180)
+		(at 490.22 288.29 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6050,7 +6055,7 @@
 	)
 	(hierarchical_label "ETH_RST_N"
 		(shape input)
-		(at 544.83 326.39 180)
+		(at 538.48 308.61 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6063,7 +6068,7 @@
 	)
 	(hierarchical_label "C6_SDIO_D0"
 		(shape input)
-		(at 504.19 344.17 0)
+		(at 502.92 309.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6076,7 +6081,7 @@
 	)
 	(hierarchical_label "ETH_MDIO"
 		(shape bidirectional)
-		(at 557.53 320.04 0)
+		(at 551.18 304.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6089,7 +6094,7 @@
 	)
 	(hierarchical_label "ETH_MDC"
 		(shape input)
-		(at 544.83 313.69 180)
+		(at 538.48 300.99 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6102,7 +6107,7 @@
 	)
 	(hierarchical_label "ETH_TXEN"
 		(shape input)
-		(at 544.83 288.29 180)
+		(at 538.48 281.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6115,7 +6120,7 @@
 	)
 	(hierarchical_label "3V3"
 		(shape input)
-		(at 491.49 276.86 180)
+		(at 490.22 274.32 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6128,7 +6133,7 @@
 	)
 	(hierarchical_label "C6_SDIO_D1"
 		(shape output)
-		(at 504.19 350.52 0)
+		(at 502.92 313.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6141,7 +6146,7 @@
 	)
 	(hierarchical_label "ETH_CRS_DV"
 		(shape output)
-		(at 557.53 307.34 0)
+		(at 551.18 293.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6154,7 +6159,7 @@
 	)
 	(hierarchical_label "ETH_RXD1"
 		(shape output)
-		(at 557.53 300.99 0)
+		(at 551.18 289.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6167,7 +6172,7 @@
 	)
 	(hierarchical_label "ETH_RXD0"
 		(shape output)
-		(at 557.53 294.64 0)
+		(at 551.18 285.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)

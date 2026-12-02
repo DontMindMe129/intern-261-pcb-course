@@ -8,6 +8,8 @@ Board phát triển dùng **ESP32-P4 rev 1.3** làm bộ xử lý chính và **E
 |---|---|
 | ![Mặt trên](docs/images/pcb-top.png) | ![Mặt dưới](docs/images/pcb-bottom.png) |
 
+Xem đường đi dây từng lớp trong [bản artwork 4 lớp đồng](docs/pcb-layers.pdf) (PDF, tỷ lệ 1,8:1; mọi lớp đều nhìn từ mặt trên) và toàn bộ [schematic](docs/schematic.pdf).
+
 ## Thông số chính
 
 | Hạng mục | Cấu hình |
@@ -50,6 +52,7 @@ Nguồn: **J3 / J5 → TPS2121 → shunt R24 → 5V_SYS → AP63300 → 3V3 → 
 hardware/esp32_p4_devkit/   Project KiCad 10 (schematic, PCB, thư viện DevKit và RF_Module)
 docs/hardware-design.md     Tài liệu thiết kế: kiến trúc, nguồn, giao tiếp, bố trí PCB
 docs/schematic.pdf          Schematic xuất PDF
+docs/pcb-layers.pdf         Artwork từng lớp đồng: F.Cu, In1.Cu (GND), In2.Cu (nguồn), B.Cu
 docs/images/                Render 3D, sơ đồ khối, cây nguồn
 block_diagram/              Sơ đồ khối Draw.io (mở trang "Bản hiện hành")
 BOM.xlsx                    BOM: 237 linh kiện lắp, 5 vị trí DNP
