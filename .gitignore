@@ -1,0 +1,27 @@
+# File tạm và cấu hình cá nhân
+.history/
+__pycache__/
+*.pyc
+Desktop.ini
+Thumbs.db
+.DS_Store
+~$*.xlsx
+
+# File KiCad tự sinh và bản sao lưu
+*.kicad_prl
+*-bak
+*.bak
+*.lck
+*-backups/
+backups/
+_restore_backup_*/
+fp-info-cache
+
+# Model 3D của nhà sản xuất: tải riêng, xem README
+hardware/esp32_p4_devkit/libraries/3dmodels/
+
+# File xuất cục bộ
+*.gbr
+*.gbrjob
+*.drl
+*.pos
