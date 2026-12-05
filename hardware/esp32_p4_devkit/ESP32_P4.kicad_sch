@@ -4151,6 +4151,18 @@
 		)
 	)
 	(rectangle
+		(start 419.1 12.7)
+		(end 572.77 369.57)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "016eea34-4890-4d63-9723-c625c1215d58")
+	)
+	(rectangle
 		(start 207.01 12.7)
 		(end 384.81 177.8)
 		(stroke
@@ -4161,6 +4173,54 @@
 			(type none)
 		)
 		(uuid "2ba7e764-7668-4d74-b042-d724833081cd")
+	)
+	(rectangle
+		(start 496.57 72.39)
+		(end 570.23 114.3)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5227bcfc-d229-4d4e-9bf7-8f0a462b4384")
+	)
+	(rectangle
+		(start 496.57 20.32)
+		(end 570.23 69.85)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "567f1e36-394b-4d98-b72f-dfa4b626bd5c")
+	)
+	(rectangle
+		(start 496.57 116.84)
+		(end 570.23 166.37)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "64440ac3-130e-41b3-aa24-15ff7ccb005e")
+	)
+	(rectangle
+		(start 421.64 34.29)
+		(end 494.03 49.53)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "650ffd49-8327-40b5-bca3-c4603dafea7d")
 	)
 	(rectangle
 		(start 12.7 254)
@@ -4187,6 +4247,30 @@
 		(uuid "77b40471-86ed-409e-93d2-6fadfa7a05dc")
 	)
 	(rectangle
+		(start 421.64 73.66)
+		(end 494.03 100.33)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7b87e968-fcc2-4032-ba1f-e613f4517ae0")
+	)
+	(rectangle
+		(start 421.64 166.37)
+		(end 494.03 177.8)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7d8a093a-9ddc-4e75-90c5-f0e746cc5abe")
+	)
+	(rectangle
 		(start 12.7 12.7)
 		(end 78.74 134.62)
 		(stroke
@@ -4209,6 +4293,66 @@
 			(type none)
 		)
 		(uuid "97eb42fc-5c10-46a2-9106-292eb755cd6b")
+	)
+	(rectangle
+		(start 496.57 232.41)
+		(end 570.23 243.84)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a361f3fb-11e8-40b3-b7fc-7a24dcd622a6")
+	)
+	(rectangle
+		(start 496.57 298.45)
+		(end 570.23 367.03)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b0e675e6-8ebe-49cb-9aed-d01c33143a35")
+	)
+	(rectangle
+		(start 496.57 168.91)
+		(end 570.23 229.87)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b8e4c868-b803-4506-95b6-804f8cb515ad")
+	)
+	(rectangle
+		(start 421.64 180.34)
+		(end 494.03 260.35)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "be922a0b-19f4-4ec4-8f69-3427210a526f")
+	)
+	(rectangle
+		(start 496.57 246.38)
+		(end 570.23 295.91)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bfebf6ac-6492-402c-ba8d-ee9ad4cccb8a")
 	)
 	(rectangle
 		(start 116.84 254)
@@ -4234,6 +4378,68 @@
 		)
 		(uuid "d36b8ba2-d0ee-4cb6-8ba2-534bcfe1fe04")
 	)
+	(rectangle
+		(start 421.64 102.87)
+		(end 494.03 163.83)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d6888cce-54bc-4619-8101-84f728b9c359")
+	)
+	(rectangle
+		(start 421.64 52.07)
+		(end 494.03 71.12)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f59d5756-ffaf-40a6-a491-af06543b1616")
+	)
+	(rectangle
+		(start 421.64 20.32)
+		(end 494.03 31.75)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "fbd32d30-ef0d-4159-859f-fb4c31df3ff2")
+	)
+	(text "SHEET INTERFACE"
+		(exclude_from_sim no)
+		(at 421.64 16.51 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "09de0eaa-6c51-4401-848c-214e9708a103")
+	)
+	(text "AUDIO / I2S"
+		(exclude_from_sim no)
+		(at 499.11 249.555 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "110af781-9ac9-4d49-8411-ca7e107b4ccd")
+	)
 	(text "05  ESP32-P4"
 		(exclude_from_sim no)
 		(at 210.82 17.145 0)
@@ -4256,6 +4462,58 @@
 		)
 		(uuid "33774770-1f66-4b89-9bf5-4d825c239adf")
 	)
+	(text "USB SERIAL / JTAG"
+		(exclude_from_sim no)
+		(at 424.18 55.245 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "3e617bc1-4ccb-4b45-ab1d-047f4a3497d8")
+	)
+	(text "SDIO / P4 HOST LINK"
+		(exclude_from_sim no)
+		(at 424.18 106.045 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "3f8f3111-ee3c-40d0-83cc-fa81870cb756")
+	)
+	(text "C6 RESET CONTROL"
+		(exclude_from_sim no)
+		(at 424.18 169.545 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "53ff290d-ec0e-46a6-8f79-cac99c87f037")
+	)
+	(text "CAMERA RESET"
+		(exclude_from_sim no)
+		(at 499.11 75.565 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5ac2a32f-96d9-4e40-bead-27e808d5dd1b")
+	)
 	(text "02  FLASH / PSRAM / PHY SUPPLIES"
 		(exclude_from_sim no)
 		(at 85.09 17.145 0)
@@ -4266,6 +4524,71 @@
 			(justify left)
 		)
 		(uuid "5e2a9fef-e55f-408f-8da0-d70aa6a3112b")
+	)
+	(text "MIPI-DSI"
+		(exclude_from_sim no)
+		(at 499.11 120.015 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5f4866b0-2f8f-4ae4-a7bc-dcf5d319cb49")
+	)
+	(text "POWER INPUT"
+		(exclude_from_sim no)
+		(at 424.18 23.495 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5f539631-5dde-4397-9dc6-1e3467116f91")
+	)
+	(text "SYSTEM I2C"
+		(exclude_from_sim no)
+		(at 424.18 37.465 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "8896e881-b8ff-4247-a391-a379218f79ff")
+	)
+	(text "GPIO"
+		(exclude_from_sim no)
+		(at 499.11 301.625 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "917973f5-1571-4f4a-a5df-e8309c571671")
+	)
+	(text "CARD DETECT"
+		(exclude_from_sim no)
+		(at 499.11 235.585 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "98849761-8caf-4507-a855-4b536ffbaa0e")
 	)
 	(text "03  RESET / BOOT STRAPPING"
 		(exclude_from_sim no)
@@ -4278,6 +4601,32 @@
 		)
 		(uuid "9e69ed8f-08c7-4904-8415-5175fbbc8936")
 	)
+	(text "ETHERNET / RMII"
+		(exclude_from_sim no)
+		(at 424.18 183.515 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "beebd501-7ca4-44be-908c-8520a907202d")
+	)
+	(text "MIPI-CSI"
+		(exclude_from_sim no)
+		(at 499.11 23.495 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "c281a935-233a-4f4d-9d00-1400dc85a114")
+	)
 	(text "01  3V3 / LOCAL DECOUPLING"
 		(exclude_from_sim no)
 		(at 16.51 17.145 0)
@@ -4289,6 +4638,19 @@
 		)
 		(uuid "c9e52444-fd52-4215-8b3d-cca5193ad35c")
 	)
+	(text "USB HIGH-SPEED"
+		(exclude_from_sim no)
+		(at 424.18 76.835 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "cc337eb6-8d97-47c6-a9eb-69d653a31c5e")
+	)
 	(text "04  CORE DC-DC / HP DECOUPLING"
 		(exclude_from_sim no)
 		(at 85.09 108.585 0)
@@ -4299,6 +4661,19 @@
 			(justify left)
 		)
 		(uuid "e51ea96f-c8fc-4fc8-8966-ce25868d21f1")
+	)
+	(text "SDMMC BUS"
+		(exclude_from_sim no)
+		(at 499.11 172.085 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "e6e4c982-99c8-4768-b88a-19f3cace2727")
 	)
 	(text "07  40 MHz CLOCK"
 		(exclude_from_sim no)
@@ -9728,6 +10103,16 @@
 		)
 		(uuid "b261ca50-d622-4420-ad0e-91d7bc281b97")
 	)
+	(label "XTAL_P_CAP"
+		(at 149.86 288.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b2d2bbb2-8e9e-4e97-8cb2-c4e421a24190")
+	)
 	(label "VDD_IO_6"
 		(at 283.21 33.02 90)
 		(effects
@@ -9799,6 +10184,16 @@
 			(justify left bottom)
 		)
 		(uuid "b8298e2c-5d3c-409d-a1d5-d96c9dd7b1b7")
+	)
+	(label "XTAL_N_CAP"
+		(at 170.18 288.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b98bd80f-4ce9-41fd-bdc2-dfa26aacc5f9")
 	)
 	(label "FLASH_Q"
 		(at 265.43 133.35 270)
@@ -28980,400 +29375,5 @@
 				)
 			)
 		)
-	)
-	(label "XTAL_P_CAP"
-		(at 149.86 288.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b2d2bbb2-8e9e-4e97-8cb2-c4e421a24190")
-	)
-	(label "XTAL_N_CAP"
-		(at 170.18 288.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b98bd80f-4ce9-41fd-bdc2-dfa26aacc5f9")
-	)
-	(rectangle
-		(start 421.64 20.32)
-		(end 494.03 31.75)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "fbd32d30-ef0d-4159-859f-fb4c31df3ff2")
-	)
-	(rectangle
-		(start 421.64 34.29)
-		(end 494.03 49.53)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "650ffd49-8327-40b5-bca3-c4603dafea7d")
-	)
-	(rectangle
-		(start 421.64 52.07)
-		(end 494.03 71.12)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "f59d5756-ffaf-40a6-a491-af06543b1616")
-	)
-	(rectangle
-		(start 421.64 73.66)
-		(end 494.03 100.33)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "7b87e968-fcc2-4032-ba1f-e613f4517ae0")
-	)
-	(rectangle
-		(start 421.64 102.87)
-		(end 494.03 163.83)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d6888cce-54bc-4619-8101-84f728b9c359")
-	)
-	(rectangle
-		(start 421.64 166.37)
-		(end 494.03 177.8)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "7d8a093a-9ddc-4e75-90c5-f0e746cc5abe")
-	)
-	(rectangle
-		(start 421.64 180.34)
-		(end 494.03 260.35)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "be922a0b-19f4-4ec4-8f69-3427210a526f")
-	)
-	(rectangle
-		(start 496.57 20.32)
-		(end 570.23 69.85)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "567f1e36-394b-4d98-b72f-dfa4b626bd5c")
-	)
-	(rectangle
-		(start 496.57 72.39)
-		(end 570.23 114.3)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "5227bcfc-d229-4d4e-9bf7-8f0a462b4384")
-	)
-	(rectangle
-		(start 496.57 116.84)
-		(end 570.23 166.37)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "64440ac3-130e-41b3-aa24-15ff7ccb005e")
-	)
-	(rectangle
-		(start 496.57 168.91)
-		(end 570.23 229.87)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "b8e4c868-b803-4506-95b6-804f8cb515ad")
-	)
-	(rectangle
-		(start 496.57 232.41)
-		(end 570.23 243.84)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "a361f3fb-11e8-40b3-b7fc-7a24dcd622a6")
-	)
-	(rectangle
-		(start 496.57 246.38)
-		(end 570.23 295.91)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "bfebf6ac-6492-402c-ba8d-ee9ad4cccb8a")
-	)
-	(rectangle
-		(start 496.57 298.45)
-		(end 570.23 367.03)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "b0e675e6-8ebe-49cb-9aed-d01c33143a35")
-	)
-	(rectangle
-		(start 419.1 12.7)
-		(end 572.77 369.57)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "016eea34-4890-4d63-9723-c625c1215d58")
-	)
-	(text "POWER INPUT"
-		(exclude_from_sim no)
-		(at 424.18 23.495 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "5f539631-5dde-4397-9dc6-1e3467116f91")
-	)
-	(text "SYSTEM I2C"
-		(exclude_from_sim no)
-		(at 424.18 37.465 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "8896e881-b8ff-4247-a391-a379218f79ff")
-	)
-	(text "USB SERIAL / JTAG"
-		(exclude_from_sim no)
-		(at 424.18 55.245 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "3e617bc1-4ccb-4b45-ab1d-047f4a3497d8")
-	)
-	(text "USB HIGH-SPEED"
-		(exclude_from_sim no)
-		(at 424.18 76.835 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "cc337eb6-8d97-47c6-a9eb-69d653a31c5e")
-	)
-	(text "SDIO / P4 HOST LINK"
-		(exclude_from_sim no)
-		(at 424.18 106.045 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "3f8f3111-ee3c-40d0-83cc-fa81870cb756")
-	)
-	(text "C6 RESET CONTROL"
-		(exclude_from_sim no)
-		(at 424.18 169.545 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "53ff290d-ec0e-46a6-8f79-cac99c87f037")
-	)
-	(text "ETHERNET / RMII"
-		(exclude_from_sim no)
-		(at 424.18 183.515 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "beebd501-7ca4-44be-908c-8520a907202d")
-	)
-	(text "MIPI-CSI"
-		(exclude_from_sim no)
-		(at 499.11 23.495 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "c281a935-233a-4f4d-9d00-1400dc85a114")
-	)
-	(text "CAMERA RESET"
-		(exclude_from_sim no)
-		(at 499.11 75.565 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "5ac2a32f-96d9-4e40-bead-27e808d5dd1b")
-	)
-	(text "MIPI-DSI"
-		(exclude_from_sim no)
-		(at 499.11 120.015 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "5f4866b0-2f8f-4ae4-a7bc-dcf5d319cb49")
-	)
-	(text "SDMMC BUS"
-		(exclude_from_sim no)
-		(at 499.11 172.085 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "e6e4c982-99c8-4768-b88a-19f3cace2727")
-	)
-	(text "CARD DETECT"
-		(exclude_from_sim no)
-		(at 499.11 235.585 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "98849761-8caf-4507-a855-4b536ffbaa0e")
-	)
-	(text "AUDIO / I2S"
-		(exclude_from_sim no)
-		(at 499.11 249.555 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "110af781-9ac9-4d49-8411-ca7e107b4ccd")
-	)
-	(text "GPIO"
-		(exclude_from_sim no)
-		(at 499.11 301.625 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "917973f5-1571-4f4a-a5df-e8309c571671")
-	)
-	(text "SHEET INTERFACE"
-		(exclude_from_sim no)
-		(at 421.64 16.51 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-				(thickness 0.3048)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "09de0eaa-6c51-4401-848c-214e9708a103")
 	)
 )

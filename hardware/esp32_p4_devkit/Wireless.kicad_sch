@@ -3363,6 +3363,131 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 472.44 294.64)
+		(end 520.7 325.12)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2c2cd884-4a41-4c33-83d0-eba345de2e27")
+	)
+	(rectangle
+		(start 469.9 259.08)
+		(end 571.5 327.66)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "51fa88fe-716a-4905-8f0a-e13a12648fca")
+	)
+	(rectangle
+		(start 472.44 266.7)
+		(end 520.7 278.13)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "58b3a906-fd45-4437-9483-84661b02994e")
+	)
+	(rectangle
+		(start 523.24 266.7)
+		(end 568.96 312.42)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a6c61c5a-8a22-47d7-aa57-cca8c2448730")
+	)
+	(rectangle
+		(start 472.44 280.67)
+		(end 520.7 292.1)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "aa77dfa7-2472-45cb-836f-074c65f1533f")
+	)
+	(text "ETHERNET / RMII"
+		(exclude_from_sim no)
+		(at 525.78 269.875 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "3876f531-c0c0-4c57-857c-eddd9d78fe31")
+	)
+	(text "SHEET INTERFACE"
+		(exclude_from_sim no)
+		(at 472.44 262.89 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5de39945-e9e8-4cd4-a12b-f0c5d4543ba0")
+	)
+	(text "SDIO / P4 HOST LINK"
+		(exclude_from_sim no)
+		(at 474.98 297.815 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "761844c2-4882-4dff-bde5-7f69f514bd0e")
+	)
+	(text "C6 RESET CONTROL"
+		(exclude_from_sim no)
+		(at 474.98 283.845 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a7006c94-05ba-4f98-80dd-19f141ce0eb7")
+	)
+	(text "POWER INPUT"
+		(exclude_from_sim no)
+		(at 474.98 269.875 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "d6f1a67f-83fe-410e-bad8-de7f12e9fc2b")
+	)
 	(junction
 		(at 101.6 33.02)
 		(diameter 0)
@@ -3568,6 +3693,10 @@
 	(no_connect
 		(at 111.76 220.98)
 		(uuid "a032df28-0961-42fc-8c7d-3bc5a8d9793a")
+	)
+	(no_connect
+		(at 111.76 213.36)
+		(uuid "e087e6a8-2c9d-4b7b-83bb-8fc74590d685")
 	)
 	(no_connect
 		(at 111.76 223.52)
@@ -5823,131 +5952,6 @@
 			(justify left bottom)
 		)
 		(uuid "fc2136b5-a42f-4902-8989-dd2a20971cb4")
-	)
-	(rectangle
-		(start 472.44 266.7)
-		(end 520.7 278.13)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "58b3a906-fd45-4437-9483-84661b02994e")
-	)
-	(rectangle
-		(start 472.44 280.67)
-		(end 520.7 292.1)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "aa77dfa7-2472-45cb-836f-074c65f1533f")
-	)
-	(rectangle
-		(start 472.44 294.64)
-		(end 520.7 325.12)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "2c2cd884-4a41-4c33-83d0-eba345de2e27")
-	)
-	(rectangle
-		(start 523.24 266.7)
-		(end 568.96 312.42)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "a6c61c5a-8a22-47d7-aa57-cca8c2448730")
-	)
-	(rectangle
-		(start 469.9 259.08)
-		(end 571.5 327.66)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "51fa88fe-716a-4905-8f0a-e13a12648fca")
-	)
-	(text "POWER INPUT"
-		(exclude_from_sim no)
-		(at 474.98 269.875 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "d6f1a67f-83fe-410e-bad8-de7f12e9fc2b")
-	)
-	(text "C6 RESET CONTROL"
-		(exclude_from_sim no)
-		(at 474.98 283.845 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "a7006c94-05ba-4f98-80dd-19f141ce0eb7")
-	)
-	(text "SDIO / P4 HOST LINK"
-		(exclude_from_sim no)
-		(at 474.98 297.815 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "761844c2-4882-4dff-bde5-7f69f514bd0e")
-	)
-	(text "ETHERNET / RMII"
-		(exclude_from_sim no)
-		(at 525.78 269.875 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "3876f531-c0c0-4c57-857c-eddd9d78fe31")
-	)
-	(text "SHEET INTERFACE"
-		(exclude_from_sim no)
-		(at 472.44 262.89 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-				(thickness 0.3048)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "5de39945-e9e8-4cd4-a12b-f0c5d4543ba0")
 	)
 	(hierarchical_label "C6_SDIO_D3"
 		(shape output)
@@ -12395,6 +12399,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 63.5 139.7 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cf07fe38-0780-414e-a21f-fe31e2dff488")
+		(property "Reference" "#FLG09"
+			(at 65.405 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 67.31 139.6999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 63.5 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "802c28cc-0c12-4054-b60a-6fc145827a96")
+		)
+		(instances
+			(project "esp32_p4_devkit"
+				(path "/cd3830c0-99af-4fb6-a972-3cf0d67ee4c7/c2dd217d-d0e1-4344-9a1f-fdbad663c8ba"
+					(reference "#FLG09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Crystal_GND24")
 		(at 254 190.5 0)
 		(unit 1)
@@ -13606,89 +13689,6 @@
 			(project "esp32_p4_devkit"
 				(path "/cd3830c0-99af-4fb6-a972-3cf0d67ee4c7/c2dd217d-d0e1-4344-9a1f-fdbad663c8ba"
 					(reference "#PWR085")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(no_connect
-		(at 111.76 213.36)
-		(uuid "e087e6a8-2c9d-4b7b-83bb-8fc74590d685")
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 63.5 139.7 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cf07fe38-0780-414e-a21f-fe31e2dff488")
-		(property "Reference" "#FLG09"
-			(at 65.405 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 67.31 139.6999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 63.5 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 63.5 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "802c28cc-0c12-4054-b60a-6fc145827a96")
-		)
-		(instances
-			(project "esp32_p4_devkit"
-				(path "/cd3830c0-99af-4fb6-a972-3cf0d67ee4c7/c2dd217d-d0e1-4344-9a1f-fdbad663c8ba"
-					(reference "#FLG09")
 					(unit 1)
 				)
 			)

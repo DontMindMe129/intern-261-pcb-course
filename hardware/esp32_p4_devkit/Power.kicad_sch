@@ -3097,6 +3097,131 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 345.44 186.69)
+		(end 405.13 201.93)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "53823665-9f57-4835-b58d-18ab224033d8")
+	)
+	(rectangle
+		(start 345.44 168.91)
+		(end 405.13 184.15)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "88441aec-c92a-4fb0-9314-ab55d66f8025")
+	)
+	(rectangle
+		(start 345.44 204.47)
+		(end 405.13 219.71)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8eea9448-c91a-43e6-8826-64cdc2ea1520")
+	)
+	(rectangle
+		(start 342.9 161.29)
+		(end 407.67 243.84)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ca469767-dfec-45d5-a581-f24fc2a714e3")
+	)
+	(rectangle
+		(start 345.44 222.25)
+		(end 405.13 241.3)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d6d1d2cf-f17b-4082-9b1b-544f224aec30")
+	)
+	(text "USB SERIAL / JTAG"
+		(exclude_from_sim no)
+		(at 347.98 207.645 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "0fe326ba-e794-46df-ab82-9896e1bb928e")
+	)
+	(text "SHEET INTERFACE"
+		(exclude_from_sim no)
+		(at 345.44 165.1 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "35ef0f87-9e88-41cc-9e67-54430caa86bb")
+	)
+	(text "POWER OUTPUT"
+		(exclude_from_sim no)
+		(at 347.98 172.085 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a5e5b238-7311-40ab-93a0-8e1b9590149c")
+	)
+	(text "SYSTEM I2C / POWER MONITOR"
+		(exclude_from_sim no)
+		(at 347.98 189.865 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "c71d21d7-1d45-48b9-b54c-109d84943a63")
+	)
+	(text "USB HIGH-SPEED"
+		(exclude_from_sim no)
+		(at 347.98 225.425 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f054a6c9-f953-458f-8425-5b152f100d3b")
+	)
 	(junction
 		(at 269.24 115.57)
 		(diameter 0)
@@ -5078,131 +5203,6 @@
 			(justify left bottom)
 		)
 		(uuid "ffa4c8bc-8932-4e91-8a87-ef9348fdfdf2")
-	)
-	(rectangle
-		(start 345.44 168.91)
-		(end 405.13 184.15)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "88441aec-c92a-4fb0-9314-ab55d66f8025")
-	)
-	(rectangle
-		(start 345.44 186.69)
-		(end 405.13 201.93)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "53823665-9f57-4835-b58d-18ab224033d8")
-	)
-	(rectangle
-		(start 345.44 204.47)
-		(end 405.13 219.71)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "8eea9448-c91a-43e6-8826-64cdc2ea1520")
-	)
-	(rectangle
-		(start 345.44 222.25)
-		(end 405.13 241.3)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d6d1d2cf-f17b-4082-9b1b-544f224aec30")
-	)
-	(rectangle
-		(start 342.9 161.29)
-		(end 407.67 243.84)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "ca469767-dfec-45d5-a581-f24fc2a714e3")
-	)
-	(text "POWER OUTPUT"
-		(exclude_from_sim no)
-		(at 347.98 172.085 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "a5e5b238-7311-40ab-93a0-8e1b9590149c")
-	)
-	(text "SYSTEM I2C / POWER MONITOR"
-		(exclude_from_sim no)
-		(at 347.98 189.865 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "c71d21d7-1d45-48b9-b54c-109d84943a63")
-	)
-	(text "USB SERIAL / JTAG"
-		(exclude_from_sim no)
-		(at 347.98 207.645 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "0fe326ba-e794-46df-ab82-9896e1bb928e")
-	)
-	(text "USB HIGH-SPEED"
-		(exclude_from_sim no)
-		(at 347.98 225.425 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "f054a6c9-f953-458f-8425-5b152f100d3b")
-	)
-	(text "SHEET INTERFACE"
-		(exclude_from_sim no)
-		(at 345.44 165.1 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-				(thickness 0.3048)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "35ef0f87-9e88-41cc-9e67-54430caa86bb")
 	)
 	(hierarchical_label "I2C_SCL"
 		(shape bidirectional)
