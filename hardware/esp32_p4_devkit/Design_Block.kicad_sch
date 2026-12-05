@@ -6,1069 +6,13 @@
 	(paper "A3")
 	(title_block
 		(title "ESP32-P4 DevKit / Design Block")
-		(date "2026-11-16")
-		(rev "2026-11")
+		(date "2026-12-06")
+		(rev "1.0")
 	)
 	(lib_symbols)
-	(polyline
-		(pts
-			(xy 175.9 59.8) (xy 177.5 60.5) (xy 175.9 61.2)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "015ee3f7-4d0c-4f8e-b347-e3ef7b033cad")
-	)
-	(polyline
-		(pts
-			(xy 308.4 172.3) (xy 310 173) (xy 308.4 173.7)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "0478b163-a1ff-4234-96d7-6d9704b6ab32")
-	)
-	(polyline
-		(pts
-			(xy 111.6 125.2) (xy 110 124.5) (xy 111.6 123.8)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "1025e2fc-e8dd-488a-89ed-eeead6927dd5")
-	)
-	(polyline
-		(pts
-			(xy 221.3 237.6) (xy 222 236) (xy 222.7 237.6)
-		)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "11f93d9f-1394-4be6-9acc-4fb20337ee56")
-	)
-	(rectangle
-		(start 311 239)
-		(end 402 251)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "1229c5c6-efa2-44a2-8869-2f25a747a71d")
-	)
-	(polyline
-		(pts
-			(xy 111.6 184.2) (xy 110 183.5) (xy 111.6 182.8)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "13f8fc90-a870-492d-a466-7079e875f1c6")
-	)
-	(polyline
-		(pts
-			(xy 175.9 233.8) (xy 177.5 234.5) (xy 175.9 235.2)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "1a80af7f-68e0-4adf-b206-f1cfb0784416")
-	)
-	(polyline
-		(pts
-			(xy 175.9 123.8) (xy 177.5 124.5) (xy 175.9 125.2)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "1a956a1c-5909-4b7f-aa0d-961c85fe0e58")
-	)
-	(polyline
-		(pts
-			(xy 244.1 173.7) (xy 242.5 173) (xy 244.1 172.3)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "213fa313-6827-4c43-a0eb-a8ba6d0682b0")
-	)
-	(polyline
-		(pts
-			(xy 175.9 91.3) (xy 177.5 92) (xy 175.9 92.7)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "245e18e6-c021-46af-b57c-cc0a3147ee80")
-	)
-	(polyline
-		(pts
-			(xy 244.1 228.7) (xy 242.5 228) (xy 244.1 227.3)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "2a6c77ee-0145-4b98-92ad-aa753cdee71b")
-	)
-	(rectangle
-		(start 310 163)
-		(end 402 183)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "2df8752d-e060-4979-a61e-cf8b3fa90d04")
-	)
-	(polyline
-		(pts
-			(xy 210.7 47.4) (xy 210 49) (xy 209.3 47.4)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "2ef699d6-6861-4109-96f2-4d2058edb652")
-	)
-	(rectangle
-		(start 18 112)
-		(end 110 137)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "2ff13f2f-9075-49dd-9ace-6f2469f3c773")
-	)
-	(polyline
-		(pts
-			(xy 235.3 237.6) (xy 236 236) (xy 236.7 237.6)
-		)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "31cfb396-4bc7-4f1c-8308-47884f0b2a38")
-	)
-	(polyline
-		(pts
-			(xy 308.4 90.3) (xy 310 91) (xy 308.4 91.7)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "36e4da6c-7968-44b8-8f62-ad5be638ce1c")
-	)
-	(polyline
-		(pts
-			(xy 209.3 45.6) (xy 210 44) (xy 210.7 45.6)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "3b3b21b3-d2e3-413d-b506-d43c3b796b45")
-	)
-	(polyline
-		(pts
-			(xy 234.4 257.3) (xy 236 258) (xy 234.4 258.7)
-		)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "40f873ca-5e64-49bd-a144-1d520e36fdd0")
-	)
-	(polyline
-		(pts
-			(xy 244.1 68.7) (xy 242.5 68) (xy 244.1 67.3)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "41140d38-c84c-4bfe-aa65-b2151a7f0373")
-	)
-	(rectangle
-		(start 18 49)
-		(end 110 72)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "41a22336-bb70-4417-9c3c-c6f362181a40")
-	)
-	(polyline
-		(pts
-			(xy 264 258) (xy 278 258) (xy 278 246) (xy 311 246)
-		)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "4785258b-3d59-4e3e-acb6-d8feb5b6d367")
-	)
-	(polyline
-		(pts
-			(xy 356.5 239) (xy 356.5 237.8) (xy 236 237.8) (xy 236 236)
-		)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "4a5c3131-4f31-40a6-b212-1806e05f51d8")
-	)
-	(rectangle
-		(start 153 249)
-		(end 180 267)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "59681c80-f32f-4e47-984a-8af5949fc7f6")
-	)
-	(polyline
-		(pts
-			(xy 308.4 101.3) (xy 310 102) (xy 308.4 102.7)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "60239e70-c174-4d0b-96db-24ff437b18dd")
-	)
-	(polyline
-		(pts
-			(xy 151.4 257.3) (xy 153 258) (xy 151.4 258.7)
-		)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "65233e81-a073-4820-a826-a7ca028bc82e")
-	)
-	(polyline
-		(pts
-			(xy 309.4 245.3) (xy 311 246) (xy 309.4 246.7)
-		)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "6672b2f8-63e3-4895-bffc-71e942b14c9e")
-	)
-	(polyline
-		(pts
-			(xy 175.9 213.8) (xy 177.5 214.5) (xy 175.9 215.2)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "7f781011-c092-4e63-9a91-ba28fcf6a442")
-	)
-	(polyline
-		(pts
-			(xy 244.1 102.7) (xy 242.5 102) (xy 244.1 101.3)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "80737a93-743e-4674-9571-abe84153fea3")
-	)
-	(polyline
-		(pts
-			(xy 244.1 57.7) (xy 242.5 57) (xy 244.1 56.3)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "8bb09492-b461-4401-9588-8d6cd553ba7f")
-	)
-	(polyline
-		(pts
-			(xy 111.6 92.7) (xy 110 92) (xy 111.6 91.3)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "9213bbd2-0ff2-4b86-9828-718f076fdcfa")
-	)
-	(rectangle
-		(start 310 83)
-		(end 402 108)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "98ed30b6-5239-48f5-9071-7ea1e143f4af")
-	)
-	(polyline
-		(pts
-			(xy 308.4 67.3) (xy 310 68) (xy 308.4 68.7)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "9d33be57-001e-47be-ae39-e91a86de1366")
-	)
-	(rectangle
-		(start 18 79)
-		(end 110 105)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "ada6ec51-4cfb-4ed6-8bf9-63aac8cedaa7")
-	)
-	(polyline
-		(pts
-			(xy 67.4 257.3) (xy 69 258) (xy 67.4 258.7)
-		)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "b02890b4-aec5-4517-bbcf-56fc42da7223")
-	)
-	(rectangle
-		(start 18 249)
-		(end 61 267)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "b54e3973-fd3f-48ac-a52f-42f71338033c")
-	)
-	(polyline
-		(pts
-			(xy 111.6 215.2) (xy 110 214.5) (xy 111.6 213.8)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "b5e67a0a-a0a4-4390-8b46-261ef76433ba")
-	)
-	(rectangle
-		(start 310 49)
-		(end 402 74)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "ba30870c-abf0-4aac-b6f9-610708b6d5af")
-	)
-	(rectangle
-		(start 310 192)
-		(end 402 213)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "be1fcc31-9ea4-4cd6-a677-5e2fd920474a")
-	)
-	(polyline
-		(pts
-			(xy 308.4 134.3) (xy 310 135) (xy 308.4 135.7)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "c1b46c4e-e9ae-4048-8e46-15dd1d0ad554")
-	)
-	(rectangle
-		(start 115 249)
-		(end 145 267)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "c1ff9ab1-d355-43b8-932d-3e4278dbab99")
-	)
-	(polyline
-		(pts
-			(xy 244.1 203.2) (xy 242.5 202.5) (xy 244.1 201.8)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "c780cee3-14d2-40ee-a040-e3bcec3e62f0")
-	)
-	(polyline
-		(pts
-			(xy 167.6 235.2) (xy 166 234.5) (xy 167.6 233.8)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "cb469bc0-d548-461a-ace1-5705260880e2")
-	)
-	(polyline
-		(pts
-			(xy 308.4 201.8) (xy 310 202.5) (xy 308.4 203.2)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "cc9c231e-3ac7-4070-a03c-c4de94568f82")
-	)
-	(rectangle
-		(start 310 117)
-		(end 402 153)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d3ddbba0-45c6-49a4-8c51-c3cf8e582e15")
-	)
-	(rectangle
-		(start 177.5 49)
-		(end 242.5 236)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d49c8677-d858-49cd-8171-ec6a0e98a44c")
-	)
-	(polyline
-		(pts
-			(xy 175.9 182.8) (xy 177.5 183.5) (xy 175.9 184.2)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d8069c9a-5dfc-49cb-93f0-62f937b3e3f1")
-	)
-	(polyline
-		(pts
-			(xy 186.4 257.3) (xy 188 258) (xy 186.4 258.7)
-		)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d80f1258-1f3f-431d-819d-fc12444a2910")
-	)
-	(rectangle
-		(start 188 249)
-		(end 228 267)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d89c0e8d-ffa6-4be7-90f8-180228d67620")
-	)
-	(rectangle
-		(start 116 228)
-		(end 166 241)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d9de942a-bd5e-4fe8-b1ba-1d093a6a1f9c")
-	)
-	(rectangle
-		(start 18 145)
-		(end 110 165)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "dc2e720d-cd3f-49dc-9bf2-217bb91bd53b")
-	)
-	(rectangle
-		(start 236 249)
-		(end 264 267)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "e076b8d6-c107-42c6-a523-f9fac1ac63d9")
-	)
-	(rectangle
-		(start 18 202)
-		(end 110 227)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "e1f7ec59-95fa-4b59-8be2-f6ddf3c8cd4c")
-	)
-	(polyline
-		(pts
-			(xy 111.6 61.2) (xy 110 60.5) (xy 111.6 59.8)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "e23c6243-db96-4c57-8f89-a871ad0a37e7")
-	)
-	(polyline
-		(pts
-			(xy 113.4 257.3) (xy 115 258) (xy 113.4 258.7)
-		)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "e4f5cd50-578d-488a-9fba-0292d04fb176")
-	)
-	(polyline
-		(pts
-			(xy 244.1 135.7) (xy 242.5 135) (xy 244.1 134.3)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "e7c83e80-446d-4f67-b419-4b03f73af016")
-	)
-	(polyline
-		(pts
-			(xy 175.9 154.3) (xy 177.5 155) (xy 175.9 155.7)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "ebd47baf-fffc-43f1-8950-a932a37aa50b")
-	)
-	(polyline
-		(pts
-			(xy 129.3 242.6) (xy 130 241) (xy 130.7 242.6)
-		)
-		(stroke
-			(width 0.16)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "ed5cae68-cb75-4a35-acfe-9ef9f4962ebe")
-	)
-	(rectangle
-		(start 183 31)
-		(end 237 44)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "f04a73ef-577b-4e8c-9793-d1dfdb03634d")
-	)
-	(rectangle
-		(start 69 249)
-		(end 107 267)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "f0b606e1-a99d-4113-8198-46d82d240ad6")
-	)
-	(polyline
-		(pts
-			(xy 111.6 155.7) (xy 110 155) (xy 111.6 154.3)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "f6548655-efc7-4752-b627-8e1b892ecdf5")
-	)
-	(rectangle
-		(start 18 173)
-		(end 110 194)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "f9ad4a58-c1e7-4389-a3eb-a560e2019d3a")
-	)
-	(rectangle
-		(start 310 221)
-		(end 402 235)
-		(stroke
-			(width 0.22)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "fb177325-66bd-4e8e-9313-9ad42cc8751c")
-	)
-	(polyline
-		(pts
-			(xy 250 249) (xy 250 241) (xy 222 241) (xy 222 236)
-		)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "fc4ce9d7-9720-4215-9a0c-5976680cd789")
-	)
-	(text "U7 TPS2121"
+	(text "DESIGN BLOCK - ESP32-P4 DEVKIT"
 		(exclude_from_sim no)
-		(at 88 255.75 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.5 1.5)
-				(bold yes)
-			)
-		)
-		(uuid "038f9e4c-4f6e-40c4-bcf8-c4ff25c6ac36")
-	)
-	(text "I2C"
-		(exclude_from_sim no)
-		(at 143.75 180.4 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.35 1.35)
-			)
-		)
-		(uuid "05a9cd82-234d-4de0-b12b-d25ab8c991df")
-	)
-	(text "3V3"
-		(exclude_from_sim no)
-		(at 250 258 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.8 1.8)
-				(bold yes)
-			)
-		)
-		(uuid "09cc9a02-f7f5-4974-947f-b30af0a88685")
-	)
-	(text "I2C + Q1 điều khiển CAM_RESET"
-		(exclude_from_sim no)
-		(at 356 66.15 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.45 1.45)
-			)
-		)
-		(uuid "0f8016f4-d563-49d7-91d6-bab6716b452b")
-	)
-	(text "3V3 / VDD_HP"
-		(exclude_from_sim no)
-		(at 210 174 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.4 1.4)
-			)
-		)
-		(uuid "12b2c875-a755-428b-be79-3a495fa37fa4")
-	)
-	(text "Các miền nguồn P4"
-		(exclude_from_sim no)
-		(at 210 163 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.65 1.65)
-				(bold yes)
-			)
-		)
-		(uuid "15c34cd3-c01b-4e02-891f-10bf042e9e5d")
-	)
-	(text "J11 VBUS chỉ dùng nhận biết USB HS, không vào TPS2121."
-		(exclude_from_sim no)
-		(at 139 279 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.3 1.3)
-			)
-		)
-		(uuid "1e8ef8a5-819d-4133-94f4-f639b37ade37")
-	)
-	(text "J6 - DISPLAY FFC 15P / 1 mm"
-		(exclude_from_sim no)
-		(at 356 91.35 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.75 1.75)
-				(bold yes)
-			)
-		)
-		(uuid "21e627b5-4fbc-4717-9f28-f695e3fa7829")
-	)
-	(text "VDDO_3 / USB PHY / MIPI PHY"
-		(exclude_from_sim no)
-		(at 210 194 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.4 1.4)
-			)
-		)
-		(uuid "25aab6e4-1a6e-48ff-a927-c74d7677dcfa")
-	)
-	(text "Chi tiết: sheet ESP32_P4"
-		(exclude_from_sim no)
-		(at 210 222 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.4 1.4)
-			)
-		)
-		(uuid "2f262a1d-337e-47fb-96d0-fe118f449be7")
-	)
-	(text "L3 4.7 uH -> 3V3"
-		(exclude_from_sim no)
-		(at 208 260.75 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.2 1.2)
-			)
-		)
-		(uuid "30e3d733-2fe0-4329-acc7-9028b493fe5a")
-	)
-	(text "J1 UART; SW3 RESET / SW4 BOOT"
-		(exclude_from_sim no)
-		(at 64 96.65 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.45 1.45)
-			)
-		)
-		(uuid "317a083c-2529-4990-b9fb-b4c7e0714803")
-	)
-	(text "NGUỒN 5 V"
-		(exclude_from_sim no)
-		(at 39.5 255.75 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.55 1.55)
-				(bold yes)
-			)
-		)
-		(uuid "31945b13-142b-4669-825a-ab6c7dde68c1")
-	)
-	(text "5V_SYS"
-		(exclude_from_sim no)
-		(at 166.5 258 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.7 1.7)
-				(bold yes)
-			)
-		)
-		(uuid "32718fb6-6f71-4e65-b461-f85c9a0330ca")
-	)
-	(text "USB HS D+ / D- + VBUS sense"
-		(exclude_from_sim no)
-		(at 276.25 199.4 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.35 1.35)
-			)
-		)
-		(uuid "3649b4d4-a64f-4103-94ad-fe2b59c94d64")
-	)
-	(text "USB Serial/JTAG / USB 2.0 HS"
-		(exclude_from_sim no)
-		(at 210 112 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.5 1.5)
-			)
-		)
-		(uuid "38e3bf1f-fb21-4515-9620-f84a0c529927")
-	)
-	(text "VDDO_FLASH / VDDO_PSRAM"
-		(exclude_from_sim no)
-		(at 210 184 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.4 1.4)
-			)
-		)
-		(uuid "391402ba-de2f-4732-b347-22c41e89b852")
-	)
-	(text "DM3AT-SF-PEJM5; Card Detect"
-		(exclude_from_sim no)
-		(at 64 157.75 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.45 1.45)
-			)
-		)
-		(uuid "3cdd30d6-7695-483b-9a6a-ea9599bc0c4d")
-	)
-	(text "VEML7700-TT"
-		(exclude_from_sim no)
-		(at 64 186.25 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.45 1.45)
-			)
-		)
-		(uuid "431e4a80-313b-48b4-ab4e-7555424760ef")
-	)
-	(text "VDD_HP"
-		(exclude_from_sim no)
-		(at 290 234.3 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.2 1.2)
-			)
-		)
-		(uuid "4488522d-85d0-4245-ad15-339f776a85bc")
-	)
-	(text "Đo dòng / áp / công suất"
-		(exclude_from_sim no)
-		(at 141 237.25 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.25 1.25)
-			)
-		)
-		(uuid "46db4b37-dea3-4a3f-bd01-e329a127429c")
-	)
-	(text "Wi-Fi / Bluetooth LE"
-		(exclude_from_sim no)
-		(at 64 92.85 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.45 1.45)
-			)
-		)
-		(uuid "484f7f65-6f0d-4557-8f90-0e0d4cb1de29")
-	)
-	(text "ES8311 -> U12 NS4150B -> J10"
-		(exclude_from_sim no)
-		(at 356 139.65 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.4 1.4)
-			)
-		)
-		(uuid "4a0a1a87-28d7-498c-b70d-a2e90e1cae68")
-	)
-	(text "U4  ESP32-P4"
-		(exclude_from_sim no)
-		(at 210 65 0)
+		(at 210 20 0)
 		(effects
 			(font
 				(face "Arial")
@@ -1076,191 +20,9 @@
 				(bold yes)
 			)
 		)
-		(uuid "4b76b83d-8777-488f-a6a2-926b5a58e18b")
+		(uuid "50915cc6-d813-402a-a7a3-1d63138dc121")
 	)
-	(text "U9 - CẢM BIẾN ÁNH SÁNG"
-		(exclude_from_sim no)
-		(at 64 181.25 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.8 1.8)
-				(bold yes)
-			)
-		)
-		(uuid "4e3a3eca-aa09-446f-a900-1ae721ef6dd7")
-	)
-	(text "U13 TPD2E2U06; VBUS sense"
-		(exclude_from_sim no)
-		(at 356 205.25 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.45 1.45)
-			)
-		)
-		(uuid "4eed0cd6-62fe-484d-88a4-bad1d158216e")
-	)
-	(text "GPIO + I2C"
-		(exclude_from_sim no)
-		(at 143.75 211.4 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.35 1.35)
-			)
-		)
-		(uuid "527b72d1-be11-4fa2-b057-9ecea0d04ab4")
-	)
-	(text "U2 IP101GRI + Y2 25 MHz"
-		(exclude_from_sim no)
-		(at 64 125.35 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.45 1.45)
-			)
-		)
-		(uuid "54af896f-f776-439b-8ada-dc4dcc259477")
-	)
-	(text "SDMMC / SDIO"
-		(exclude_from_sim no)
-		(at 210 122 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.5 1.5)
-			)
-		)
-		(uuid "57a68059-2044-47fe-ab74-cedda18133b2")
-	)
-	(text "5V_SYS / 3V3 / VDD_HP được phân phối theo các sheet chi tiết."
-		(exclude_from_sim no)
-		(at 139 274 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.35 1.35)
-			)
-		)
-		(uuid "5806822c-0357-46b0-b75a-d3fd5f9ce33b")
-	)
-	(text "SW5 USER1 / SW6 USER2"
-		(exclude_from_sim no)
-		(at 64 219.15 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.45 1.45)
-			)
-		)
-		(uuid "5a741981-d500-4d11-bc98-a851b8fcfe0f")
-	)
-	(text "SDMMC 4-bit + SD_DET"
-		(exclude_from_sim no)
-		(at 143.75 151.9 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.35 1.35)
-			)
-		)
-		(uuid "5b3cdf34-2431-40fb-affd-0ee45dfe9308")
-	)
-	(text "U6 - FLASH QSPI"
-		(exclude_from_sim no)
-		(at 64 58.25 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.8 1.8)
-				(bold yes)
-			)
-		)
-		(uuid "5c6b26e4-9748-4ce6-a77a-90c69e66f276")
-	)
-	(text "3V3"
-		(exclude_from_sim no)
-		(at 259 244.5 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.2 1.2)
-			)
-		)
-		(uuid "6571b61a-b67b-4ff4-aba8-1cddcd2552bf")
-	)
-	(text "DESIGN BLOCK - ESP32-P4 DEVKIT"
-		(exclude_from_sim no)
-		(at 210 20 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 2.7 2.7)
-				(bold yes)
-			)
-		)
-		(uuid "67ddfa1f-8651-45de-a9cd-5c5d4d7a67bd")
-	)
-	(text "MK1 CMA-4544PF-W -> ES8311"
-		(exclude_from_sim no)
-		(at 356 135.85 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.4 1.4)
-			)
-		)
-		(uuid "6b6d04f7-8989-444b-a8be-5bbfc44b7e1c")
-	)
-	(text "ETHERNET 10/100"
-		(exclude_from_sim no)
-		(at 64 120.35 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.8 1.8)
-				(bold yes)
-			)
-		)
-		(uuid "6cf1b040-5c05-4df8-acff-10fc28b9ce80")
-	)
-	(text "U8 INA226"
-		(exclude_from_sim no)
-		(at 141 232.25 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.6 1.6)
-				(bold yes)
-			)
-		)
-		(uuid "6dde17ac-ab2e-471c-ac73-e383a70a2096")
-	)
-	(text "MIPI-CSI 2 lane"
-		(exclude_from_sim no)
-		(at 356 62.35 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.45 1.45)
-			)
-		)
-		(uuid "6dff8f00-f268-48ef-ad48-a7a5cee5bb4a")
-	)
-	(text "revision 1.3"
-		(exclude_from_sim no)
-		(at 210 73 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.9 1.9)
-				(bold yes)
-			)
-		)
-		(uuid "72729e04-b4b1-4def-81ea-3dabab2819c8")
-	)
-	(text "Tổng quan theo schematic hiện tại - linh kiện, giao tiếp và luồng nguồn"
+	(text "Tổng quan theo schematic hiện tại: khối chức năng, giao tiếp và cây nguồn"
 		(exclude_from_sim no)
 		(at 210 26 0)
 		(effects
@@ -1269,349 +31,23 @@
 				(size 1.5 1.5)
 			)
 		)
-		(uuid "77c833f1-9204-461a-b961-9d6df9b1876e")
+		(uuid "3f21f173-18c4-4087-a264-310ed37b7e6e")
 	)
-	(text "U1 - ESP32-C6-MINI-1"
-		(exclude_from_sim no)
-		(at 64 87.85 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.8 1.8)
-				(bold yes)
-			)
+	(rectangle
+		(start 20 50)
+		(end 110 68)
+		(stroke
+			(width 0.25)
+			(type solid)
 		)
-		(uuid "82381f3f-1afc-4dae-ac19-3378d38e9392")
-	)
-	(text "J11 - USB-C USB 2.0 HS"
-		(exclude_from_sim no)
-		(at 356 200.25 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.8 1.8)
-				(bold yes)
-			)
+		(fill
+			(type none)
 		)
-		(uuid "867dc8d9-8301-4d01-98be-d757f825718b")
+		(uuid "d813b85d-1f2b-405d-94bc-edf658ae840e")
 	)
-	(text "I2C"
+	(text "U6 - BỘ NHỚ FLASH"
 		(exclude_from_sim no)
-		(at 171.75 231 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.15 1.15)
-			)
-		)
-		(uuid "8874a25c-b63a-48bc-9ffb-2b826d07853c")
-	)
-	(text "RMII + MDC / MDIO + RESET"
-		(exclude_from_sim no)
-		(at 143.75 121.4 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.35 1.35)
-			)
-		)
-		(uuid "8a3c8196-ab51-4b33-886e-467e8f852908")
-	)
-	(text "J10: SPK_P / SPK_N"
-		(exclude_from_sim no)
-		(at 356 143.45 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.4 1.4)
-			)
-		)
-		(uuid "8b3e67a3-af8d-4d14-811c-e395231648f9")
-	)
-	(text "Nguồn 3V3 tại đầu nối"
-		(exclude_from_sim no)
-		(at 356 100.15 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.45 1.45)
-			)
-		)
-		(uuid "8ddec025-9443-4525-9da1-245ed9e685c6")
-	)
-	(text "I2C"
-		(exclude_from_sim no)
-		(at 276.25 98.8 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.35 1.35)
-			)
-		)
-		(uuid "931663a5-9310-4ad1-b473-d481e81f2d62")
-	)
-	(text "10 mOhm"
-		(exclude_from_sim no)
-		(at 130 260.75 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.3 1.3)
-			)
-		)
-		(uuid "9635485c-d36a-474d-bd85-fd1528f76986")
-	)
-	(text "J2 - microSD"
-		(exclude_from_sim no)
-		(at 64 152.75 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.8 1.8)
-				(bold yes)
-			)
-		)
-		(uuid "97373489-0083-4da3-b4f1-3fd0e2e0edd1")
-	)
-	(text "Ethernet MAC / RMII"
-		(exclude_from_sim no)
-		(at 210 132 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.5 1.5)
-			)
-		)
-		(uuid "98fcb982-94bd-4201-8708-c4809615dfa7")
-	)
-	(text "J3 USB-C / J5 VBUS"
-		(exclude_from_sim no)
-		(at 39.5 260.75 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.25 1.25)
-			)
-		)
-		(uuid "99609a54-377d-4ef4-944c-541df8402b45")
-	)
-	(text "I2S / I2C / GPIO"
-		(exclude_from_sim no)
-		(at 210 142 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.5 1.5)
-			)
-		)
-		(uuid "9e8a3df0-a655-4464-bc62-031caaa72eac")
-	)
-	(text "QSPI"
-		(exclude_from_sim no)
-		(at 143.75 57.4 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.35 1.35)
-			)
-		)
-		(uuid "9eba30aa-5de4-4f69-9bf8-23123ddd05db")
-	)
-	(text "U3 TPD2E2U06 - bảo vệ ESD"
-		(exclude_from_sim no)
-		(at 356 175.75 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.45 1.45)
-			)
-		)
-		(uuid "a0fcd0e5-bfd3-405c-b7b8-3751c9f3f8df")
-	)
-	(text "Power MUX -> 5V_MUX"
-		(exclude_from_sim no)
-		(at 88 260.75 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.2 1.2)
-			)
-		)
-		(uuid "a4934e73-8fe6-4620-9434-f4f2d8482d9a")
-	)
-	(text "U11 AP63300"
-		(exclude_from_sim no)
-		(at 208 255.75 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.5 1.5)
-				(bold yes)
-			)
-		)
-		(uuid "a5285b88-f8f2-4954-9cfe-0fb63e21fdd5")
-	)
-	(text "MIPI-DSI 2 lane + I2C"
-		(exclude_from_sim no)
-		(at 356 96.35 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.45 1.45)
-			)
-		)
-		(uuid "b0ec3eb6-d4be-4674-8cfb-3650cfa26929")
-	)
-	(text "J7 - HEADER GPIO 2x12"
-		(exclude_from_sim no)
-		(at 64 210.35 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.8 1.8)
-				(bold yes)
-			)
-		)
-		(uuid "b163a59b-8129-4d1c-a875-d3da071445d3")
-	)
-	(text "MIPI-CSI 2 lane"
-		(exclude_from_sim no)
-		(at 276.25 53.9 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.35 1.35)
-			)
-		)
-		(uuid "b5594d46-c069-49ae-8f55-87cac03ebce8")
-	)
-	(text "J4 - CAMERA FFC 15P / 1 mm"
-		(exclude_from_sim no)
-		(at 356 57.35 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.75 1.75)
-				(bold yes)
-			)
-		)
-		(uuid "b5e824d1-00d3-4b57-8312-2614a55f66cb")
-	)
-	(text "J5 - USB-C NẠP / DEBUG"
-		(exclude_from_sim no)
-		(at 356 170.75 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.8 1.8)
-				(bold yes)
-			)
-		)
-		(uuid "b81f791f-79e1-485c-a2fa-bfe0bffdf676")
-	)
-	(text "3V3 -> VDD_HP"
-		(exclude_from_sim no)
-		(at 356.5 247.75 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.3 1.3)
-			)
-		)
-		(uuid "babcd2ef-c350-41c6-8515-1bce75e51e00")
-	)
-	(text "Kelvin"
-		(exclude_from_sim no)
-		(at 142 245.5 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.1 1.1)
-			)
-		)
-		(uuid "bcf107aa-0e0a-4101-98a2-6f1bdc4844dc")
-	)
-	(text "MIPI-DSI 2 lane"
-		(exclude_from_sim no)
-		(at 276.25 87.9 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.35 1.35)
-			)
-		)
-		(uuid "bd353b82-3655-4fa3-a33c-10684e220b5e")
-	)
-	(text "CHIP_PU / BOOT"
-		(exclude_from_sim no)
-		(at 276.25 224.9 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.35 1.35)
-			)
-		)
-		(uuid "bd4fe525-ce7c-48b2-b340-60798ba7ee68")
-	)
-	(text "USB Serial/JTAG"
-		(exclude_from_sim no)
-		(at 276.25 169.9 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.35 1.35)
-			)
-		)
-		(uuid "c2adc4f3-3c7f-4438-89bf-5092c3f6e032")
-	)
-	(text "SDIO 4-bit + C6_EN"
-		(exclude_from_sim no)
-		(at 143.75 88.9 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.35 1.35)
-			)
-		)
-		(uuid "c372e6aa-04b3-4b71-a044-1e00bfaec7eb")
-	)
-	(text "Đường trên trang này là liên kết chức năng, không tạo net điện."
-		(exclude_from_sim no)
-		(at 139 284 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.2 1.2)
-			)
-		)
-		(uuid "cb51e7c4-c470-4080-b454-1273d6359da3")
-	)
-	(text "U10 ES8311: I2S + I2C"
-		(exclude_from_sim no)
-		(at 356 132.05 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.4 1.4)
-			)
-		)
-		(uuid "ce196951-57e2-4a47-aa07-76971567312b")
-	)
-	(text "SW1 RESET / SW2 BOOT"
-		(exclude_from_sim no)
-		(at 356 228 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.8 1.8)
-				(bold yes)
-			)
-		)
-		(uuid "cec54bfd-5bba-4a05-9e21-43304f440322")
-	)
-	(text "U5 TLV62569 + L2 2.2 uH"
-		(exclude_from_sim no)
-		(at 356.5 242.75 0)
+		(at 65 57.1 0)
 		(effects
 			(font
 				(face "Arial")
@@ -1619,370 +55,2129 @@
 				(bold yes)
 			)
 		)
-		(uuid "d5d725cb-5349-4d26-9706-cc2aa8daadff")
-	)
-	(text "MIPI-CSI / MIPI-DSI"
-		(exclude_from_sim no)
-		(at 210 102 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.5 1.5)
-			)
-		)
-		(uuid "d609340b-4cce-4c31-b74f-f2c4c5503b9b")
+		(uuid "f7cfce17-6ed0-4d91-b523-b22abbf4f13b")
 	)
 	(text "W25Q128JVSIQ - 128 Mbit / 16 MB"
 		(exclude_from_sim no)
-		(at 64 63.25 0)
+		(at 65 61.3 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.45 1.45)
+				(size 1.3 1.3)
 			)
 		)
-		(uuid "d62de468-1592-462c-9b05-02be97cee5b5")
+		(uuid "197df5d2-f48a-4db1-9f44-1839c0b1fd75")
 	)
-	(text "J9 HR913550A - RJ45 MagJack"
+	(polyline
+		(pts
+			(xy 110 59) (xy 165 59)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a5548c75-4ccc-4051-9e78-f5c0756604d0")
+	)
+	(polyline
+		(pts
+			(xy 163.4 58.3) (xy 165 59) (xy 163.4 59.7)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3577707f-d1d6-470e-806f-a5d85fd870cb")
+	)
+	(polyline
+		(pts
+			(xy 111.6 58.3) (xy 110 59) (xy 111.6 59.7)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0ec721db-9f31-4535-9c0a-a717e77f0079")
+	)
+	(text "QSPI"
 		(exclude_from_sim no)
-		(at 64 129.15 0)
+		(at 137.5 57.4 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.45 1.45)
+				(size 1.3 1.3)
 			)
 		)
-		(uuid "db153e5d-811e-4d32-8f7c-ef835ee8ecaf")
+		(uuid "bff59ec0-c3b0-4e49-91b1-417e8e6ce46c")
+	)
+	(rectangle
+		(start 20 73.4)
+		(end 110 91.4)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "75c83208-803c-4efc-baab-6a5ab740418f")
+	)
+	(text "U1 - ESP32-C6-MINI-1"
+		(exclude_from_sim no)
+		(at 65 78.8 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+			)
+		)
+		(uuid "b483e2a5-4646-4ea6-b3d2-6f86fbc0daac")
+	)
+	(text "Wi-Fi / Bluetooth LE"
+		(exclude_from_sim no)
+		(at 65 83 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "d4cf2250-c3e1-4df9-8761-9b80938802e1")
+	)
+	(text "J1 UART; SW3 RESET / SW4 BOOT"
+		(exclude_from_sim no)
+		(at 65 86.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "82b4c644-9e30-4f9d-8aa5-de69d2826a02")
+	)
+	(polyline
+		(pts
+			(xy 110 82.4) (xy 165 82.4)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bd65e01c-cfd9-4eb3-af12-d5c013777842")
+	)
+	(polyline
+		(pts
+			(xy 163.4 81.7) (xy 165 82.4) (xy 163.4 83.1)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "aeb51339-8a6b-4dbd-95bc-cba03f7ee308")
+	)
+	(polyline
+		(pts
+			(xy 111.6 81.7) (xy 110 82.4) (xy 111.6 83.1)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1dd8e82b-8a10-4c50-9ead-f45523b7312f")
+	)
+	(text "SDIO 4-bit + C6_EN"
+		(exclude_from_sim no)
+		(at 137.5 80.8 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "2e7041aa-3ec1-481a-a541-8befce646a24")
+	)
+	(rectangle
+		(start 20 96.8)
+		(end 110 114.8)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "710bf154-1e2c-4900-8d63-831f77273fed")
+	)
+	(text "ETHERNET 10/100"
+		(exclude_from_sim no)
+		(at 65 102.2 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+			)
+		)
+		(uuid "702bb088-9597-45a5-8599-71f8056e3178")
+	)
+	(text "U2 IP101GRI + Y2 25 MHz"
+		(exclude_from_sim no)
+		(at 65 106.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "d410af3e-6946-41a2-9d09-e58513ae8405")
+	)
+	(text "J9 HR913550A - RJ45 có biến áp"
+		(exclude_from_sim no)
+		(at 65 109.8 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "c15a37af-6cec-45d4-9423-a85952c3a6b4")
+	)
+	(polyline
+		(pts
+			(xy 110 105.8) (xy 165 105.8)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6e298e6f-02b1-43b1-8ed4-5491cf431078")
+	)
+	(polyline
+		(pts
+			(xy 163.4 105.1) (xy 165 105.8) (xy 163.4 106.5)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f665d1cc-5267-4c69-950b-329d9393c64d")
+	)
+	(polyline
+		(pts
+			(xy 111.6 105.1) (xy 110 105.8) (xy 111.6 106.5)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "072fc830-2f4e-4abb-8545-98df43ea4418")
+	)
+	(text "RMII + MDC / MDIO + RESET"
+		(exclude_from_sim no)
+		(at 137.5 104.2 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "56cc6e04-6dc1-4fa8-bcaf-4e79d6f9101c")
+	)
+	(rectangle
+		(start 20 120.2)
+		(end 110 138.2)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ad8e1e4b-5f41-4dd8-af4b-59c608647b93")
+	)
+	(text "J2 - THẺ microSD"
+		(exclude_from_sim no)
+		(at 65 127.3 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+			)
+		)
+		(uuid "2e456957-db25-40be-96eb-fb06483d88e5")
+	)
+	(text "DM3AT-SF-PEJM5; có chân Card Detect"
+		(exclude_from_sim no)
+		(at 65 131.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "1d4952a4-299f-4f0a-88b8-b8da9e9255e9")
+	)
+	(polyline
+		(pts
+			(xy 110 129.2) (xy 165 129.2)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "4151ba8a-fd26-43c8-828e-1b0d1cc674c4")
+	)
+	(polyline
+		(pts
+			(xy 163.4 128.5) (xy 165 129.2) (xy 163.4 129.9)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1a5eb193-30a5-49c4-9454-4ee846bbdd00")
+	)
+	(polyline
+		(pts
+			(xy 111.6 128.5) (xy 110 129.2) (xy 111.6 129.9)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "216d63e6-0981-4b70-a3c7-1fa518c0b89b")
+	)
+	(text "SDMMC 4-bit + SD_DET"
+		(exclude_from_sim no)
+		(at 137.5 127.6 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "4337f18a-0ca6-4329-b331-4d9a203a6d07")
+	)
+	(rectangle
+		(start 20 143.6)
+		(end 110 161.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ce81e22b-4a76-42cd-a776-5877f0a30973")
+	)
+	(text "U9 - CẢM BIẾN ÁNH SÁNG"
+		(exclude_from_sim no)
+		(at 65 150.7 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+			)
+		)
+		(uuid "cced23d5-121b-49e3-ba3c-634b6d4ad0f0")
+	)
+	(text "VEML7700-TT"
+		(exclude_from_sim no)
+		(at 65 154.9 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "05595580-b85c-4912-a064-e0f44fa44414")
+	)
+	(polyline
+		(pts
+			(xy 110 152.6) (xy 165 152.6)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b027d750-3c21-427b-a5e5-f276205fc275")
+	)
+	(polyline
+		(pts
+			(xy 163.4 151.9) (xy 165 152.6) (xy 163.4 153.3)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5cecdaec-3662-44bf-b72f-61dbc2af483b")
+	)
+	(polyline
+		(pts
+			(xy 111.6 151.9) (xy 110 152.6) (xy 111.6 153.3)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e25a5ccc-8edc-413f-8383-2c6fffff46ff")
+	)
+	(text "I2C"
+		(exclude_from_sim no)
+		(at 137.5 151 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "05374e7e-bcb4-472b-9ef7-0c90848de60c")
+	)
+	(rectangle
+		(start 20 167)
+		(end 110 185)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ef8e556f-433c-480d-91fb-48d5c7c23a64")
+	)
+	(text "J7 - HEADER GPIO 2x12"
+		(exclude_from_sim no)
+		(at 65 172.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+			)
+		)
+		(uuid "e429ed1e-6dd8-4388-bb66-218db44db78b")
+	)
+	(text "13 GPIO + I2C; 3V3 / 5V / GND"
+		(exclude_from_sim no)
+		(at 65 176.6 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "fae5907d-835d-438a-b618-64b43e1e74de")
+	)
+	(text "SW5 USER1 / SW6 USER2"
+		(exclude_from_sim no)
+		(at 65 180 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "5c132d63-7486-47d3-9c2a-19d8f56e4d09")
+	)
+	(polyline
+		(pts
+			(xy 110 176) (xy 165 176)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ec33707b-6ce3-4d94-96b7-3f42ed9e763c")
+	)
+	(polyline
+		(pts
+			(xy 163.4 175.3) (xy 165 176) (xy 163.4 176.7)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6b5988a7-a71e-4299-83af-c27cec011a45")
+	)
+	(polyline
+		(pts
+			(xy 111.6 175.3) (xy 110 176) (xy 111.6 176.7)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8a7837f2-5a0f-4d92-94b0-ed3e04a10da5")
+	)
+	(text "GPIO + I2C"
+		(exclude_from_sim no)
+		(at 137.5 174.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "3cee92d9-8de3-4301-9695-59db5c5f2023")
+	)
+	(rectangle
+		(start 310 50)
+		(end 400 68)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "545875be-9973-442c-b83c-0b13f3ca256f")
+	)
+	(text "J4 - CAMERA"
+		(exclude_from_sim no)
+		(at 355 55.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+			)
+		)
+		(uuid "6a12a73c-f5bf-4552-93dd-c77376ad81dc")
+	)
+	(text "FFC 15P / 1 mm; MIPI-CSI 2 lane"
+		(exclude_from_sim no)
+		(at 355 59.6 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "b306c2e1-fe91-4d8d-ab29-a571f05fdc91")
+	)
+	(text "I2C + Q1 điều khiển CAM_RESET"
+		(exclude_from_sim no)
+		(at 355 63 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "8072628e-3e5b-4617-a742-95131e4238aa")
+	)
+	(polyline
+		(pts
+			(xy 255 55.5) (xy 310 55.5)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "29cc8bc7-5b35-4c56-92df-cb2a4ee26983")
+	)
+	(polyline
+		(pts
+			(xy 256.6 54.8) (xy 255 55.5) (xy 256.6 56.2)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1de3e2a5-0937-4faf-a866-12bce3183103")
+	)
+	(text "MIPI-CSI 2 lane"
+		(exclude_from_sim no)
+		(at 282.5 53.9 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "95de99ca-6e5b-4bce-bfd6-6dcb40d8f701")
+	)
+	(polyline
+		(pts
+			(xy 255 63) (xy 310 63)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a53d955e-2aad-41cc-9a89-bc701738f649")
+	)
+	(polyline
+		(pts
+			(xy 308.4 62.3) (xy 310 63) (xy 308.4 63.7)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "4295a26a-d44c-444b-a7db-df6a19fdc3bc")
+	)
+	(polyline
+		(pts
+			(xy 256.6 62.3) (xy 255 63) (xy 256.6 63.7)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bce0db03-3391-47cf-9c1e-4ec0bd3d9227")
 	)
 	(text "I2C + CAM_RESET"
 		(exclude_from_sim no)
-		(at 276.25 64.8 0)
+		(at 282.5 61.4 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.35 1.35)
+				(size 1.3 1.3)
 			)
 		)
-		(uuid "df04969d-d2df-4d14-831e-3868f7e95997")
+		(uuid "eeed1178-56e8-4d79-aeb0-70b6b795d8bb")
+	)
+	(rectangle
+		(start 310 73.4)
+		(end 400 91.4)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "182261e9-11cf-4d70-b9f6-19550542ef3c")
+	)
+	(text "J6 - MÀN HÌNH"
+		(exclude_from_sim no)
+		(at 355 78.8 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+			)
+		)
+		(uuid "a60d3777-3fc3-47d9-a90f-ebecceba2c3c")
+	)
+	(text "FFC 15P / 1 mm; MIPI-DSI 2 lane"
+		(exclude_from_sim no)
+		(at 355 83 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "deb54700-8a24-4331-b4b8-a083fab35acb")
+	)
+	(text "I2C; nguồn 3V3 tại đầu nối"
+		(exclude_from_sim no)
+		(at 355 86.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "86eefcbc-a0ee-4151-8382-b62e5d0d0284")
+	)
+	(polyline
+		(pts
+			(xy 255 78.9) (xy 310 78.9)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b61cee9a-18d0-4682-ab49-a147ffede4fc")
+	)
+	(polyline
+		(pts
+			(xy 308.4 78.2) (xy 310 78.9) (xy 308.4 79.6)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "266a8b54-cc13-40b0-8a67-9f270e282fe9")
+	)
+	(text "MIPI-DSI 2 lane"
+		(exclude_from_sim no)
+		(at 282.5 77.3 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "2d808d00-3f7e-4556-98ee-eda8ee7dc966")
+	)
+	(polyline
+		(pts
+			(xy 255 86.4) (xy 310 86.4)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "cd216414-beab-495b-9c56-79d57ca311ab")
+	)
+	(polyline
+		(pts
+			(xy 308.4 85.7) (xy 310 86.4) (xy 308.4 87.1)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9c33d626-a203-49c3-af80-a24cf5069880")
+	)
+	(polyline
+		(pts
+			(xy 256.6 85.7) (xy 255 86.4) (xy 256.6 87.1)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "025a5443-052c-4f67-a752-f40b56f10e22")
+	)
+	(text "I2C"
+		(exclude_from_sim no)
+		(at 282.5 84.8 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "f7065907-5532-47b0-b172-be6d5ebc3941")
+	)
+	(rectangle
+		(start 310 96.8)
+		(end 400 114.8)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e51e2f3b-7ea2-49c9-8221-b46f2a4d4a1a")
+	)
+	(text "ÂM THANH: CODEC / MIC / LOA"
+		(exclude_from_sim no)
+		(at 355 102.2 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+			)
+		)
+		(uuid "ecc5e0d6-43e9-4cf8-8acb-00d9d7d31709")
+	)
+	(text "U10 ES8311 (I2S + I2C); MK1 mic -> ES8311"
+		(exclude_from_sim no)
+		(at 355 106.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "3de63628-953d-4d7b-b6d2-b32f51458789")
+	)
+	(text "ES8311 -> U12 NS4150B -> J10 loa"
+		(exclude_from_sim no)
+		(at 355 109.8 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "7c4899d1-9b62-4dd8-a91f-5d5dcd8125b6")
+	)
+	(polyline
+		(pts
+			(xy 255 105.8) (xy 310 105.8)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ff02d7ee-60a2-41ff-864b-5ddcef83896a")
+	)
+	(polyline
+		(pts
+			(xy 308.4 105.1) (xy 310 105.8) (xy 308.4 106.5)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ce25c914-0526-4344-adcd-b9496f3ac457")
+	)
+	(polyline
+		(pts
+			(xy 256.6 105.1) (xy 255 105.8) (xy 256.6 106.5)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ae559eec-8ef2-45cb-a59e-43183d3ba786")
+	)
+	(text "I2S + MCLK / I2C / PA_EN"
+		(exclude_from_sim no)
+		(at 282.5 104.2 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "1c5d3ef5-f39b-42a7-8395-5310d22749b2")
+	)
+	(rectangle
+		(start 310 120.2)
+		(end 400 138.2)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7b25ef2b-0daa-4e50-a136-d5acc02f9d35")
+	)
+	(text "J5 - USB-C NẠP / DEBUG"
+		(exclude_from_sim no)
+		(at 355 127.3 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+			)
+		)
+		(uuid "7de22ac3-cc3b-4830-ac6a-b2c7c71457a9")
+	)
+	(text "USB Serial/JTAG; U3 TPD2E2U06 chống ESD"
+		(exclude_from_sim no)
+		(at 355 131.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "0632adf3-8ee9-44f1-875f-044f0c04af1d")
+	)
+	(polyline
+		(pts
+			(xy 255 129.2) (xy 310 129.2)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d2502acb-02ab-4d0e-84be-a6c1ea258caf")
+	)
+	(polyline
+		(pts
+			(xy 308.4 128.5) (xy 310 129.2) (xy 308.4 129.9)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f4b5d1d8-e6f3-4eb9-ae9f-2f19c84b3b7f")
+	)
+	(polyline
+		(pts
+			(xy 256.6 128.5) (xy 255 129.2) (xy 256.6 129.9)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "fae166c1-0f8b-4dbe-a5ac-957ad00278b4")
+	)
+	(text "USB Serial/JTAG"
+		(exclude_from_sim no)
+		(at 282.5 127.6 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "63d6462f-277b-4f3e-9f15-ec2c2e072de9")
+	)
+	(rectangle
+		(start 310 143.6)
+		(end 400 161.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1de722fa-347b-471c-a3e5-10c460f9cf28")
+	)
+	(text "J11 - USB-C USB 2.0 HS"
+		(exclude_from_sim no)
+		(at 355 150.7 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+			)
+		)
+		(uuid "52797067-29a1-4fac-ae5f-816b6546b427")
+	)
+	(text "U13 TPD2E2U06 chống ESD; nhận biết VBUS"
+		(exclude_from_sim no)
+		(at 355 154.9 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "73bfae0e-5a01-4905-a6e1-fc6612f23609")
+	)
+	(polyline
+		(pts
+			(xy 255 152.6) (xy 310 152.6)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "aeb60a2e-e174-4196-b770-66f34a50449e")
+	)
+	(polyline
+		(pts
+			(xy 308.4 151.9) (xy 310 152.6) (xy 308.4 153.3)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0fb405d7-2bd8-4101-b47a-57e206b31934")
+	)
+	(polyline
+		(pts
+			(xy 256.6 151.9) (xy 255 152.6) (xy 256.6 153.3)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "492a7986-b1eb-42d7-9e3f-20e87ac49180")
+	)
+	(text "USB HS D+ / D- + VBUS sense"
+		(exclude_from_sim no)
+		(at 282.5 151 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "18d45c59-5b55-4e54-b539-3ca14b704e62")
+	)
+	(rectangle
+		(start 310 167)
+		(end 400 185)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "48680c14-12c1-408b-936f-b31885ae2c8d")
+	)
+	(text "SW1 RESET / SW2 BOOT"
+		(exclude_from_sim no)
+		(at 355 174.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+			)
+		)
+		(uuid "4729a173-3175-46dc-acb0-71d3d81e3d6f")
+	)
+	(text "khởi động lại / vào chế độ nạp"
+		(exclude_from_sim no)
+		(at 355 178.3 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "eddc14f5-5e12-4562-b4b7-b38f6dad46c8")
+	)
+	(polyline
+		(pts
+			(xy 255 176) (xy 310 176)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "644af13b-ad3d-4c3f-b9c5-3bbb85103107")
+	)
+	(polyline
+		(pts
+			(xy 256.6 175.3) (xy 255 176) (xy 256.6 176.7)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "dae6a992-a82e-4018-b4da-6429a2f92c23")
+	)
+	(text "CHIP_PU / BOOT"
+		(exclude_from_sim no)
+		(at 282.5 174.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "4eed5cf2-c4f7-4a13-b086-416ef7e542ef")
+	)
+	(rectangle
+		(start 190 33)
+		(end 230 43)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "17966222-7790-47ce-bb4f-3369b7a02b64")
+	)
+	(text "Y1 - THẠCH ANH"
+		(exclude_from_sim no)
+		(at 210 36.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+			)
+		)
+		(uuid "c476d2cf-1bc2-4832-86e7-616657d9aecb")
 	)
 	(text "40 MHz"
 		(exclude_from_sim no)
-		(at 210 40.25 0)
+		(at 210 40.3 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "b14c768d-95bc-47a8-a22d-3663db3771b3")
+	)
+	(polyline
+		(pts
+			(xy 210 43) (xy 210 50)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "4e014b78-5048-49eb-87eb-2e46e220de93")
+	)
+	(polyline
+		(pts
+			(xy 209.3 48.4) (xy 210 50) (xy 210.7 48.4)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e14d1705-53b2-4c46-9d66-1e69ff484297")
+	)
+	(polyline
+		(pts
+			(xy 209.3 44.6) (xy 210 43) (xy 210.7 44.6)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9cbd9013-b7fa-4613-a9cb-e9b39440c6d1")
+	)
+	(rectangle
+		(start 165 50)
+		(end 255 185)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8a662a55-01d3-4ea4-8904-59244c2063e4")
+	)
+	(text "U4  ESP32-P4"
+		(exclude_from_sim no)
+		(at 210 59 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(bold yes)
+			)
+		)
+		(uuid "7e6fe54b-8df8-4d8a-967f-3d7ef8069561")
+	)
+	(text "revision 1.3"
+		(exclude_from_sim no)
+		(at 210 65 0)
 		(effects
 			(font
 				(face "Arial")
 				(size 1.5 1.5)
+				(bold yes)
 			)
 		)
-		(uuid "e18613d4-5d30-4ef5-b856-35b18b7f1d24")
+		(uuid "d467dfcc-cadf-42fa-bb0c-4f16ea1b759c")
 	)
-	(text "13 GPIO + I2C; 3V3 / 5V / GND"
+	(text "CPU / SRAM / PSRAM trong chip"
 		(exclude_from_sim no)
-		(at 64 215.35 0)
+		(at 210 71 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.45 1.45)
+				(size 1.3 1.3)
 			)
 		)
-		(uuid "e28597ab-da6a-49a6-9d27-a186d550902f")
+		(uuid "f47c2cf4-9ce2-4a55-b748-4737c5d38de9")
 	)
-	(text "AUDIO - CODEC / MICRO / LOA"
+	(polyline
+		(pts
+			(xy 173 76) (xy 247 76)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "76706e78-ef99-4979-a955-13cc26a38dcb")
+	)
+	(text "Ngoại vi"
 		(exclude_from_sim no)
-		(at 356 127.05 0)
+		(at 210 82 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(bold yes)
+			)
+		)
+		(uuid "2a6a2ba5-d6ff-44c3-9bf2-82b4bba7e2e6")
+	)
+	(text "MIPI-CSI / MIPI-DSI"
+		(exclude_from_sim no)
+		(at 210 89 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "bc4f8df6-9986-4eef-b2cb-215af0c13359")
+	)
+	(text "USB Serial/JTAG / USB 2.0 HS"
+		(exclude_from_sim no)
+		(at 210 96 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "457f5163-3e2b-4075-b86c-eada98b10a35")
+	)
+	(text "SDMMC / SDIO"
+		(exclude_from_sim no)
+		(at 210 103 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "c749da03-2b16-4528-a274-633fe5ab509d")
+	)
+	(text "Ethernet MAC / RMII"
+		(exclude_from_sim no)
+		(at 210 110 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "aae4e2d7-b076-4d91-8873-97442b370a90")
+	)
+	(text "I2S / I2C / GPIO"
+		(exclude_from_sim no)
+		(at 210 117 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "f147bc60-6933-48a3-a81d-fe4527c1656c")
+	)
+	(polyline
+		(pts
+			(xy 173 124) (xy 247 124)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "88334999-978d-4b3c-9f7f-912f25ecd959")
+	)
+	(text "Các miền nguồn P4"
+		(exclude_from_sim no)
+		(at 210 130 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(bold yes)
+			)
+		)
+		(uuid "6b113c52-4f24-4f36-9420-c21cfbc71e98")
+	)
+	(text "3V3: I/O   |   VDD_HP: lõi CPU"
+		(exclude_from_sim no)
+		(at 210 137 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "5999b4a1-8c63-4a40-9500-04c91180061c")
+	)
+	(text "VDDO_FLASH / VDDO_PSRAM (LDO trong chip)"
+		(exclude_from_sim no)
+		(at 210 144 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "07a5ab07-7430-442f-ad50-e8bd6aa5d456")
+	)
+	(text "VDDO_3: USB PHY / MIPI PHY"
+		(exclude_from_sim no)
+		(at 210 151 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "afb43c32-58fd-4c3a-af01-49824c216d17")
+	)
+	(text "Chi tiết: sheet ESP32_P4"
+		(exclude_from_sim no)
+		(at 210 179 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.2 1.2)
+			)
+		)
+		(uuid "1fb9318d-f1f0-49a8-a4be-18e3c5bf5716")
+	)
+	(rectangle
+		(start 15 192)
+		(end 405 250)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ef26c8f1-c1cd-4b45-87af-bb74610718c7")
+	)
+	(text "CÂY NGUỒN"
+		(exclude_from_sim no)
+		(at 18 197 0)
 		(effects
 			(font
 				(face "Arial")
 				(size 1.8 1.8)
 				(bold yes)
 			)
+			(justify left)
 		)
-		(uuid "e343b016-a689-4d9b-80a8-5967c5ddfd09")
+		(uuid "85f0b8a0-4751-4e21-93bc-4f64d153efc9")
 	)
-	(text "CPU / SRAM / PSRAM trong chip"
+	(rectangle
+		(start 22 203)
+		(end 58 221)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "96186c90-4347-4313-94f6-33a397895005")
+	)
+	(text "NGUỒN 5 V"
 		(exclude_from_sim no)
-		(at 210 84 0)
+		(at 40 210.1 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.5 1.5)
-			)
-		)
-		(uuid "f2c1d0c0-79d3-47bf-a227-6eac3356b3f6")
-	)
-	(text "I2S + MCLK / I2C / PA_EN"
-		(exclude_from_sim no)
-		(at 276.25 131.9 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.35 1.35)
-			)
-		)
-		(uuid "f616568b-ffc7-48ba-9fed-2c6eb727e539")
-	)
-	(text "Y1 - THẠCH ANH"
-		(exclude_from_sim no)
-		(at 210 35.25 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.65 1.65)
+				(size 1.6 1.6)
 				(bold yes)
 			)
 		)
-		(uuid "f7bf91b8-3768-41df-af61-f4bdfd6e99ae")
+		(uuid "cea5660e-bd02-4690-afc8-2b90f0057a66")
+	)
+	(text "J3 adapter / J5 USB"
+		(exclude_from_sim no)
+		(at 40 214.3 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "13905055-e19b-4435-aba2-6f929f7a60da")
+	)
+	(rectangle
+		(start 70.5 203)
+		(end 106.5 221)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e5950f5f-e9df-47a5-8145-2b316aa4bfbf")
+	)
+	(text "U7 TPS2121"
+		(exclude_from_sim no)
+		(at 88.5 210.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+			)
+		)
+		(uuid "698876f8-b685-461b-ade4-3bc58baca857")
+	)
+	(text "bộ chọn nguồn -> 5V_MUX"
+		(exclude_from_sim no)
+		(at 88.5 214.3 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "b470638e-cada-4ac3-adcd-2f21a712e3df")
+	)
+	(rectangle
+		(start 119 203)
+		(end 155 221)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b5187f1a-c218-4d7c-a5a9-e11ea8cd15d1")
 	)
 	(text "R24 SHUNT"
 		(exclude_from_sim no)
-		(at 130 255.75 0)
+		(at 137 210.1 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.5 1.5)
+				(size 1.6 1.6)
 				(bold yes)
 			)
 		)
-		(uuid "fa86c913-e872-4d26-bb6b-5d0ef8b29419")
+		(uuid "4ec63e58-46f3-4bee-9cd0-fb2f4030ce37")
 	)
-	(polyline
-		(pts
-			(xy 110 214.5) (xy 177.5 214.5)
+	(text "10 mOhm"
+		(exclude_from_sim no)
+		(at 137 214.3 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
 		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(uuid "013f68d5-bb8a-4674-a69c-23bf3a0b5c0d")
+		(uuid "1ef179cd-baab-4a77-924f-71bb938544dc")
 	)
-	(polyline
-		(pts
-			(xy 242.5 68) (xy 310 68)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(uuid "0168577b-8810-475d-bf8d-a7f57708cd3b")
-	)
-	(polyline
-		(pts
-			(xy 145 258) (xy 153 258)
-		)
+	(rectangle
+		(start 167.5 203)
+		(end 203.5 221)
 		(stroke
 			(width 0.3)
 			(type solid)
 		)
-		(uuid "1b35fc72-9c66-4ca9-ab50-bca11c3f3fcf")
-	)
-	(polyline
-		(pts
-			(xy 110 60.5) (xy 177.5 60.5)
+		(fill
+			(type none)
 		)
+		(uuid "0caaa69b-0ce6-4a03-9fb3-b955c1980601")
+	)
+	(text "5V_SYS"
+		(exclude_from_sim no)
+		(at 185.5 211.8 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+			)
+		)
+		(uuid "4d9f2e5f-b624-4c11-bcbf-26e4edaae80b")
+	)
+	(rectangle
+		(start 216 203)
+		(end 252 221)
 		(stroke
-			(width 0.2)
+			(width 0.25)
 			(type solid)
 		)
-		(uuid "43f15eaa-be06-4b09-a092-d060d5d78c52")
+		(fill
+			(type none)
+		)
+		(uuid "1113c59c-3d7a-4016-b850-40341e24d760")
 	)
-	(polyline
-		(pts
-			(xy 310 57) (xy 242.5 57)
+	(text "U11 AP63300"
+		(exclude_from_sim no)
+		(at 234 210.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+			)
 		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(uuid "47747615-b599-4f33-82bb-85e5d4926e21")
+		(uuid "335f8a87-bd0d-4255-b270-3ed5cafa37f4")
 	)
-	(polyline
-		(pts
-			(xy 242.5 202.5) (xy 310 202.5)
+	(text "buck, L3 4.7 uH"
+		(exclude_from_sim no)
+		(at 234 214.3 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
 		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(uuid "5543ae12-ba95-4a35-a94e-bc0bf8edb958")
+		(uuid "ab5b2dd7-db24-4e57-8026-939983334169")
 	)
-	(polyline
-		(pts
-			(xy 242.5 91) (xy 310 91)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(uuid "571743a5-725d-4c19-ae1a-8a9d5941ba8b")
-	)
-	(polyline
-		(pts
-			(xy 110 92) (xy 177.5 92)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(uuid "5eb7a44b-19e0-44f7-987a-5577251eb536")
-	)
-	(polyline
-		(pts
-			(xy 107 258) (xy 115 258)
-		)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(uuid "5fbf0edb-0ed3-4851-9c4e-a9d224c448dc")
-	)
-	(polyline
-		(pts
-			(xy 130 249) (xy 130 241)
-		)
-		(stroke
-			(width 0.16)
-			(type solid)
-		)
-		(uuid "635ea4d5-b77b-436f-aab1-f120d9ec65b4")
-	)
-	(polyline
-		(pts
-			(xy 228 258) (xy 236 258)
-		)
+	(rectangle
+		(start 264.5 203)
+		(end 300.5 221)
 		(stroke
 			(width 0.3)
 			(type solid)
 		)
-		(uuid "78ebefca-1fd0-4050-9115-e2eb6e9de5a1")
-	)
-	(polyline
-		(pts
-			(xy 110 155) (xy 177.5 155)
+		(fill
+			(type none)
 		)
+		(uuid "fa7d3f5f-950b-4ef7-95c3-5b21e07e8a5d")
+	)
+	(text "3V3"
+		(exclude_from_sim no)
+		(at 282.5 211.8 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+			)
+		)
+		(uuid "bdde24fb-2d0e-49da-b679-baa4b636678f")
+	)
+	(rectangle
+		(start 313 203)
+		(end 349 221)
 		(stroke
-			(width 0.2)
+			(width 0.25)
 			(type solid)
 		)
-		(uuid "8ba8c6f0-9ef4-46c4-97b2-326f1bd29194")
+		(fill
+			(type none)
+		)
+		(uuid "ddb20bdc-0539-474d-852f-8bd4e3696a3e")
 	)
-	(polyline
-		(pts
-			(xy 182 153) (xy 238 153)
+	(text "U5 TLV62569"
+		(exclude_from_sim no)
+		(at 331 210.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+			)
 		)
-		(stroke
-			(width 0.14)
-			(type solid)
-		)
-		(uuid "9bfe03c0-52d7-40d0-b578-ae1431338379")
+		(uuid "9f267778-9835-4832-9aa6-509dbf502123")
 	)
-	(polyline
-		(pts
-			(xy 242.5 135) (xy 310 135)
+	(text "buck, L2 2.2 uH"
+		(exclude_from_sim no)
+		(at 331 214.3 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
 		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(uuid "b4be047d-06cc-441a-a39c-1c5c4624eb06")
+		(uuid "f093a2dc-42bf-4420-9c63-3af873ab2df0")
 	)
-	(polyline
-		(pts
-			(xy 180 258) (xy 188 258)
-		)
+	(rectangle
+		(start 361.5 203)
+		(end 397.5 221)
 		(stroke
 			(width 0.3)
 			(type solid)
 		)
-		(uuid "b5dfdf8c-93ac-40d6-81f4-c82102e7a07f")
+		(fill
+			(type none)
+		)
+		(uuid "ffe37502-adc9-45b9-a7d7-a9c39837f922")
+	)
+	(text "VDD_HP"
+		(exclude_from_sim no)
+		(at 379.5 210.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+			)
+		)
+		(uuid "f23b612b-c430-4bd6-8394-3874f47772d5")
+	)
+	(text "~1.1 V"
+		(exclude_from_sim no)
+		(at 379.5 214.3 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "fa63e6b0-de77-4eb4-b004-223185df0f42")
 	)
 	(polyline
 		(pts
-			(xy 310 228) (xy 242.5 228)
+			(xy 58 212) (xy 70.5 212)
 		)
 		(stroke
 			(width 0.2)
 			(type solid)
 		)
-		(uuid "c08f4d8f-0cb0-4b3d-bc29-e9f259096b38")
+		(fill
+			(type none)
+		)
+		(uuid "49b461ce-22d4-47e9-9ca3-f4f0d519a0a6")
 	)
 	(polyline
 		(pts
-			(xy 61 258) (xy 69 258)
-		)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(uuid "c0e16b43-1d02-429f-b5dc-4222342bba38")
-	)
-	(polyline
-		(pts
-			(xy 242.5 102) (xy 310 102)
+			(xy 68.9 211.3) (xy 70.5 212) (xy 68.9 212.7)
 		)
 		(stroke
 			(width 0.2)
 			(type solid)
 		)
-		(uuid "da1c8357-cefd-4aad-8dc8-d9b87601f2ff")
+		(fill
+			(type none)
+		)
+		(uuid "239832cf-98fc-4483-9b9e-fd83393ac9e9")
 	)
 	(polyline
 		(pts
-			(xy 166 234.5) (xy 177.5 234.5)
+			(xy 106.5 212) (xy 119 212)
 		)
 		(stroke
 			(width 0.2)
 			(type solid)
 		)
-		(uuid "db657f23-cc97-4496-b4f9-1c211b3a04ce")
+		(fill
+			(type none)
+		)
+		(uuid "786adc34-b834-42df-93ba-1cb9553ff45e")
 	)
 	(polyline
 		(pts
-			(xy 182 91) (xy 238 91)
-		)
-		(stroke
-			(width 0.14)
-			(type solid)
-		)
-		(uuid "e9f156d4-8cf3-4d05-a78d-5c5b86a2fb0e")
-	)
-	(polyline
-		(pts
-			(xy 110 124.5) (xy 177.5 124.5)
+			(xy 117.4 211.3) (xy 119 212) (xy 117.4 212.7)
 		)
 		(stroke
 			(width 0.2)
 			(type solid)
 		)
-		(uuid "ebb9835f-ae8f-4968-9607-2fbeec3ccb68")
+		(fill
+			(type none)
+		)
+		(uuid "ac40d257-5f74-4943-a8cf-67fc515b44ab")
 	)
 	(polyline
 		(pts
-			(xy 242.5 173) (xy 310 173)
+			(xy 155 212) (xy 167.5 212)
 		)
 		(stroke
 			(width 0.2)
 			(type solid)
 		)
-		(uuid "f2df2f0a-b66f-461d-b2bf-afb153c1f898")
+		(fill
+			(type none)
+		)
+		(uuid "a1de1351-f636-4032-96a2-255052e34312")
 	)
 	(polyline
 		(pts
-			(xy 210 44) (xy 210 49)
+			(xy 165.9 211.3) (xy 167.5 212) (xy 165.9 212.7)
 		)
 		(stroke
 			(width 0.2)
 			(type solid)
 		)
-		(uuid "f5d5f5a2-5aff-476d-b7b7-47cbad3ba0d1")
+		(fill
+			(type none)
+		)
+		(uuid "034092c9-c332-4e1d-b355-8aba821d3e05")
 	)
 	(polyline
 		(pts
-			(xy 110 183.5) (xy 177.5 183.5)
+			(xy 203.5 212) (xy 216 212)
 		)
 		(stroke
 			(width 0.2)
 			(type solid)
 		)
-		(uuid "fdc6ed92-f3f8-459b-834d-c82a73286998")
+		(fill
+			(type none)
+		)
+		(uuid "89997d30-e89a-464e-b9e7-286f108eea19")
+	)
+	(polyline
+		(pts
+			(xy 214.4 211.3) (xy 216 212) (xy 214.4 212.7)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d2b1d20f-debb-4208-98c0-84d5cabe4493")
+	)
+	(polyline
+		(pts
+			(xy 252 212) (xy 264.5 212)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e944dad6-d12f-4c54-b2ef-ac98b620ce8b")
+	)
+	(polyline
+		(pts
+			(xy 262.9 211.3) (xy 264.5 212) (xy 262.9 212.7)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c4cae138-c85d-43f6-828c-9e5ec430fa2c")
+	)
+	(polyline
+		(pts
+			(xy 300.5 212) (xy 313 212)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5377199f-3329-4efb-b220-199a55937138")
+	)
+	(polyline
+		(pts
+			(xy 311.4 211.3) (xy 313 212) (xy 311.4 212.7)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e02568a4-b02a-4d01-8063-37549aab087b")
+	)
+	(polyline
+		(pts
+			(xy 349 212) (xy 361.5 212)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a2dedc15-e130-449b-a13e-fc3d1e8f02ec")
+	)
+	(polyline
+		(pts
+			(xy 359.9 211.3) (xy 361.5 212) (xy 359.9 212.7)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6769db1b-e562-4e38-b770-92bf2f52ad58")
+	)
+	(polyline
+		(pts
+			(xy 185.5 221) (xy 185.5 227)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "61bb39be-f78d-45dc-a18b-b27b4a085738")
+	)
+	(polyline
+		(pts
+			(xy 184.8 225.4) (xy 185.5 227) (xy 186.2 225.4)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0fd1ca0a-c4be-409c-9b79-3acc690ddcc7")
+	)
+	(text "U11, U12 ampli loa"
+		(exclude_from_sim no)
+		(at 185.5 230.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "4f5e8a28-78ff-4a01-818b-2aa39fa37905")
+	)
+	(text "J7 header (chân 5V)"
+		(exclude_from_sim no)
+		(at 185.5 233.9 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "efab1208-7350-49ff-b29d-8237150e00ae")
+	)
+	(polyline
+		(pts
+			(xy 282.5 221) (xy 282.5 227)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ed26f5e4-8b50-4a9d-8f96-3cace663d544")
+	)
+	(polyline
+		(pts
+			(xy 281.8 225.4) (xy 282.5 227) (xy 283.2 225.4)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "93e71f1d-58fa-4916-8ffb-16545d15a2c4")
+	)
+	(text "P4 I/O, U1 C6, U10 codec, U8, U9"
+		(exclude_from_sim no)
+		(at 282.5 230.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "3256ca71-3bdd-4dc3-8822-bd80c615394c")
+	)
+	(text "microSD, FFC J4/J6, header J7"
+		(exclude_from_sim no)
+		(at 282.5 233.9 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "4ed535bc-913b-477f-bf83-acb6a579a0bb")
+	)
+	(polyline
+		(pts
+			(xy 379.5 221) (xy 379.5 227)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c5d445c1-7ef9-483c-bf75-58f302dc7f6c")
+	)
+	(polyline
+		(pts
+			(xy 378.8 225.4) (xy 379.5 227) (xy 380.2 225.4)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5bc41315-47a0-45e6-99ef-e1dfe40ddf41")
+	)
+	(text "lõi CPU của P4 (U4)"
+		(exclude_from_sim no)
+		(at 379.5 230.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "0f772332-eac3-4687-be0a-53524148afa7")
+	)
+	(polyline
+		(pts
+			(xy 137 221) (xy 137 227)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b90a4c29-dc37-4c8c-8b04-1e43634af7b2")
+	)
+	(polyline
+		(pts
+			(xy 136.3 225.4) (xy 137 227) (xy 137.7 225.4)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "997966b7-6ee5-47fa-97f4-75799d5ab6e2")
+	)
+	(text "Kelvin"
+		(exclude_from_sim no)
+		(at 142 224.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.2 1.2)
+			)
+		)
+		(uuid "4fb208df-b120-4a3f-b957-27029c86521e")
+	)
+	(rectangle
+		(start 115 227)
+		(end 159 245)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b7799062-a8c9-4dc1-bdf4-fee5a0838e15")
+	)
+	(text "U8 INA226"
+		(exclude_from_sim no)
+		(at 137 232.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+			)
+		)
+		(uuid "6b478e58-44ee-4043-81d6-4d529a06d86d")
+	)
+	(text "đo dòng / áp / công suất"
+		(exclude_from_sim no)
+		(at 137 236.6 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "77290002-ab40-4130-99dc-3f784f72f810")
+	)
+	(text "I2C -> P4"
+		(exclude_from_sim no)
+		(at 137 240 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+		)
+		(uuid "336e74ce-3318-4934-b828-d9ab885cfa08")
+	)
+	(text "Ghi chú:"
+		(exclude_from_sim no)
+		(at 20 258 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "fa5d9ef3-8039-427e-8b06-e565f9ef19ea")
+	)
+	(text "- Đường trên trang này là liên kết chức năng, không tạo net điện."
+		(exclude_from_sim no)
+		(at 20 263 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "6220420b-0183-4c2f-8683-06ead87921f1")
+	)
+	(text "- J11 VBUS chỉ dùng nhận biết USB HS, không đi vào TPS2121."
+		(exclude_from_sim no)
+		(at 20 268 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "a5d1caa0-e137-4fd9-a7bd-baf8359c808d")
+	)
+	(text "- Chi tiết phân phối 5V_SYS / 3V3 / VDD_HP xem các sheet Power_USB và ESP32_P4."
+		(exclude_from_sim no)
+		(at 20 273 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "ccba04c1-ed84-4299-92e4-14a2865feec4")
 	)
 )
