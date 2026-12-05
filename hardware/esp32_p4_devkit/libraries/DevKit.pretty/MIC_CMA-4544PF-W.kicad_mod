@@ -123,4 +123,15 @@
 		(uuid "0784d15e-224d-4d83-ac46-fe40fe554b93")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/libraries/3dmodels-generated/CUI_CMA-4544PF-W.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

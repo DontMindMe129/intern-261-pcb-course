@@ -3293,6 +3293,17 @@
 			(uuid "b288f628-9909-4c6c-bfa5-1ee63a42ed2c")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libraries/3dmodels-generated/ESP32-P4_QFN-104_10x10mm.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -3874,7 +3885,7 @@
 			(uuid "81574754-e71d-4e70-b3cd-7df4c420d382")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Abracon_ASPI-0630LR.step"
+		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FXL0630.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5019,6 +5030,17 @@
 			(uuid "83f44dca-db2c-4c4b-8481-09f5cb423fca")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_FFC-FPC.3dshapes/TE_1-84952-5_1x15-1MP_P1.0mm_Horizontal.step"
+			(offset
+				(xyz 0 -0.956 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_1206_3216Metric"
 		(layer "F.Cu")
@@ -7203,9 +7225,15 @@
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libraries/3dmodels/VEML7700/84592VEML7700.stp"
-			(offset (xyz 0 0 0.28787692025306))
-			(scale (xyz 1 1 1))
-			(rotate (xyz 0 0 90))
+			(offset
+				(xyz 0 0 0.2878769203)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
 		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
@@ -10968,7 +10996,7 @@
 			(uuid "ac63a5b2-d091-4025-8a1c-55b8b8fb6d3f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Abracon_ASPI-0630LR.step"
+		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FXL0630.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12851,9 +12879,15 @@
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libraries/3dmodels/ESP32-C6-MINI-1.step"
-			(offset (xyz -6.55 -5.6 0.5))
-			(scale (xyz 1 1 1))
-			(rotate (xyz 0 0 0))
+			(offset
+				(xyz -6.55 -5.6 0.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
 		)
 	)
 	(footprint "Button_Switch_SMD:SW_SPST_TL3305A"
@@ -13811,7 +13845,7 @@
 			(uuid "9f2fff7b-9533-475c-b10f-60ed64ce35ef")
 		)
 		(embedded_fonts no)
-		(model "HR913550A.stp"
+		(model "${KIPRJMOD}/libraries/3dmodels-generated/HR913550A.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21689,7 +21723,7 @@
 			(uuid "7a3f45fa-e855-4a1d-89a5-3d7eda068f63")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -30187,7 +30221,7 @@
 			(uuid "91946b7c-bb0d-4025-800e-ef71d9e47443")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32857,7 +32891,7 @@
 			(uuid "28381fb8-9ae9-4aa6-84da-e5d49670a0b5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -34740,6 +34774,17 @@
 			(uuid "d39872bb-fd93-45d0-b247-7875320ee3f6")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libraries/3dmodels-generated/CUI_CMA-4544PF-W.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "DevKit:Logo_ML_IoT_Lab"
 		(layer "F.Cu")
@@ -47853,6 +47898,17 @@
 			(uuid "9addeb2a-598a-470a-9e9c-c8bbda0eee86")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_FFC-FPC.3dshapes/TE_1-84952-5_1x15-1MP_P1.0mm_Horizontal.step"
+			(offset
+				(xyz 0 -0.956 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -50430,7 +50486,7 @@
 			(uuid "82c9df25-d114-4db6-a48e-f1cfa223b40f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_VQFN-HR-12_2x2.5mm_P0.5mm.step"
+		(model "${KIPRJMOD}/libraries/3dmodels-generated/Texas_VQFN-HR-12_2x2.5mm_P0.5mm.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -52384,7 +52440,7 @@
 			(uuid "1e5ba73f-0882-4e0e-87ba-c3f95fc634c6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-20-1EP_3x3mm_P0.4mm_EP1.65x1.65mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/UQFN-20-1EP_3x3mm_P0.4mm_EP1.85x1.85mm.step"
 			(offset
 				(xyz 0 0 0)
 			)

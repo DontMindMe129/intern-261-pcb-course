@@ -65,6 +65,7 @@ BOM.xlsx                    BOM: 237 linh kiện lắp, 5 vị trí DNP
 3. *(Tùy chọn)* Mô hình 3D của ESP32-C6-MINI-1 và VEML7700 không nằm trong repo do bản quyền của nhà sản xuất. Để xem 3D đầy đủ, tải về và đặt vào:
    - `hardware/esp32_p4_devkit/libraries/3dmodels/ESP32-C6-MINI-1.step`, từ [thư viện KiCad của Espressif](https://github.com/espressif/kicad-libraries/tree/main/3dmodels/espressif.3dshapes)
    - `hardware/esp32_p4_devkit/libraries/3dmodels/VEML7700/84592VEML7700.stp`, từ [mục Design Tools của Vishay](https://www.vishay.com/en/product/84286/tab/designtools-ppg/)
+4. Một số linh kiện không có mô hình 3D chính thức (ESP32-P4, TPS2121 VQFN-HR, micro CMA-4544PF-W, jack RJ45 HR913550A). Các linh kiện này dùng mô hình khối đơn giản trong `hardware/esp32_p4_devkit/libraries/3dmodels-generated/`, tạo bằng `gen_models.py`, chỉ để xem hình dáng gần đúng. USB-C, cuộn cảm L2/L3 và đầu FFC dùng mô hình của linh kiện tương đương trong thư viện KiCad.
 
 ## Trạng thái
 
