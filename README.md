@@ -76,10 +76,10 @@ Dự án học tập, **chưa chế tạo**. Schematic và layout đã hoàn t�
 
 Thiết kế theo **ESP32-P4NRW32, chip revision 1.3**. Espressif đã chuyển mã này sang trạng thái ngừng sản xuất (EOL) và thay bằng ESP32-P4NRW32X. Nếu chế tạo với mã mới, cần đối chiếu lại datasheet và hướng dẫn thiết kế của revision mới. Các giới hạn sử dụng của board xem [mục 2.4](docs/hardware-design.md#24-giới-hạn-sử-dụng).
 
-## Tác giả và giấy phép
+## Tác giả
 
 Thiết kế bởi **MINH**, ML IoT Lab.
 
 <img src="docs/images/ml-iot-lab-logo.png" alt="ML IoT Lab" width="96">
 
-Thiết kế phần cứng phát hành theo giấy phép [CERN-OHL-P v2](LICENSE). Logo ML IoT Lab thuộc về lab và không nằm trong phạm vi giấy phép này.
+Logo ML IoT Lab thuộc về ML IoT Lab.
