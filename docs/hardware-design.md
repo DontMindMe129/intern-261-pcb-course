@@ -88,7 +88,7 @@ Dòng định mức của một IC hoặc ngưỡng bảo vệ không thay cho �
 
 | Chức năng | Cấu hình | Ý nghĩa |
 |---|---|---|
-| Ưu tiên adapter | R31/R32 = 100 kΩ/100 kΩ; PR1 nhận nửa điện áp adapter, CP2 nối GND | Tại adapter 5 V, PR1 khoảng 2,5 V; ưu tiên VIN1 theo chế độ IC |
+| Ưu tiên adapter, chuyển nhanh | R31/R32 = 100 kΩ/100 kΩ cho PR1 (0,5 × V_ADAPTER); R115/R116 = 100 kΩ/75 kΩ cho CP2 (0,43 × V_USB) | CP2 ≈ 2,1 V > V_REF nên U7 so PR1 với CP2 (fast switchover, t_FSW ≈ 5 µs). Adapter được ưu tiên đến khi tụt dưới khoảng 0,86 × V_USB (≈ 4,3 V khi USB 5 V) |
 | Giám sát quá áp tùy chỉnh | OV1/OV2 nối GND | Không thiết lập ngưỡng OVLO bên ngoài |
 | Giới hạn dòng chung TPS2121 | R33 = 29,8 kΩ | Khoảng 3/3,5/4 A min/typ/max theo datasheet, chưa cộng sai số điện trở |
 | Soft-start | C46 = 100 nF | Với đầu ra 5 V, thời gian tăng áp khoảng 6,4 ms điển hình |
@@ -155,7 +155,7 @@ J3 có C48 = 1 µF và D2. J5 có C49 = 1 µF và D3. D2/D3/D5 là TVS SMAJ6.0A,
 
 ### 4.2. Chọn nguồn hệ thống
 
-U7 TPS2121 nhận VBUS_ADAPTER_5V ở VIN1 chân 7, VBUS_USB_5V ở VIN2 chân 2. OUT chân 1 và 8 cùng nối 5V_MUX. C50 = 10 µF lọc 5V_MUX. Sau R24, C53 = 10 µF lọc 5V_SYS. R31/R32 chia áp adapter cho PR1; CP2, OV1 và OV2 nối GND. Adapter 5 V được ưu tiên; khi adapter không còn hợp lệ, IC chuyển sang nguồn USB. Không bảo đảm toàn kit chạy ổn định khi chuyển sang một cổng USB thiếu công suất.
+U7 TPS2121 nhận VBUS_ADAPTER_5V ở VIN1 chân 7, VBUS_USB_5V ở VIN2 chân 2. OUT chân 1 và 8 cùng nối 5V_MUX. C50 = 10 µF lọc 5V_MUX. Sau R24, C53 = 10 µF lọc 5V_SYS. R31/R32 = 100 kΩ/100 kΩ chia áp adapter cho PR1; R115/R116 = 100 kΩ/75 kΩ chia áp USB cho CP2; OV1 và OV2 nối GND. Vì CP2 cao hơn V_REF, U7 so sánh trực tiếp hai đầu vào và chuyển sang USB trong khoảng 5 µs khi adapter tụt dưới khoảng 0,86 × V_USB. Adapter 5 V được ưu tiên; khi adapter không còn hợp lệ, IC chuyển sang nguồn USB. Không bảo đảm toàn kit chạy ổn định khi chuyển sang một cổng USB thiếu công suất.
 
 R33 = 29,8 kΩ đặt giới hạn dòng chung, C46 = 100 nF đặt soft-start. ST chân 9 nối GND khi không dùng, theo bảng chức năng chân của REF-07. U7 tự chọn nguồn bằng phần cứng; mạch không ghép dòng hai đầu vào.
 
