@@ -302,7 +302,12 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "pin_to_pin|977900|1168400|5a15aa30-94b5-409d-993d-9347dab37cf9|93c218f8-55ee-4b07-9b64-12b452b9f36f|/cd3830c0-99af-4fb6-a972-3cf0d67ee4c7/acf337c8-f10a-4d09-882e-c71d4921d3c0|/cd3830c0-99af-4fb6-a972-3cf0d67ee4c7/acf337c8-f10a-4d09-882e-c71d4921d3c0|/cd3830c0-99af-4fb6-a972-3cf0d67ee4c7/acf337c8-f10a-4d09-882e-c71d4921d3c0",
+        "U7 ST (open-drain) tied to GND as allowed by the TPS2121 datasheet pin table: Connect to GND if not required"
+      ]
+    ],
     "meta": {
       "version": 0
     },

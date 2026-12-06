@@ -45,6 +45,9 @@ Nguồn: **J3 / J5 → TPS2121 → shunt R24 → 5V_SYS → AP63300 → 3V3 → 
 | J9 · RJ45 | Ethernet 10/100 |
 | J10 · Header loa | Loa ngoài |
 | J7 · Header 2×12 | 13 GPIO, I²C, 3V3, 5V_SYS và GND |
+| J8 · Jumper | Bật/tắt LED báo nguồn D1 |
+
+J4 và J6 được thiết kế để nối qua adapter trung gian tới module camera/màn hình. Yêu cầu với adapter xem [tài liệu thiết kế, mục 4.10–4.11](docs/hardware-design.md#410-camera).
 
 ## Cấu trúc repo
 
@@ -55,7 +58,7 @@ docs/schematic.pdf          Schematic xuất PDF
 docs/pcb-layers.pdf         Artwork từng lớp đồng: F.Cu, In1.Cu (GND), In2.Cu (nguồn), B.Cu
 docs/images/                Render 3D, sơ đồ khối, cây nguồn
 block_diagram/              Sơ đồ khối Draw.io (mở trang "Bản hiện hành")
-BOM.xlsx                    BOM: 237 linh kiện lắp, 5 vị trí DNP
+BOM.xlsx                    BOM: 239 linh kiện lắp, 5 vị trí DNP
 ```
 
 ## Mở project KiCad
@@ -69,7 +72,9 @@ BOM.xlsx                    BOM: 237 linh kiện lắp, 5 vị trí DNP
 
 ## Trạng thái
 
-Dự án học tập, **chưa chế tạo**. Schematic và layout đã hoàn tất: DRC 0 lỗi, schematic và PCB khớp nhau. Chưa xuất bộ file gia công và chưa có kết quả đo trên board thật.
+Dự án học tập, **chưa chế tạo**. Schematic và layout đã hoàn tất: ERC 0 lỗi, DRC 0 lỗi, schematic và PCB khớp nhau; các cảnh báo còn lại được giải thích ở [mục 6.3](docs/hardware-design.md#63-kiểm-tra). Chưa xuất bộ file gia công và chưa có kết quả đo trên board thật.
+
+Thiết kế theo **ESP32-P4NRW32, chip revision 1.3**. Espressif đã chuyển mã này sang trạng thái ngừng sản xuất (EOL) và thay bằng ESP32-P4NRW32X. Nếu chế tạo với mã mới, cần đối chiếu lại datasheet và hướng dẫn thiết kế của revision mới. Các giới hạn sử dụng của board xem [mục 2.4](docs/hardware-design.md#24-giới-hạn-sử-dụng).
 
 ## Tác giả và giấy phép
 

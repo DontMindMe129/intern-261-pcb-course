@@ -93,7 +93,19 @@ Dòng định mức của một IC hoặc ngưỡng bảo vệ không thay cho �
 | Giới hạn dòng chung TPS2121 | R33 = 29,8 kΩ | Khoảng 3/3,5/4 A min/typ/max theo datasheet, chưa cộng sai số điện trở |
 | Soft-start | C46 = 100 nF | Với đầu ra 5 V, thời gian tăng áp khoảng 6,4 ms điển hình |
 
-Giới hạn dòng của IC không phải dòng được phép lấy từ nguồn USB. Khi cả hai nguồn hợp lệ, việc chọn nguồn theo logic PR1/CP2 của TPS2121 (REF-07).
+Giới hạn dòng của IC không phải dòng được phép lấy từ nguồn USB. Khi cả hai nguồn hợp lệ, việc chọn nguồn theo logic PR1/CP2 của TPS2121 (REF-05).
+
+### 2.4. Giới hạn sử dụng
+
+| Hạng mục | Giới hạn | Lý do |
+|---|---|---|
+| Chip P4 | Thiết kế theo ESP32-P4NRW32 rev 1.3, mã đã EOL, thay bằng ESP32-P4NRW32X | Dùng mã mới phải đối chiếu lại datasheet và hướng dẫn thiết kế của revision mới (REF-01) |
+| Quá áp đầu vào | Không có bảo vệ quá áp kéo dài | OV1/OV2 của U7 nối GND; TVS D2/D3/D5 chỉ xử lý xung ngắn. Chỉ dùng nguồn 5 V ổn áp |
+| Cấp nguồn qua USB J5 | Tải toàn kit có thể vượt khả năng của cổng USB | U7 không giới hạn dòng theo cổng; với tải lớn nên cắm adapter vào J3 |
+| Chân 5 V trên J7 | Là đầu ra 5V_SYS, không dùng để cấp nguồn vào | Cấp 5 V từ ngoài vào J7 sẽ đi vòng qua U7 và shunt R24: không có giới hạn dòng, soft-start hay TVS của tầng đầu vào, và INA226 không đo được dòng đó |
+| Debug P4 | Chỉ qua USB Serial/JTAG ở J5 | UART0 (GPIO37/38) không đưa ra ngoài; vẫn vào được chế độ download bằng nút BOOT (REF-01, bảng Boot Mode Control) |
+| Nhận biết VBUS của J11 | Khi board tắt mà J11 vẫn cắm, cầu chia R113/R114 cấp ngược khoảng 0,4 mA vào GPIO21 | Dòng nhỏ, đi qua diode bảo vệ của chân; không cắm J11 lâu khi board không có nguồn |
+| J4/J6 | Không cắm trực tiếp mọi module 15 chân | Cần adapter trung gian theo yêu cầu ở mục 4.10 và 4.11 |
 
 ## 3. Đầu nối và tín hiệu
 
@@ -118,7 +130,7 @@ J3 dùng symbol USB_C_Receptacle_USB2.0_16P. VBUS tạo VBUS_ADAPTER_5V; GND và
 | USB D− | USB_DM_CONN → R10 | GPIO24, chân 52 |
 | USB D+ | USB_DP_CONN → R11 | GPIO25, chân 53 |
 
-U3 TPD2E2U06DCK là mạch bảo vệ ESD mắc nhánh trên cặp dữ liệu. R10/R11 là điện trở nối tiếp 0 Ω. Bộ USB Serial/JTAG tích hợp trong P4 đảm nhiệm nạp, console và debug; không dùng IC USB–UART rời. Thiết kế không có bộ điều khiển USB Power Delivery; hai điện trở Rd chỉ biểu thị phía nhận nguồn (REF-08 đến REF-10).
+U3 TPD2E2U06DCK là mạch bảo vệ ESD mắc nhánh trên cặp dữ liệu. R10/R11 là điện trở nối tiếp 0 Ω. Bộ USB Serial/JTAG tích hợp trong P4 đảm nhiệm nạp, console và debug; không dùng IC USB–UART rời. Thiết kế không có bộ điều khiển USB Power Delivery; hai điện trở Rd chỉ biểu thị phía nhận nguồn (REF-06 đến REF-08).
 
 ### 3.3. J11 - USB-C High-Speed
 
@@ -141,7 +153,7 @@ J11 nối hai đường dữ liệu USB High-Speed về P4 qua R111/R112. U13 b�
 | J4 · FFC 15 chân | Camera qua MIPI CSI-2 |
 | J6 · FFC 15 chân | Màn hình qua MIPI DSI |
 | J7 · Header 2×12 | 13 GPIO, I²C, 3V3, 5V_SYS và GND |
-| J8 · Jumper | Bật/tắt LED |
+| J8 · Jumper | Bật/tắt LED báo nguồn D1 |
 | J9 · RJ45 | Ethernet 10/100 |
 | J10 · Header loa | Đầu ra ampli NS4150B |
 
@@ -157,7 +169,7 @@ J3 có C48 = 1 µF và D2. J5 có C49 = 1 µF và D3. D2/D3/D5 là TVS SMAJ6.0A,
 
 U7 TPS2121 nhận VBUS_ADAPTER_5V ở VIN1 chân 7, VBUS_USB_5V ở VIN2 chân 2. OUT chân 1 và 8 cùng nối 5V_MUX. C50 = 10 µF lọc 5V_MUX. Sau R24, C53 = 10 µF lọc 5V_SYS. R31/R32 = 100 kΩ/100 kΩ chia áp adapter cho PR1; R115/R116 = 100 kΩ/75 kΩ chia áp USB cho CP2; OV1 và OV2 nối GND. Vì CP2 cao hơn V_REF, U7 so sánh trực tiếp hai đầu vào và chuyển sang USB trong khoảng 5 µs khi adapter tụt dưới khoảng 0,86 × V_USB. Adapter 5 V được ưu tiên; khi adapter không còn hợp lệ, IC chuyển sang nguồn USB. Không bảo đảm toàn kit chạy ổn định khi chuyển sang một cổng USB thiếu công suất.
 
-R33 = 29,8 kΩ đặt giới hạn dòng chung, C46 = 100 nF đặt soft-start. ST chân 9 nối GND khi không dùng, theo bảng chức năng chân của REF-07. U7 tự chọn nguồn bằng phần cứng; mạch không ghép dòng hai đầu vào.
+R33 = 29,8 kΩ đặt giới hạn dòng chung, C46 = 100 nF đặt soft-start. ST chân 9 nối GND khi không dùng, theo bảng chức năng chân của REF-05. U7 tự chọn nguồn bằng phần cứng; mạch không ghép dòng hai đầu vào.
 
 ### 4.3. Nguồn 3,3 V
 
@@ -173,7 +185,7 @@ U11 AP63300WU là buck điều chỉnh bằng cầu chia hồi tiếp. VIN và E
 | R25/R2 | 93,1 kΩ / 30,1 kΩ | Chia áp từ 3V3 tới FB rồi GND |
 | C5 | 56 pF | Song song R25 |
 
-Với tham chiếu điển hình 0,8 V, VOUT = 0,8 × (1 + 93,1/30,1) ≈ 3,274 V, thuộc cấu hình 3,3 V tham khảo REF-05.
+Với tham chiếu điển hình 0,8 V, VOUT = 0,8 × (1 + 93,1/30,1) ≈ 3,274 V, thuộc cấu hình 3,3 V tham khảo REF-03.
 
 ### 4.4. Nguồn lõi ESP32-P4
 
@@ -189,7 +201,7 @@ U5 TLV62569DBV nhận nguồn 3V3. SW đi qua L2 tới VDD_HP, cấp cho ba châ
 | C38, C39, C41 | 100 nF mỗi tụ | Decoupling trên rail VDD_HP |
 | C40 | 10 µF | Tụ cục bộ tại chân VDD_HP 76 |
 
-Nguồn công suất đi từ 3V3 qua U5/L2 tới VDD_HP; EN_DCDC/FB_DCDC là tín hiệu phối hợp với P4, không phải đầu ra công suất. Datasheet P4 quy định VDD_HP có dải khuyến nghị 0,99–1,3 V và được điều chỉnh theo tình trạng hoạt động (REF-01, REF-02, REF-06).
+Nguồn công suất đi từ 3V3 qua U5/L2 tới VDD_HP; EN_DCDC/FB_DCDC là tín hiệu phối hợp với P4, không phải đầu ra công suất. Datasheet P4 quy định VDD_HP có dải khuyến nghị 0,99–1,3 V và được điều chỉnh theo tình trạng hoạt động (REF-01, REF-02, REF-04).
 
 **Các đầu vào P4 nối trực tiếp 3V3**
 
@@ -258,21 +270,35 @@ Khối Flash, BOOT và RESET được đối chiếu với các board tham khả
 
 **J4** là đầu FFC 15 chân, bước 1 mm. Dữ liệu ảnh vào P4 qua MIPI CSI-2 với hai lane dữ liệu và một cặp clock. P4 cấu hình cảm biến qua I²C và điều khiển CAM_RESET qua Q1.
 
+Camera không cắm trực tiếp vào J4 mà qua một **adapter trung gian**, theo cách chia module/adapter của bộ camera tham khảo Espressif. Board chính chỉ đưa ra nguồn 3V3 và giao tiếp; adapter lo phần riêng của từng module (các rail nguồn, clock, mức logic). Yêu cầu với adapter:
+
+| Chân J4 | Tín hiệu | Phía board | Adapter phải đáp ứng |
+|---|---|---|---|
+| 2–3, 5–6, 8–9 | CSI DATA0, DATA1, CLK | Cặp vi sai 100 Ω, điện trở 0 Ω nối tiếp phía board | Giữ trở kháng 100 Ω, đi dây ngắn, P/N cân bằng |
+| 11 | CAM_RESET | Cực máng hở của Q1 2N7002, **không có điện trở kéo lên** | Kéo lên mức IO của camera (thường 1,8 V hoặc 3,3 V). Nếu module dùng chân này làm power enable mức cao, adapter tự chuyển đổi |
+| 12 | Không nối | — | Tự cấp nếu module cần LED hoặc clock ở chân này |
+| 13, 14 | I2C_SCL, I2C_SDA | Kéo lên 3V3 bằng R22/R23 4,7 kΩ | Chuyển mức nếu camera dùng IO 1,8 V |
+| 15 | 3V3 | Rail 3V3 của board | Tạo các rail camera cần (ví dụ 1,8 V, 2,8 V); dòng tiêu thụ tính vào tải 3V3 |
+
+Logic reset bị đảo qua Q1: GPIO26 = 1 thì Q1 dẫn, chân 11 xuống thấp, camera bị reset. GPIO26 = 0, hoặc lúc khởi động khi GPIO chưa được cấu hình (R63 100 kΩ giữ gate Q1 ở mức thấp), chân 11 được pull-up trên adapter kéo lên và camera chạy.
+
 ### 4.11. Màn hình
 
 **J6** là đầu FFC 15 chân, bước 1 mm. P4 xuất hình qua MIPI DSI với hai lane dữ liệu và một cặp clock. Đầu nối có 3V3 và bus I²C.
 
+Thứ tự chân J6 theo kiểu đầu DSI 15 chân phổ biến: chân 2–3 DATA1, 5–6 CLK, 8–9 DATA0, 11–12 I²C, 14–15 3V3, các chân còn lại GND. J6 **chỉ cấp 3V3**, không có 5 V. Màn hình hoặc đèn nền cần 5 V phải được cấp nguồn riêng, hoặc nối qua adapter trung gian. Trước khi cắm phải đối chiếu pinout và chiều mặt tiếp xúc của cáp ở cả hai đầu.
+
 ### 4.12. microSD và đo dòng/áp
 
-Khe **J2 DM3AT-SF-PEJM5** dùng SDMMC 4-bit và tín hiệu SD_DET. **U8 INA226** đọc dòng qua shunt **R24 10 mΩ** và áp trên 5V_SYS; P4 đọc kết quả qua I²C.
+Khe **J2 DM3AT-SF-PEJM5** dùng SDMMC 4-bit và tín hiệu SD_DET. **U8 INA226** đọc dòng qua shunt **R24 10 mΩ** và áp trên 5V_SYS; P4 đọc kết quả qua I²C ở địa chỉ 0x40 (A0/A1 nối GND) (REF-10).
 
 ### 4.13. Ethernet và USB High-Speed
 
-P4 nối **U2 IP101GRI** bằng RMII và MDC/MDIO. **Y2** cấp dao động 25 MHz cho PHY, U2 tạo clock RMII 50 MHz. Hai cặp MDI nối U2 với **J9 HR913550A**, cổng RJ45 có biến áp tích hợp.
+P4 nối **U2 IP101GRI** bằng RMII và MDC/MDIO. **Y2** cấp dao động 25 MHz cho PHY, U2 tạo clock RMII 50 MHz. Hai cặp MDI nối U2 với **J9 HR913550A**, cổng RJ45 có biến áp tích hợp (REF-12).
 
 ### 4.14. Audio và cảm biến ánh sáng
 
-Micro electret **MK1** đưa tín hiệu analog vào codec **U10 ES8311**. Codec trao đổi mẫu âm thanh qua I²S và được cấu hình qua I²C. Tín hiệu phát đi qua ampli **U12 NS4150B** đến đầu nối loa **J10**. **U9 VEML7700-TT** đo ánh sáng môi trường qua I²C.
+Micro electret **MK1** đưa tín hiệu analog vào codec **U10 ES8311**. Codec trao đổi mẫu âm thanh qua I²S và được cấu hình qua I²C ở địa chỉ 0x18 (CE nối GND) (REF-11). Tín hiệu phát đi qua ampli **U12 NS4150B** đến đầu nối loa **J10**. **U9 VEML7700-TT** đo ánh sáng môi trường qua I²C ở địa chỉ 0x10 (REF-13). Ba IC trên bus I²C chung không trùng địa chỉ.
 
 ## 5. Cơ sở thiết kế và lựa chọn linh kiện
 
@@ -286,13 +312,13 @@ Tụ cục bộ hỗ trợ dòng quá độ và giảm trở kháng mạng cấp
 
 ### 5.3. BOM
 
-[BOM.xlsx](../BOM.xlsx) gồm 237 linh kiện lắp và 5 vị trí DNP, chia sheet theo nhóm linh kiện, kèm footprint và nguồn mua.
+[BOM.xlsx](../BOM.xlsx) gồm 239 linh kiện lắp và 5 vị trí DNP (R5, R6, C37, C54, C55), chia sheet theo nhóm linh kiện, kèm footprint và nguồn mua.
 
 ### 5.4. Mạng LC của U11
 
 Trong mô hình buck lý tưởng dòng liên tục, `V_L = L × di/dt` và `VOUT ≈ D × VIN`. Điểm 5 V → 3,3 V tương ứng D ≈ 66%.
 
-Với cùng điện áp trên L, tăng điện cảm làm dòng biến đổi chậm hơn và giảm độ gợn; giảm điện cảm làm dòng đỉnh tăng. L3 = 4,7 µH, tụ đầu vào 10 µF, tụ đầu ra 2 × 22 µF và bootstrap 100 nF theo cấu hình khuyến nghị AP63300 (REF-05).
+Với cùng điện áp trên L, tăng điện cảm làm dòng biến đổi chậm hơn và giảm độ gợn; giảm điện cảm làm dòng đỉnh tăng. L3 = 4,7 µH, tụ đầu vào 10 µF, tụ đầu ra 2 × 22 µF và bootstrap 100 nF theo cấu hình khuyến nghị AP63300 (REF-03).
 
 ## 6. Bố trí PCB
 
@@ -317,7 +343,13 @@ Board 100 × 70 mm, dày 1,6 mm, bốn lỗ bắt vít ở góc.
 
 ### 6.3. Kiểm tra
 
-DRC (KiCad 10) trên bản hiện tại: 0 lỗi, 0 kết nối thiếu, schematic và PCB khớp nhau. Các cảnh báo còn lại là footprint trên board khác bản trong thư viện. ERC còn một số cảnh báo đã xem xét và giữ có chủ ý, như các chân dự phòng chưa dùng.
+Kết quả trên bản hiện tại, chạy bằng KiCad 10:
+
+| Kiểm tra | Kết quả | Các mục còn lại và lý do giữ |
+|---|---|---|
+| ERC | **0 lỗi**, 7 cảnh báo, 1 ngoại lệ | 7 cảnh báo `multiple_net_names`: một số rail có thêm nhãn theo tên chân P4 (ví dụ `3V3` và `VDD_LDO`, `VDDO_3` và `VDD_MIPI_DPHY`) để schematic dễ đối chiếu với datasheet; netlist dùng tên đầu. Ngoại lệ `pin_to_pin` ở chân ST của U7: ST là đầu ra cực máng hở, nối GND theo datasheet TPS2121 khi không dùng (REF-05), nằm chung net GND với PWR_FLAG; lý do được ghi trong project. Các chân dự phòng của U1 được đánh dấu không nối |
+| DRC | **0 lỗi**, 0 kết nối thiếu, 14 cảnh báo | 14 cảnh báo `lib_footprint_mismatch`: footprint trên board khác bản thư viện hiện tại (thư viện KiCad đã cập nhật, hoặc footprint đã chỉnh trong project). Giữ bản trên board vì layout đã đi dây theo pad hiện có |
+| Schematic ↔ PCB | Khớp | Không có lệch giữa linh kiện, giá trị, footprint và net |
 
 ## 7. Tài liệu tham khảo
 
@@ -325,10 +357,14 @@ DRC (KiCad 10) trên bản hiện tại: 0 lỗi, 0 kết nối thiếu, schemat
 |---|---|---|
 | REF-01 | [ESP32-P4 rev 1.3 Datasheet](https://documentation.espressif.com/esp32-p4-chip-revision-v1.3_datasheet_en.html) | Pinout, nguồn, strapping và bộ nhớ |
 | REF-02 | [ESP32-P4 Hardware Design Guidelines](https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32p4/schematic-checklist-esp32p4.html) | Hướng dẫn thiết kế họ ESP32-P4 |
-| REF-05 | [AP63300](https://www.diodes.com/datasheet/download/AP63300_AP63301.pdf) | Buck 3,3 V |
-| REF-06 | [TLV62569](https://www.ti.com/lit/ds/symlink/tlv62569.pdf) | Buck nguồn lõi |
-| REF-07 | [TPS2121](https://www.ti.com/lit/ds/symlink/tps2121.pdf) | Chọn nguồn, PR1/CP2, ILIM, SS và ST |
-| REF-08 | [USB Serial/JTAG trên ESP32-P4](https://docs.espressif.com/projects/esp-idf/en/stable/esp32p4/api-guides/usb-serial-jtag-console.html) | Nạp, console và debug |
-| REF-09 | [TPD2E2U06](https://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf) | Bảo vệ ESD dữ liệu |
-| REF-10 | [Richtek USB Type-C Power Delivery Solutions](https://www.richtek.com/Design%20Support/Technical%20Document/AN056) | CC/Rd và nhận diện phía nhận nguồn |
-| REF-12 | [Winbond W25Q-JV](https://www.winbond.com/hq/product/code-storage-flash/qspi-nor/w25q-jv/?__locale=en) | Flash |
+| REF-03 | [AP63300](https://www.diodes.com/datasheet/download/AP63300_AP63301.pdf) | Buck 3,3 V |
+| REF-04 | [TLV62569](https://www.ti.com/lit/ds/symlink/tlv62569.pdf) | Buck nguồn lõi |
+| REF-05 | [TPS2121](https://www.ti.com/lit/ds/symlink/tps2121.pdf) | Chọn nguồn, PR1/CP2, ILIM, SS và ST |
+| REF-06 | [USB Serial/JTAG trên ESP32-P4](https://docs.espressif.com/projects/esp-idf/en/stable/esp32p4/api-guides/usb-serial-jtag-console.html) | Nạp, console và debug |
+| REF-07 | [TPD2E2U06](https://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf) | Bảo vệ ESD dữ liệu |
+| REF-08 | [Richtek USB Type-C Power Delivery Solutions](https://www.richtek.com/Design%20Support/Technical%20Document/AN056) | CC/Rd và nhận diện phía nhận nguồn |
+| REF-09 | [Winbond W25Q-JV](https://www.winbond.com/hq/product/code-storage-flash/qspi-nor/w25q-jv/?__locale=en) | Flash |
+| REF-10 | [INA226](https://www.ti.com/lit/ds/symlink/ina226.pdf) | Đo dòng/áp, hiệu chuẩn và địa chỉ I²C |
+| REF-11 | [ES8311](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1157/ES8311.pdf) | Codec audio |
+| REF-12 | [IP101GRI](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1217/IP101GRI_Datasheet.pdf) | PHY Ethernet, strapping và RMII |
+| REF-13 | [VEML7700](https://www.vishay.com/docs/84286/veml7700.pdf) | Cảm biến ánh sáng |
